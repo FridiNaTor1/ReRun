@@ -242,7 +242,7 @@ bool Reader::read(std::span<char> bytes) {
                 if (!disc.readBlock(in_, at / size, block_)) return false;
                 which_ = at / size;
             }
-            count = std::min(count, block_.size() - at % size);
+            count = std::min(count, block_.size() - static_cast<size_t>(at % size));
             std::copy_n(block_.data() + at % size, count, bytes.data());
         } else if (!readAt(in_, at, bytes)) return false;
         at_ += count, bytes = bytes.subspan(count);

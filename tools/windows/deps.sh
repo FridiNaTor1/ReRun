@@ -4,6 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 export PATH="${RERUN_MINGW_ROOT:?Set RERUN_MINGW_ROOT to LLVM/MinGW}/bin:$PATH"
 prefix=$PWD/build/windows-deps
+plain="-ffile-prefix-map=$PWD/="  # no folder of this computer in the libraries
 tool=$PWD/cmake/mingw.cmake
 mkdir -p "$prefix"/{include,lib} build/windows-src
 cd build/windows-src
@@ -20,7 +21,7 @@ build_library() {
     local archive=$1 source=$2
     shift 2
     tar xf "$archive"
-    cmake -S "$source" -B "../windows-$source" -G Ninja -DCMAKE_TOOLCHAIN_FILE="$tool" \
+    CFLAGS=$plain CXXFLAGS=$plain cmake -S "$source" -B "../windows-$source" -G Ninja -DCMAKE_TOOLCHAIN_FILE="$tool" \
         -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
         -DCMAKE_INSTALL_PREFIX="$prefix" "$@"
     cmake --build "../windows-$source" -j3 --target install
