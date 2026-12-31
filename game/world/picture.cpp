@@ -104,9 +104,7 @@ void add(const Pack& pack, const Pack* holder, uint32_t top, const std::vector<P
         f = {frame->pose, before};
         if (physics::SoftBody* soft = physics::SoftBodies::of(*frame)) {
             const std::vector<physics::V3>& now = soft->coefficients();
-            if (out.spareBends.empty()) out.spareBends.emplace_back();
-            SeenBend& bend = out.bends.emplace_back(std::move(out.spareBends.back()));
-            out.spareBends.pop_back();
+            SeenBend& bend = out.addBend();
             // Ground stays out of Simulation::beginStep's rigid list and keeps its
             // initial jump flag. Its soft body still saves the shape at every step.
             const bool jumped = frame->jumped && !pack.body->still;
@@ -243,6 +241,13 @@ void World::see(Picture& out) const {
     for (const Ref<Camera>& camera : cameras)
         out.cameras.push_back({camera->place, camera->before, camera->jumps, camera->lookAt, camera->watched ? camera->watched->root().speed().linear : camera->speed,
                                camera->watched ? camera->watched->id : 0});
+}
+
+SeenBend& Picture::addBend() {
+    if (spareBends.empty()) return bends.emplace_back();
+    bends.push_back(std::move(spareBends.back()));
+    spareBends.pop_back();
+    return bends.back();
 }
 
 void Picture::stand() {

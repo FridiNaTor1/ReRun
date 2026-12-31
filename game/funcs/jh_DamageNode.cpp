@@ -91,7 +91,8 @@ struct Node final : world::Func {
                 from.push_back(physics::softPointBefore(*on, pointBack(on->before, point(own.before, p * before))));
             }
             to = shape->coefficients(to), from = shape->coefficients(from);
-            out.bends.push_back({shape->rest.form, to, own.jumped ? to : from});
+            world::SeenBend& bend = out.addBend();
+            bend.form = shape->rest.form, bend.now = to, bend.before = own.jumped ? to : from;
             return static_cast<uint32_t>(out.bends.size());
         }
     };

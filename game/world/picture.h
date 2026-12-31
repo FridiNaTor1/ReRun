@@ -398,7 +398,15 @@ struct Picture {
     std::vector<std::shared_ptr<const pita::Object>> textures;  // instance textures copied out of rewindable memory
     std::vector<SeenFrame> frames;
     std::vector<SeenBend> bends;
-    std::vector<SeenBend> spareBends;  // those of the step before, for their memory only
+    // Those of the step before, for their memory only: a copy of the picture has nothing of them. Whoever shows a bend takes it from here
+    struct Spares : std::vector<SeenBend> {
+        Spares() = default;
+        Spares(const Spares&) : std::vector<SeenBend>() {}
+        Spares(Spares&&) = default;
+        Spares& operator=(const Spares&) { return *this; }
+        Spares& operator=(Spares&&) = default;
+    } spareBends;
+    SeenBend& addBend();
     std::vector<SeenCamera> cameras;  // by the player's number
     std::vector<SeenCar> cars;
     std::vector<uint32_t> playerCars;  // identities
