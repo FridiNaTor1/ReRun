@@ -15,9 +15,9 @@ ID = 'fo.fridinator.ReRun'
 DOCUMENTS = ['README.md', 'CHANGELOG.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'licenses/SDL2.txt', 'licenses/OpenSSL.txt', 'licenses/fonts/.+', 'licenses/stb/License.txt', 'licenses/zstd/License.txt', 'licenses/kenney-input-prompts/License.txt']
 APPIMAGE = ['AppRun', ID + r'\.desktop', ID + r'\.png', r'\.DirIcon', 'usr/bin/rerun', 'usr/bin/rerun-launcher', r'usr/bin/rerun-package\.txt', r'usr/lib/libSDL2-2\.0\.so\.0',
             rf'usr/share/applications/{ID}\.desktop', rf'usr/share/icons/hicolor/(\d+)x\1/apps/{ID}\.png'] + ['usr/share/doc/rerun/' + d for d in DOCUMENTS]
-WINDOWS = [r'rerun\.exe', r'rerun-launcher\.exe', r'rerun_install\.exe', r'rerun-package\.txt', r'rerun-portable\.txt',
+WINDOWS = [r'ReRun\.exe', r'bin/rerun\.exe', r'bin/rerun-launcher\.exe', r'bin/rerun_install\.exe', r'bin/rerun-package\.txt', r'bin/rerun-portable\.txt',
            r'licenses/zlib\.txt', r'licenses/LLVM-MinGW\.txt',
-           r'SDL2\.dll', r'libc\+\+\.dll', r'libunwind\.dll'] + DOCUMENTS
+           r'bin/SDL2\.dll', r'bin/libc\+\+\.dll', r'bin/libunwind\.dll'] + DOCUMENTS
 ANDROID = [r'AndroidManifest\.xml', r'resources\.arsc', r'classes\.dex', r'res/.+\.png', r'lib/arm64-v8a/librerun\.so', r'lib/arm64-v8a/librerun-launcher\.so', r'lib/arm64-v8a/libSDL2\.so'
            ] + ['assets/' + d for d in DOCUMENTS if d not in ('README.md', 'CHANGELOG.md')]
 SIGNATURE = r'META-INF/.+'  # of an APK, where there is one
@@ -25,14 +25,14 @@ MACOS = [r'Contents/Info\.plist', r'Contents/_CodeSignature/CodeResources', r'Co
          r'Contents/Frameworks/libSDL2.*\.dylib', r'Contents/Frameworks/libvulkan.*\.dylib', r'Contents/Frameworks/libMoltenVK\.dylib', r'Contents/Resources/rerun\.icns',
          r'Contents/Resources/rerun-package\.txt', r'Contents/Resources/vulkan/icd\.d/MoltenVK_icd\.json', r'Contents/Resources/licenses/molten-vk-.+',
          r'Contents/Resources/licenses/vulkan-loader-.+'] + ['Contents/Resources/' + d for d in DOCUMENTS]
-GAMES = ('usr/bin/rerun', 'rerun.exe', 'lib/arm64-v8a/librerun.so', 'Contents/MacOS/rerun')
+GAMES = ('usr/bin/rerun', 'bin/rerun.exe', 'lib/arm64-v8a/librerun.so', 'Contents/MacOS/rerun')
 # Parts that a build leaves out without a word when a library is not there: what stands in the program with them, and what is missing without
 PARTS = [(name, *part) for name in GAMES for part in (
     (b'WarriorSpy account v1', 'Online games (OpenSSL)'),  # game/online/spy/account.cpp
     (b'Xiph.Org libVorbis', 'music with the files of the PS3 version (Vorbis)'))]
 PARTS += [('usr/lib/libSDL2-2.0.so.0', part, f'{part.decode()} in SDL') for part in (
     b'libwayland-client.so', b'libdecor-0.so', b'libX11.so', b'libpulse', b'libpipewire-0.3.so', b'libasound.so', b'libudev.so', b'libdbus-1.so', b'hidraw')]
-PARTS += [('SDL2.dll', part, f'{part.decode(code)} in SDL') for part, code in (
+PARTS += [('bin/SDL2.dll', part, f'{part.decode(code)} in SDL') for part, code in (
     (b'wasapi', 'ascii'), (b'directsound', 'ascii'), ('XInput1_4.dll'.encode('utf-16-le'), 'utf-16-le'), ('hid.dll'.encode('utf-16-le'), 'utf-16-le'), (b'vulkan-1.dll', 'ascii'))]
 # Folders of a computer that built it, and keys
 FORBIDDEN = re.compile(rb'/home/[a-z]\w+/|/Users/\w+/|C:\\Users\\|-----BEGIN [A-Z ]*PRIVATE KEY')
@@ -45,6 +45,8 @@ def check(files, belongs):
     wrong = [f'does not belong there: {name}' for name in files if not any(re.fullmatch(one, name) for one in belongs)]
     wrong += [f'is missing: {one}' for one in belongs if not any(re.fullmatch(one, name) for name in files)]
     wrong += [f'{name} was built without {what}' for name, part, what in PARTS if part not in files.get(name, part)]
+    # The libraries are in bin, where Windows does not look for the program above
+    wrong += [f'ReRun.exe needs {name[4:]}' for name in files if name.endswith('.dll') and name[4:].encode() in files.get('ReRun.exe', b'')]
     for name, data in files.items():
         if name.endswith(('.exe', '.dll')): data = data.replace(LLVM_MINGW, b'')
         for found in {m.group(0) for m in FORBIDDEN.finditer(data)}:

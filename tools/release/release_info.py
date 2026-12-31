@@ -18,7 +18,7 @@ DOWNLOADS = """
 | For | File |
 |---|---|
 | Linux and Steam Deck: make it executable and start it | `ReRun-Linux-x86_64.AppImage` |
-| Windows: unpack it anywhere and start `rerun-launcher.exe` | `ReRun-Windows-x64-Portable.zip` |
+| Windows: unpack it anywhere and start `ReRun.exe` | `ReRun-Windows-x64-Portable.zip` |
 | macOS 15 or later on Apple Silicon: unpack it and move the app to Applications | `ReRun-macOS-arm64.zip` |
 | Android 9 or later, 64-bit ARM | `ReRun-Android.apk` |
 

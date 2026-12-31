@@ -36,7 +36,7 @@ Take the newest file from the [releases](https://github.com/FridiNaTor1/ReRun/re
 
 - **Linux, Steam Deck**: make the file executable (its properties, or `chmod +x`) and start it. On a Steam Deck do this in Desktop Mode. Settings → Add to Steam
   puts ReRun among your games, also for Game Mode.
-- **Windows**: unpack the whole folder somewhere you can write, not into Program Files, and start `rerun-launcher.exe`. The program is not signed, so Windows may warn the first time:
+- **Windows**: unpack the whole folder somewhere you can write, not into Program Files, and start `ReRun.exe`. The program is not signed, so Windows may warn the first time:
   More info → Run anyway. Everything stays in this folder: the game, your saved games and the settings.
 - **Android**: open the file and allow the installation. The phone needs a 64-bit ARM processor. Copy your disc image to it first.
 - **Mac**: unpack the file and move ReRun into your programs. It is not notarized by Apple, so the first start is refused. Then go to System Settings → Privacy & Security
@@ -122,7 +122,7 @@ ReRun keeps recordings of your last five matches, also of those that ended badly
 [issue](https://github.com/FridiNaTor1/ReRun/issues), say what happened, on which system and with which copy of the game, and add a report:
 in the launcher, About → Save report. On Android the system then asks which program shall have it. When the game has broken off, the launcher asks for it by itself. The report is one ZIP file with the logs of the
 last ten runs, the trace of a crash, the settings and the last recordings. It has no files of the game, no passwords and no addresses. The recordings have the players' names in
-them, and an issue is public: if somebody minds, take the folder `matches` out of the ZIP file first. Without the launcher's window: `rerun-launcher --report`.
+them, and an issue is public: if somebody minds, take the folder `matches` out of the ZIP file first. Without the launcher's window: `rerun-launcher --report`, on Windows `ReRun.exe --report`.
 
 What is in it can also be sent by itself:
 

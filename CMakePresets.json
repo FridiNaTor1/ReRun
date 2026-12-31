@@ -25,7 +25,7 @@
     }
   ],
   "buildPresets": [
-    {"name": "windows-cross", "configurePreset": "windows-cross", "jobs": 3, "targets": ["rerun", "rerun_install_cli", "rerun_launcher"]},
+    {"name": "windows-cross", "configurePreset": "windows-cross", "jobs": 3, "targets": ["rerun", "rerun_install_cli", "rerun_launcher", "rerun_start"]},
     {"name": "linux-release", "configurePreset": "linux-release", "jobs": 4},
     {"name": "linux-debug", "configurePreset": "linux-debug", "jobs": 4}
   ],

@@ -292,8 +292,8 @@ Install detectInstall() {
         return in;
     }
     in.kind = Kind::WindowsPortable;
-    in.target = exe;
-    in.staging = exe / ".update";
+    in.target = exe.parent_path();  // the programs are in its folder bin
+    in.staging = in.target / ".update";
 #elif defined(__APPLE__)
     const auto contents = exe.parent_path();
     const auto app = contents.parent_path();
@@ -417,7 +417,7 @@ Plan stage(const Release& r, Install in, const net::Progress& progress, const st
             if (!ok) {
                 fail("update_bad_package");
             }
-        } else if (!fs::is_regular_file(plan.source / "rerun-launcher.exe", ec) || packageKind(plan.source) != kindKey(in.kind)) {
+        } else if (!fs::is_regular_file(plan.source / "bin/rerun-launcher.exe", ec) || packageKind(plan.source / "bin") != kindKey(in.kind)) {
             fail("update_bad_package");
         }
     }
@@ -448,7 +448,7 @@ void apply(const Plan& plan, const Log& log, int attempts) {
 
 void startLauncher(const Plan& plan) {
 #ifdef _WIN32
-    const fs::path exe = plan.target / "rerun-launcher.exe";
+    const fs::path exe = plan.target / "bin" / "rerun-launcher.exe";
     std::wstring line = L"\"" + exe.wstring() + L"\"";
     STARTUPINFOW startup{};
     startup.cb = sizeof startup;
@@ -496,7 +496,7 @@ void launchHelper(const Plan& plan, bool restart) {
     std::error_code ec;
     fs::remove_all(helper, ec);
     fs::create_directories(helper);
-    for (const auto& e : fs::directory_iterator(plan.source)) {
+    for (const auto& e : fs::directory_iterator(plan.source / "bin")) {
         const std::string name = lower(textOf(e.path().filename()));
         if (name == "rerun-launcher.exe" || e.path().extension() == ".dll")
             fs::copy_file(e.path(), helper / e.path().filename(), fs::copy_options::overwrite_existing);
@@ -611,7 +611,9 @@ void writeResult(const Plan& plan, bool ok, const std::string& key, const std::s
     doc.emplace_back("version", plan.version);
     doc.emplace_back("from_version", plan.fromVersion);
     doc.emplace_back("key", key), doc.emplace_back("detail", detail);
-    writeWhole(resultFile(), writeLines(doc));
+    // The Windows helper runs in a folder of its own, where it does not see that the package is portable. The next start looks beside the program.
+    const fs::path file = plan.kind == Kind::WindowsPortable ? plan.target / resultFile().filename() : resultFile();
+    writeWhole(file, writeLines(doc));
 }
 
 std::optional<Result> takeResult() {
