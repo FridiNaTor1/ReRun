@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} PARA ENTRAR
+no_controller		SEM COMANDO
+back		VOLTAR
+select		ESCOLHER
+continue		CONTINUAR
+delete		APAGAR
+cancel		CANCELAR
+overwrite		SUBSTITUIR
+where_to_load		CARREGAR\nDE ONDE?
+which_to_load		QUAL É O JOGO?
+load_corrupt		Não dá para ler\n'%s' em %s.
+load_failed		Não foi possível\ncarregar o jogo.
+where_to_save		ONDE GUARDAR?
+free_blocks_many		ESPAÇO SUFICIENTE
+blocks_needed		ESPAÇO NECESSÁRIO %d
+nickname		COMO TE CHAMAS?
+already_there		'%s' já\nexiste em %s.
+which_icon		QUE IMAGEM\nQUERES USAR?
+saving		A guardar '%s'
+created		Guardaste '%s'
+saving_settings		A guardar opções
+saving_player		A guardar o jogo do jogador %d
+save_failed		Não foi possível\nguardar '%s'.\n{accept} Continuar\n{back} Tentar de novo
+retry		REPETIR
+create_failed		Não foi possível\ncriar este jogo.
+where_to_delete		APAGAR DE ONDE?
+which_to_delete		APAGAR QUAL JOGO?
+deleted		Apagaste '%s'
+delete_failed		Não foi possível\napagar '%s'.
+reconnect		Volta a ligar o\ncomando e prime\n{start}.
+continue_prompt		{accept} para continuar
+load_existing		Carregar jogo
+no_storage		Sem local para guardar
+no_games		Sem jogos
+default_name		JOGADOR
+icon		Imagem %d
+hard_disk		Jogos locais
+press_start		Prime {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Jogar
+credits		Créditos
+key_space		Espaço
+key_back		<<
+key_done		Feito
+race_locked		Vence numa arena de Pancadaria\npara desbloquear a Corrida.
+flags_locked		Vence em quatro arenas de\nPancadaria ou Corrida para\ndesbloquear o Rali das Bandeiras.
+select_arena		Qual é a arena?
+play_arena		JOGAR
+yes		Sim
+no		Não
+accept		ACEITAR
+enable		ATIVAR
+disable		DESATIVAR
+toggle		ALTERNAR
+weapons_all		TODAS
+weapons_melee		CORPO\nA CORPO
+weapons_range		TIRO
+weapons_movement		MOVI-\nMENTO
+weapons_hazard		PERIGO
+unlock_mode		Desbloqueios
+adjust_screen		Ajustar ecrã
+reset_settings		Repor opções
+help_unlock		Vence partidas\npara desbloquear\ncoisas novas!
+help_insane		%s!\nCarros a voar e\nrivais sem dó.
+help_difficulty		Velocidade dos\ncarros e perícia\ndo computador.
+help_computers		Escolhe Não\npara só jogarem\npessoas.
+help_weapons		Escolhe as armas\nque aparecem\nna arena.
+help_options		Muda as opções\nde todas as\nprovas.
+help_progress		Vê o que cada\npiloto já ganhou.
+help_music		Volume da música\n%d%%
+help_effects		Volume dos efeitos\n%d%%
+help_voices		Volume das vozes\n%d%%
+help_screen		Muda o tamanho\nou a posição\nda imagem.
+help_looks		Escolhe um estilo.\nEm uso\n%s
+help_reset		Repõe as opções\noriginais.
+help_look		Estilo atual\n%s
+progress		Ver progresso
+progress_where		Onde está o jogo guardado?
+progress_which		Qual é o jogo guardado?
+progress_character		Qual é a personagem?
+progress_weapon		Arma de %0\n%1
+weapon_open		desbloqueada
+weapon_locked		bloqueada
+arena_won		...esta personagem já venceu
+arena_not_won		...esta personagem ainda não venceu
+arena_locked		...bloqueada
+film_play		Ver %s
+film_finale		O final de %s
+progress_trouble		Não foi possível carregar o jogo
+of_player		%0 (jogador %1)
+pad_gone		Comando desligado
+pad_again		Volta a ligar o comando\ne prime {start}.
+pad_weapon		Disparar
+pad_personal		Arma pessoal
+pad_taunt		Provocar
+pad_horn		Buzina
+pad_radar		Radar
+pad_layout		Ver\ncontrolos
+pad_pause		Pausa
+pad_view		Mudar vista
+pad_reverse		Travar\nMarcha-atrás
+pad_ahead		Acelerar
+vibration		Vibração
+on		Sim
+off		Não
+help_vibration_on		Vibração ligada.
+help_vibration_off		Vibração desligada.
+loading		A carregar %s
+loading_demo		A carregar arena...
+countdown_go		Vai!
+meet_cast		Conhece os nossos heróis...
+preview_flags		Rali das Bandeiras!
+preview_race		Corrida!
+preview_take		Apanha uma bandeira
+preview_return		Leva-a ao círculo
+last_one		Última!
+laps_to_win		Voltas para vencer
+flag_points_to_win		Pontos para vencer
+laps_event		Vence quem completar\n%0 voltas primeiro!
+help_laps		Completa primeiro\n%0 voltas!
+flag_points_event		Leva as bandeiras ao círculo da vitória.\nQuanto mais levares de uma vez, mais pontos ganhas!\nGanha quem chegar primeiro aos %0 pontos!
+help_flag_points		Leva as bandeiras\nao círculo e faz\n%0 pontos!
+stunt_smacks		Pancadas em acrobacia x2!
+slide_smacks		Pancadas em derrapagem x2!
+flag_point		1 ponto
+flag_points		%0 pontos
+missed_gate		Portão perdido
+wrong_way		Sentido errado
+follow_arrow		Siga a seta
+driver		%s!
+quick_save		Jogo rápido
+trademark		TM
+no_films		Sem filmes
+help_film		{accept} Ver filme\n%s
+help_no_film		Escolhe um filme\ne prime {accept}.
+wins		%0%1 venceu!
+smacks		%d sopapos!
+wrap_up		RESULTADOS
+weapon_smacks		Sopapos por arma
+smacks_of_weapon		Sopapos
+go_on		continuar
+exit		sair
+replay		repetir
+won_race		Corrida
+won_flags		Rali das Bandeiras
+won_film		Filme: %s
+# Ours: the original has no such lines
+spy_in		Iniciar sessão
+spy_create		Criar conta
+spy_stay		Manter sessão iniciada
+spy_out		Terminar sessão
+spy_name		Nome da conta
+spy_rule		3 a 16 letras e algarismos, começando por uma letra
+spy_guest		Jogar como convidado
+spy_denied		Verifica o nome e a palavra-passe.
+spy_taken		Esse nome já está em uso.
+spy_later		Tenta mais tarde.
+spy_version		É necessária outra versão do jogo.
+spy_failed		Não foi possível ligar ao WarriorSpy.
+spy_storage		Não foi possível guardar o acesso neste dispositivo.
+spy_password		Verifica a palavra-passe da sala.
+spy_profile		Perfil
+spy_sync		Não foi possível sincronizar o progresso.
+spy_capacity		O servidor não aceita mais contas.
+spy_disabled		O jogo online está desativado neste servidor.
+spy_suspended		Esta conta está suspensa.
+spy_in_use		Esta conta já está online.
+spy_changed		A sala mudou. Atualiza a lista.
+own_page		Conta
+own_sees		Quem vê o que jogo
+own_friends		Amigos
+own_everybody		Todos
+own_nobody		Ninguém
+own_played		Tempo de jogo   %0 h %1 min
+spy_removed		Não podes ficar nesta sala.
+spy_timeout		O anfitrião não respondeu a tempo.
+spy_lost		Perdeu-se a ligação ao WarriorSpy.
+spy_edition		Esta sala exige a edição do anfitrião.
+spy_content		Faltam conteúdos. Escolhe uma sala com *.
+news_restart		O servidor reinicia em %0 minutos
+news_restart_one		O servidor reinicia em 1 minuto
+news_restart_now		O servidor está a reiniciar
+news_newer		Saiu a versão %0! Atualiza quando quiseres
+news_update		Saiu a versão %0! Atualiza em %1 minutos para continuares a jogar online
+news_update_one		Saiu a versão %0! Atualiza em 1 minuto para continuares a jogar online
+news_update_now		Saiu a versão %0! Atualiza para jogares online
+update_title		Hora de atualizar!
+update_needed		Esta é a versão %0. O WarriorSpy precisa da versão %1.
+update_how		Sai do jogo e atualiza-o no launcher.
+spy_restarting		O servidor está a reiniciar para uma atualização. O jogo volta a entrar sozinho.
+party		Grupo
+party_friends		Amigos
+party_add		Adicionar amigo
+party_choose		Escolher
+party_invite		Convidar
+party_uninvite		Cancelar o convite
+party_join		Entrar no grupo
+party_decline		Recusar
+party_accept		Aceitar
+party_befriend		Adicionar aos amigos
+party_unfriend		Remover dos amigos
+party_withdraw		Cancelar o pedido
+party_block		Bloquear
+party_leave		Sair do grupo
+party_remove		Remover do grupo
+party_follow		Seguir o líder
+party_offline		Offline
+party_online		Online
+party_lobby		Numa sala
+party_match		Numa partida
+party_elsewhere		Num grupo
+party_together		No teu grupo
+party_invited		Convidado
+party_declined		Recusado
+party_invites_you		Convida-te
+party_asks		Quer ser teu amigo
+party_waits		Ainda sem resposta
+party_leads		Líder
+party_stays		Fica para trás
+party_cannot		Não pode entrar
+party_invites		%0 convida-te para um grupo
+party_asked		%0 recebeu o teu pedido.
+party_nobody		Não há nenhum jogador chamado %0.
+party_many		A tua lista de amigos está cheia.
+party_full		O grupo está cheio.
+party_over		Esse grupo já não existe.
+party_no		Não funcionou.
+party_removed		Foste removido do grupo.
+party_places		Não há lugares para todo o grupo.
+party_cannot_come		%0 não pode entrar neste jogo.
+party_picks		%0 escolhe o jogo.
+party_account		Inicia sessão com uma conta\npara jogar com amigos.
+party_none		Convida amigos\ne joguem juntos.
+party_no_friends		Adiciona amigos pelo\nnome da conta.
+online_rooms		Partidas online
+online_create		Criar partida
+online_join		Entrar
+online_unique		Pilotos diferentes
+online_players		Jogadores
+online_ready		Pronto
+online_choose		Escolher piloto
+online_waiting		À espera
+online_watch		Assistir
+online_skip		Pular
+online_chat		Conversa
+online_send		Enviar
+online_password		Palavra-passe
+online_leave		Sair
+online_connecting		A ligar…
+online_refresh		Atualizar
+online_failed		Não foi possível entrar
+online_original		* Conteúdo original da Xbox sem %0
+online_full		Cheia
+online_phone		Em celulares, o limite é de %0 jogadores.
+online_content		Conteúdo
+content_original		Xbox original
+content_all		PS2 e HD
+content_only		Quem só tem a versão Xbox não pode entrar.
+content_held		%0 só tem a versão Xbox.
+online_sit		Jogador %0: prime {accept} para jogar aqui
+event		Prova
+arena		Arena
+room		Sala
+help_tournament		Três arenas seguidas.\nTodos os pontos\ncontam!
+help_players		Quantos jogadores\ncabem nesta sala.
+help_unique		Nenhum piloto\nrepetido. Só até\n10 jogadores.
+help_password		Só entra quem\na souber.
+help_room		Jogadores, tempo,\nconteúdo e\npalavra-passe.
+help_host		Cria a tua partida.\nOs outros encontram-na\nnesta lista.
+help_no_games		De momento não há\npartidas abertas.\nCria uma!
+help_spy_in		Usa a conta\nque já tens.
+help_spy_create		És novo aqui? Escolhe\num nome e uma\npalavra-passe.
+help_spy_stay		Sim: a partir de agora\neste dispositivo\ninicia sessão sozinho.
+help_spy_profile		O jogo guardado que\npertence à tua\nconta.
+help_spy_guest		Joga sem conta,\nsem amigos nem\nprogresso.
+help_own_sees		Quem pode ver quando\njogas, e o quê.
+help_spy_out		Termina a sessão\nneste dispositivo.
+needs_later		Para %0, usa a versão de PS2 ou mais recente.
+needs_overdrive		Para %0, escolhe as regras Overdrive.
+team_race		Corrida por equipas
+team_smacks		Pancadaria por equipas
+pickup		52 cêntimos
+team_race_event		Vence a primeira equipa a dar %0 voltas!\nSó corre um carro por equipa.
+help_team_race		Ajuda o teu piloto\na dar %0 voltas\nprimeiro!
+team_smacks_event		Vence a primeira equipa com %0 sopapos!
+help_team_smacks		Vence a primeira\nequipa com\n%0 sopapos!
+pickup_event		Ganha quem juntar primeiro 52 cêntimos!\nCada golpe custa-te moedas.
+help_pickup		Junta primeiro\n52 cêntimos!
+time_limit		Limite de tempo
+time_minutes		%0 min
+time_line		Limite de tempo: %0 min
+help_time		Depois deste tempo\nganha a melhor\npontuação.
+help_time_flags		Depois deste tempo\nninguém volta.\nGanha o último, ou\nquem tiver todas\nas bandeiras.
+time_wise		Um limite de tempo\né recomendado com\nmais de %0 jogadores.
+sudden_death		Morte súbita!
+sudden_note		Agora ninguém volta!
+still_in		Restam %0
+team		Equipa
+tournament		Torneio
+tournament_won		%0 vence o torneio!
+tournament_tie		Empate!
+tournament_decides		Decide %0
+tournament_open		Todos podem ganhar!
+discord_join		Junta-te ao nosso Discord!
+discord_open		Abrir ligação
+discord_talk		Junta-te à conversa
+tournament_next		Próximo nível
+tournament_gates		Portas
+team_wins		Vence a equipa %0!
+team.1		Laranja
+team.2		Azul
+team.3		Bigornas
+team.4		Bombas
+team.5		Caveiras
+team.6		Catos
+team.7		Ossos
+team.8		Peixes
+team.9		Raios
+team.10		Coroas
+team.11		Corações
+team.12		Fantasmas
+team.13		Engrenagens
+team.14		Ferraduras
+team.15		Foguetões
+team.16		Cogumelos
+racer		Piloto
+boss_bash		Boss Bash
+end_game		Sair do jogo
+sound_behind		Som em segundo plano
+help_sound_behind		Mantém o som\nquando mudas\nde janela.
+display		Imagem
+help_display		Ajusta a janela\ne os gráficos.
+automatic		Auto
+window		Janela
+window_window		Em janela
+window_borderless		Sem margens
+window_full		Ecrã inteiro
+help_window		Joga numa janela\nou em ecrã inteiro.
+monitor		Monitor
+help_monitor		Escolhe o ecrã\npara jogar.
+resolution		Resolução
+help_resolution		Só em ecrã inteiro.\nAuto usa a resolução\ndo ecrã.
+aspect		Proporção
+help_aspect		Auto preenche\na janela. Outras\nproporções podem\ncriar barras pretas.
+scale		Escala de imagem
+help_scale		Reduz para ganhar\nvelocidade e\nperder detalhe.
+samples		Suavização
+help_samples		Suaviza os contornos.\nReduz para ganhar\nvelocidade.
+vsync		Sincronização V
+help_vsync		Evita cortes na\nimagem. Desliga\npara uma resposta\nmais rápida.
+rate		Fotogramas/s
+rate_display		Igual ao ecrã
+rate_unlimited		Sem limite
+help_rate		Fotogramas por\nsegundo. Eram 30\nno jogo original.
+view		Campo de visão
+help_view		Quanto da arena\nconsegues ver.\n100% como no\noriginal.
+score_size		Tamanho do painel
+help_score_size		Ajusta o tamanho\ndos pontos e\ndos ícones.
+score_width		Largura do painel
+score_edges		Extremidades
+help_score_width		Posição de pontos\ne armas em\necrãs largos.
+two_players		Dois jogadores
+players_beside		Lado a lado
+players_above		Um sobre o outro
+help_two_players		Como dois jogadores\ndividem um ecrã\nlargo.
+lighting		Iluminação
+lighting_original		Original
+help_lighting		Use a luz da\nversão HD ou\nda sua versão.
+films		Filmes
+films_television		Televisão
+films_plain		Simples
+help_films		Veja os filmes\nnuma TV antiga\nou sem ela.
+lettering		Letras
+lettering_new		Novas
+lettering_original		Originais
+help_lettering		Escolhe as letras\nnovas ou as da\ntua versão.
+usual_display		Repor imagem
+help_usual_display		Repõe as opções\niniciais desta\npágina.
+# Controls
+controls		Controlos
+help_controls		Configura teclado,\nrato e comando.
+help_avatar		Escolhe a imagem\nao lado do teu\nnome.
+keys		Teclado e rato
+help_keys		Muda as teclas e\nos botões do rato.
+pad		Comando
+help_pad		Muda os botões\ndo comando.
+buttons		Ícones dos botões
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Teclado
+help_buttons		Auto segue o\núltimo dispositivo\nusado.
+help_buttons_player		Auto mostra o\ncomando deste\njogador.
+dead_zone		Zona morta
+help_dead_zone		Quanto moves\no manípulo até\nreagir. No original\neram 20%.
+keyboard		Teclado
+keyboard_shared		Com o comando 1
+keyboard_alone		Jogador à parte
+help_keyboard		Jogador à parte:\no comando 1 fica\npara o jogador 2.
+usual_controls		Repor controlos
+help_usual_controls		Repõe os controlos\ne as opções\ndesta página.
+usual_keys		Repor teclas
+usual_pad		Repor botões
+xbox_pad		Xbox original
+help_xbox_pad		Os botões da\nprimeira versão Xbox.
+help_usual_places		Repõe a disposição\ninicial.
+steer_left		Virar à esquerda
+steer_right		Virar à direita
+nose_up		Nariz para cima
+nose_down		Nariz para baixo
+help_place		Escolhe e prime\na nova tecla.\nMuda de posição\npara a esquerda\nou direita.
+help_place_pad		Escolhe e prime\no novo botão.\nMuda de posição\npara a esquerda\nou direita.
+press_key		Prime uma tecla\nou um botão\ndo rato.\n\n%s
+press_button		Prime um botão,\num gatilho ou\nmove o manípulo.\n\n%s
+swapped		Troca com\n%s
+left_without		Sem controlo\npara %s
+view_controls		Ver controlos
+help_view_controls		Mostra os\ncontrolos atuais.
+turn		Virar
+pitch		Inclinar
+drive		Conduzir
+stunt_up		Cambalhota
+stunt_down		Salto
+stunt_left		Desvio à esquerda
+stunt_right		Desvio à direita
+boost		Turbo
+name_right_shift		Shift D
+name_right_ctrl		Ctrl D
+name_right_alt		Alt Gr
+name_left_gui		Meta E
+name_right_gui		Meta D
+name_application		Menu
+name_printscreen		Impr
+name_scrolllock		Desl
+name_pause		Pausa
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Início
+name_misc1		Partilhar
+name_paddle1		Patilha 1
+name_paddle2		Patilha 2
+name_paddle3		Patilha 3
+name_paddle4		Patilha 4
+
+touch_size		Tamanho dos botões
+help_touch_size		Tamanho dos botões\ntáteis.
+touch_inset		Margem lateral
+help_touch_inset		Afasta os botões\ndos lados do ecrã.
+touch_lift		Altura dos botões
+help_touch_lift		Sobe os botões a\npartir da base\ndo ecrã.
+touch_opacity		Opacidade
+help_touch_opacity		Quanto consegues ver\natravés dos botões.
+touch_left		Canhoto
+help_touch_left		Conduz com o polegar\ndireito e dispara\ncom o esquerdo.
+name_touchpad		Painel tátil
+award_message		Conquista!
+award_messages_on		Mensagens: sim
+award_messages_off		Mensagens: não
+award_done		Em %0
+award_open		Ainda não
+award_hidden		Segredo
+award_hidden_text		Só a verás quando a tiveres.
+award_not_here		A tua versão do jogo não tem o que é preciso.
+award_other_rules		Só com as regras Overdrive.
+rule_set		Regras
+overdrive_rules		Overdrive
+xbox_rules		Xbox original
+help_overdrive_rules		Como na PS2 e em HD:\nacrobacias e turbos,\nvoltas, e pontos por\nbandeiras entregues.
+help_xbox_rules		O jogo da Xbox de 2001:\nsem acrobacias nem turbos,\nportões em vez de voltas,\n4 bandeiras juntas vencem.
+# Numbered entries in the order of CelText.txt.
+cel.7		Conhece a malta de hoje!
+cel.9		Morteiro
+cel.10		Cimitarra
+cel.11		Machado
+cel.12		Taco de basebol
+cel.13		Granada
+cel.14		Luvas de boxe
+cel.15		Canhões de bordo
+cel.16		Metralhadora Gatling
+cel.17		Motosserra
+cel.18		Bombas de fragmentação
+cel.19		Besta de dinamite
+cel.20		Triturador
+cel.21		Aspirador
+cel.22		Dardo
+cel.23		Raio gelado
+cel.24		Marreta
+cel.25		Arpão
+cel.26		Helicóptero de ataque
+cel.27		Ovelha TNT
+cel.28		Cutelos
+cel.29		Camuflagem
+cel.30		Serra circular
+cel.31		Mina nuclear
+cel.32		Arma pessoal
+cel.33		Buraco portátil
+cel.34		Foguetão
+cel.35		Míssil teleguiado
+cel.36		Raio encolhedor
+cel.37		Metralhadora Thompson
+cel.38		Mola
+cel.39		Relâmpago
+cel.40		Laser
+cel.41		Todas
+cel.42		Corpo a corpo
+cel.43		Tiro
+cel.44		Movimento
+cel.45		Perigo
+cel.46		Pancadaria
+cel.47		Corrida
+cel.48		Rali das Bandeiras
+cel.49		Ganha quem der primeiro %0 sopapos!
+cel.50		Ganha quem passar %0 portas primeiro!
+cel.51		Leva quatro bandeiras ao círculo\nda vitória antes dos outros!
+cel.52		Dá primeiro\n%0 sopapos!
+cel.53		Passa primeiro\npor %0 portas!
+cel.54		Leva primeiro\nquatro bandeiras\nao círculo da vitória!
+cel.55		Aprendiz
+cel.56		Profissional
+cel.57		Maluco
+cel.58		Nunca
+cel.59		Lento
+cel.60		Normal
+cel.61		Rápido
+cel.62		Arena: %0\n(%1)
+cel.63		Arma: %0
+cel.64		Personagem e veículo:\n%0
+cel.65		Parabéns!
+cel.66		Olha o que desbloqueaste!
+cel.67		Começar
+cel.68		Filmes de abertura
+cel.69		A carregar...
+cel.70		Começar jogo
+cel.71		Entrar
+cel.72		Jogo rápido
+cel.73		Criar/Carregar
+cel.74		Jogador
+cel.75		Dificuldade
+cel.76		Continuar
+cel.77		À espera de %0...
+cel.78		Ajusta a imagem\naté veres as\nduas Violet.\nEscala %.2f
+cel.79		Move a imagem\naté veres as\nduas Violet.\nx=%d, y=%d
+cel.80		Esta prova ainda está bloqueada.
+cel.81		Escolhe a prova
+cel.82		Esta arena ainda está bloqueada.
+cel.83		Escreve o nome
+cel.84		Escolhe um jogo guardado
+cel.85		Escolhe uma alcunha\nou inventa outra.
+cel.86		Alcunhas
+cel.87		Novo nome
+cel.88		Escolhe uma imagem\npara o teu jogo.
+cel.89		Sem jogos
+cel.90		Armazenamento
+cel.91		OK
+cel.92		Criar
+cel.93		Criar novo
+cel.94		Apagar
+cel.95		Apagar existente
+cel.96		Apagar '%0'\nde vez?
+cel.97		ativo
+cel.98		inativo
+cel.99		Ativar todas
+cel.100		Desativar todas
+cel.101		Ativar corpo a corpo
+cel.102		Desativar corpo a corpo
+cel.103		Ativar tiro
+cel.104		Desativar tiro
+cel.105		Ativar movimento
+cel.106		Desativar movimento
+cel.107		bloqueado
+cel.108		Continuar
+cel.109		Recomeçar
+cel.110		Recomeçar?
+cel.111		Opções
+cel.112		Opções da prova
+cel.113		Repor opções
+cel.114		Com estas opções\nnão ganhas nada.\nAtiva Desbloqueios\npara ganhar\ncoisas novas.
+cel.115		Ajustar tamanho
+cel.116		Mover imagem
+cel.117		Sair
+cel.118		Sair?
+cel.119		EM PAUSA
+cel.120		Sim
+cel.121		Não
+cel.122		Mostrar radar
+cel.123		Mostrar texto
+cel.124		Ouvir vozes
+cel.125		Mostrar sopapos
+cel.126		Juntar bandeiras
+cel.127		Música
+cel.128		Efeitos
+cel.129		Vozes
+cel.130		Armas
+cel.131		Menu principal
+cel.132		Carros do computador
+cel.133		Portas para vencer
+cel.134		Sopapos para vencer
+cel.135		Oeste Selvagem e Lanudo
+cel.136		Vale da Morte
+cel.137		Planalto da Loucura
+cel.138		Pântano da Porrada
+cel.139		Templo da Bomba
+cel.140		O Totó e o Vulcão
+cel.141		Baile de Monstros
+cel.142		Castelo do Conde
+cel.143		Framboesa Boémia
+cel.144		Balbúrdia 5
+cel.145		Lunáticos
+cel.146		Estrelas Cadentes
+cel.147		Deserto
+cel.148		Selva
+cel.149		Transilvânia
+cel.150		Espaço
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Bico Sujo
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Conde Earl
+cel.160		Brian, o Cérebro
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Bico Sujo
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		Hoje às 8
+cel.172		Na Ribalta
+cel.173		Dose de Macho
+cel.174		Olho da Rua
+cel.175		555-DOMX
+cel.176		Que Galinheiro!
+cel.177		Zogar ao Aparelho!
+cel.178		M.E.A.T.
+cel.179		O Meio-Irmão
+cel.180		Chef Relâmpago
+cel.181		A Cabana de Trix
+cel.182		Escava Comigo
+cel.183		Só Bruce
+cel.184		Estilos de imagem
+cel.185		Estilo: %0
+cel.186		Plástico
+cel.187		Esboço a lápis
+cel.188		TV a preto e branco
+cel.189		Quadro de giz
+cel.190		Desenho (inicial)
+cel.191		Ver progresso
+language		Idioma
+help_language		Escolhe o idioma\ndos menus.
+language_system		Sistema
+language_name		Português
+# Stunts and achievements
+tip.598		Dica: %0
+tip.600		As acrobacias contam! Com %0 podes desviar-te, dar cambalhotas ou saltar.
+tip.601		Acerta nos rivais durante uma acrobacia ou derrapagem e marcas a dobrar!
+tip.602		Dá cambalhotas e apanha vida para encheres a barra de turbo. Usa %0 para disparar o turbo.
+tip.603		Se te desviares, sofres menos danos.
+tip.604		Salta por cima dos alçapões e das lombas para não ires pelos ares.
+tip.605		Junta o Morteiro da Violet a uma cambalhota para voares como um foguete e pontuares a dobrar!
+tip.606		A alta velocidade, trava a fundo e vira de repente para derrapar.
+tip.607		Truque de mestre! Dá uma cambalhota na subida e vais parar às nuvens!
+tip.613		Combina turbo e cambalhotas para chegar a zonas secretas ou despistar os rivais.
+tip.614		Usa %0 para te orientares no ar.
+tip.623		Dinamite no carro? Desvia-te mesmo antes da explosão para não levares com ela em cheio.
+tip.624		Acertaste com a Besta de dinamite? Desvia-te para os sopapos valerem a dobrar!
+tip.628		No Castelo do Conde, salta o fosso. É mais rápido do que ir pela ponte.
+tip.635		A barra de turbo fica no canto inferior direito do ecrã.
+action.right_stick		Manípulo direito
+action.forward_stunt		Acrobacia em frente
+action.stunt		Acrobacia
+action.do_stunts		Faz acrobacias!
+action.powerslide		Derrapagem
+achievements		Conquistas
+help_achievements		Vê as tuas conquistas.
+achievement.0.name		Estrela animada
+achievement.0.detail		Vence em todas as arenas em todos os modos
+achievement.1.name		Sangue novo
+achievement.1.detail		Vence numa arena qualquer
+achievement.2.name		Mão pesada
+achievement.2.detail		Vence em todas as arenas de Pancadaria
+achievement.3.name		Pé de chumbo
+achievement.3.detail		Vence em todas as arenas de Corrida
+achievement.4.name		Colecionista
+achievement.4.detail		Vence em todas as arenas do Rali das Bandeiras
+achievement.5.name		Grande final
+achievement.5.detail		Vence 12 partidas diferentes com a mesma personagem
+achievement.6.name		Manda-chuva
+achievement.6.detail		Fica em primeiro em cada arena do Deserto em Pancadaria, Corrida e Rali das Bandeiras
+achievement.7.name		Rei da derrapagem
+achievement.7.detail		Em Pancadaria, trava para derrapar e acerta num rival durante a derrapagem para pontuares a dobrar
+achievement.8.name		De pernas para o ar
+achievement.8.detail		Ganha 10 turbos numa partida com cambalhotas para a frente
+achievement.9.name		Não me apanhas!
+achievement.9.detail		Faz 10 desvios laterais numa partida
+achievement.10.name		Cilindro compressor
+achievement.10.detail		Esmaga 3 rivais diferentes com desvios laterais numa só Corrida
+achievement.11.name		Sem favoritos
+achievement.11.detail		Vence em Pancadaria marcando pontos com pelo menos 10 armas diferentes
+achievement.12.name		Purista
+achievement.12.detail		Vence em Pancadaria usando só a arma favorita da tua personagem
+achievement.13.name		Nitro
+achievement.13.detail		Vence uma Corrida em que usaste o turbo 20 vezes
+achievement.14.name		Açambarcador
+achievement.14.detail		Vence o Rali das Bandeiras com pelo menos duas entregas de 3 ou mais bandeiras de cada vez
+achievement.15.name		Coiote matreiro
+achievement.15.detail		No Vale da Morte, usa o ataque básico para acertar no alvo e deixar cair o peso de 100 toneladas sobre um rival
+no_vulkan		O ReRun desenha com Vulkan e nenhuma placa gráfica deste computador o suporta.\nQuase sempre basta um controlador mais recente para a placa gráfica.
+stopped		O ReRun teve de parar:\n%0
+stopped_files		Falta um ficheiro do jogo ou está danificado:\n%0\nQuase sempre basta instalar o jogo de novo no lançador.

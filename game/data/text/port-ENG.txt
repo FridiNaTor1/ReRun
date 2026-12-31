@@ -1,0 +1,737 @@
+# UTF-8. Key, source, text. Separate with tabs. Use \n for line breaks.
+# Keep {accept}, {back}, {start}, {again} and {friends} for the button pictures.
+# Source addresses refer to Xbox USA. Only the key is used for translation.
+join_prompt		PRESS {accept} TO JOIN
+no_controller	w277ae0	NO CONTROLLER
+back	w275d90	BACK
+select	w276480	SELECT
+continue	w275b0c	CONTINUE
+delete	w2772d0	DELETE
+cancel	w2776a8	CANCEL
+overwrite	w2776b8	OVERWRITE
+where_to_load	w277a98	LOAD THE GAME\nFROM WHERE?
+which_to_load	w277a5c	WHICH GAME?
+load_corrupt	w276580	Can't read '%s'\nin %s.
+load_failed	w276490	Couldn't load\nthis game.
+where_to_save	w2779c0	WHERE TO SAVE?
+free_blocks_many	w277994	ENOUGH SPACE
+blocks_needed	w277950	SPACE NEEDED %d
+nickname	w277728	WHAT IS\nYOUR NAME?
+already_there	w2776d0	'%s' already\nexists in %s.
+which_icon	w27766c	WHICH PICTURE\nFOR YOUR GAME?
+saving	w277654	Saving '%s'
+created	w277558	Saved '%s'
+saving_settings	w2768e0	Saving options
+saving_player	w2768c8	Saving player %d's game
+save_failed		Couldn't save\n'%s'.\n{accept} Continue\n{back} Try again
+retry	w2766c4	TRY AGAIN
+create_failed	w27736c	Couldn't create\nthis save.
+where_to_delete	w277318	DELETE FROM WHERE?
+which_to_delete	w2772e0	DELETE WHICH GAME?
+deleted	w27729c	Deleted '%s'
+delete_failed	w2771fc	Couldn't delete\n'%s'.
+reconnect	w277180	Reconnect your\ncontroller and\npress {start}.
+continue_prompt		Press {accept} to continue
+load_existing	w279ce4	Load a game
+no_storage	w279b58	No save location
+no_games	w279b44	No games
+default_name	w279ccc	PLAYER
+icon	w279cac	Picture %d
+hard_disk	w27a1b0	Local saves
+press_start	w276ee4	Press {start}
+copyright	w276298	Copyright 2001 Pseudo Interactive Inc.
+play	w276f34	Play
+credits	w276f24	Credits
+key_space	w27a5b4	Space
+key_back	w27a854	<<
+key_done	w27a6c0	Done
+race_locked	w275e78	Win any Smack Attack arena\nto unlock Gate Relay.
+flags_locked	w275dc0	Win four arenas in Smack Attack\nor Gate Relay to unlock Flag Rally.
+select_arena	w2760b0	Which Arena?
+play_arena	w2760a4	PLAY
+yes	w2799a4	Yes
+no	w27999c	No
+accept	w27606c	ACCEPT
+enable	w276114	ENABLE
+disable	w276124	DISABLE
+toggle	w276104	TOGGLE
+weapons_all	w27513c	ALL
+weapons_melee	w275130	MELEE
+weapons_range	w275124	RANGE
+weapons_movement	w27510c	MOVE-\nMENT
+weapons_hazard	w2750fc	HAZARD
+unlock_mode	w2799ac	Unlock Mode
+adjust_screen	w2799f4	Adjust Screen
+reset_settings	w2799c4	Reset Options
+help_unlock	w2753b8	Win matches to\nunlock new stuff!
+help_insane	w275320	%s!\nFast cars and\nmerciless rivals.
+help_difficulty	w2752a0	How fast the cars\nare and how the\ncomputer drives.
+help_computers	w275240	Choose No for a\nmatch with human\ndrivers only.
+help_weapons	w2751d0	Choose what can\nbe found in the\narena.
+help_options	w275180	Change settings\nfor all events.
+help_progress	w275750	See what each\ndriver has won.
+help_music	w2756f8	Music volume\n%d%%
+help_effects	w275690	Effects volume\n%d%%
+help_voices	w275638	Voice volume\n%d%%
+help_screen	w2754f8	Resize or move\nthe picture.
+help_looks	w275488	Choose a style.\nNow using\n%s
+help_reset	w275400	Restore the\ndefault options.
+help_look	w2757ec	Current style\n%s
+progress	w276e30	View Progress
+progress_where	w276df0	Where is the saved game?
+progress_which	w276db8	Which saved game?
+progress_character	w276d74	Which character?
+progress_weapon	w276d2c	%0's weapon is %1
+weapon_open	w276d50	unlocked
+weapon_locked	w276d64	locked
+arena_won	w276cf4	...won by this character
+arena_not_won	w276c98	...not won by this character yet
+arena_locked	w276ce0	...locked
+film_play	w276c6c	Play %s
+film_finale	w276618	The Finale of %s
+progress_trouble	w276e4c	Couldn't load the game
+of_player	w276e94	%0 (player %1)
+pad_gone	w277f88	Controller disconnected
+pad_again	w277180	Reconnect your controller\nand press {start}.
+pad_weapon	c28311c	Fire weapon
+pad_personal	c283110	Personal weapon
+pad_taunt	c283108	Taunt
+pad_horn	c283100	Horn
+pad_radar	c2830f8	Radar
+pad_layout	c2830e4	View\ncontrols
+pad_pause	c2830dc	Pause
+pad_view		Change view
+pad_reverse	c2830cc	Brake\nReverse
+pad_ahead	c2830c0	Accelerate
+vibration	w279a20	Vibration
+on	w279a18	On
+off	w279a10	Off
+help_vibration_on	w2755d0	Vibration is on.
+help_vibration_off	w275568	Vibration is off.
+loading	w279df0	Loading %s
+loading_demo	w279e0c	Loading arena...
+countdown_go		Go!
+meet_cast		Meet the Heroic cast...
+preview_flags		Flag Rally!
+preview_race		Gate Relay!
+preview_take		Pick Up A Flag
+preview_return		Bring it to the Circle
+last_one	c289d0c	Final!
+laps_to_win		Laps to Win
+flag_points_to_win		Points to Win
+laps_event		First to finish %0 laps wins!
+help_laps		First to finish\n%0 laps wins!
+flag_points_event		Bring flags to the winner's circle!\nMore at once count for much more.\nFirst to %0 points wins!
+help_flag_points		Bring flags to the\nwinner's circle!\nFirst to %0\npoints wins!
+stunt_smacks		Stunt Smacks X2!
+slide_smacks		Powerslide Smacks X2!
+flag_point		1 point
+flag_points		%0 points
+missed_gate		You missed a gate!
+wrong_way		Turn around!
+follow_arrow		Follow the arrow!
+driver	w2b29fc	%s!
+quick_save	w279f9c	Just Playing
+trademark	w275174	TM
+no_films	w279820	No movies
+help_film	w276364	{accept} Play movie\n%s
+help_no_film	w276310	Pick a movie\nand press {accept}.
+wins	w288cd8	%0%1 wins!
+smacks	w288d04	%d smacks!
+wrap_up	w288cc8	RESULTS
+weapon_smacks		Weapon Smacks
+smacks_of_weapon		Smacks
+go_on	w288cb4	continue
+exit	w288c6c	exit
+replay	w288c5c	replay
+won_race	w288c38	Gate Relay
+won_flags	w288c14	Flag Rally
+won_film	w288c00	Film: %s
+# Ours: the original has no such lines
+spy_in		Sign in
+spy_create		Create account
+spy_stay		Stay signed in
+spy_out		Sign out
+spy_name		Account name
+spy_rule		3 to 16 letters and digits, starting with a letter
+spy_guest		Play as a guest
+spy_denied		Check your name and password.
+spy_taken		That name is taken.
+spy_later		Try again later.
+spy_version		A different game version is required.
+spy_failed		Could not connect to WarriorSpy.
+spy_storage		Could not save the sign-in on this device.
+spy_password		Check the room password.
+spy_profile		Profile
+spy_sync		Could not sync your progress.
+spy_capacity		The server cannot accept more accounts.
+spy_disabled		Online play is disabled on this server.
+spy_suspended		This account is suspended.
+spy_in_use		This account is already online.
+spy_changed		The room changed. Refresh the list.
+own_page		Account
+own_sees		Who sees what I play
+own_friends		Friends
+own_everybody		Everybody
+own_nobody		Nobody
+own_played		Play time   %0 h %1 min
+spy_removed		You cannot stay in this room.
+spy_timeout		The host did not respond in time.
+spy_lost		Lost connection to WarriorSpy.
+spy_edition		This room requires the host’s edition.
+spy_content		You need more game content. Choose a * room.
+news_restart		The server restarts in %0 minutes
+news_restart_one		The server restarts in 1 minute
+news_restart_now		The server is restarting
+news_newer		Version %0 is out! Update when you like
+news_update		Version %0 is out! Update within %1 minutes to keep playing online
+news_update_one		Version %0 is out! Update within 1 minute to keep playing online
+news_update_now		Version %0 is out! Update to play online
+update_title		Time to update!
+update_needed		This is version %0. WarriorSpy needs version %1.
+update_how		Quit the game and update it in the launcher.
+spy_restarting		The server is restarting for an update. The game signs in again by itself.
+party		Party
+party_friends		Friends
+party_add		Add a friend
+party_choose		Choose
+party_invite		Invite
+party_uninvite		Take back the invitation
+party_join		Join the party
+party_decline		Decline
+party_accept		Accept
+party_befriend		Add as a friend
+party_unfriend		Remove friend
+party_withdraw		Take back the request
+party_block		Block
+party_leave		Leave the party
+party_remove		Remove from the party
+party_follow		Follow the leader
+party_offline		Offline
+party_online		Online
+party_lobby		In a lobby
+party_match		In a match
+party_elsewhere		In a party
+party_together		In your party
+party_invited		Invited
+party_declined		Declined
+party_invites_you		Invites you
+party_asks		Wants to be friends
+party_waits		No answer yet
+party_leads		Leads
+party_stays		Stays behind
+party_cannot		Cannot join
+party_invites		%0 invites you to a party
+party_asked		%0 got your friend request.
+party_nobody		There is no player called %0.
+party_many		Your friends list is full.
+party_full		The party is full.
+party_over		That party is over.
+party_no		That did not work.
+party_removed		You were removed from the party.
+party_places		There are not enough places for the whole party.
+party_cannot_come		%0 cannot join this game.
+party_picks		%0 picks the game.
+party_account		Sign in with an account\nto play with friends.
+party_none		Invite friends\nand play together.
+party_no_friends		Add friends\nby their account name.
+online_rooms		Online games
+online_create		Host a game
+online_join		Join
+online_unique		One of each driver
+online_players		Players
+online_ready		Ready
+online_choose		Pick a driver
+online_waiting		Waiting
+online_watch		Watch
+online_skip		Skip
+online_chat		Chat
+online_send		Send
+online_password		Password
+online_leave		Leave
+online_connecting		Connecting…
+online_refresh		Refresh
+online_failed		Could not join
+online_original		* Original Xbox content without %0
+online_full		Full
+online_phone		Phones support up to %0 players.
+online_content		Content
+content_original		Original Xbox
+content_all		PS2 and HD
+content_only		Players with only the Xbox version cannot join.
+content_held		%0 has only the Xbox version.
+online_sit		Player %0: press {accept} to play here
+event		Event
+arena		Arena
+room		Room
+help_tournament		Three arenas in a\nrow. All points\ncount!
+help_players		How many players\nfit in this room.
+help_unique		No driver twice.\nOnly for up to\n10 players.
+help_password		Only players who\nknow it can join.
+help_room		Players, time,\ncontent and\npassword.
+help_host		Set up your own\ngame. Others find\nit in this list.
+help_no_games		Nobody is hosting\na game right now.\nHost one!
+help_spy_in		Use the account\nthat you have.
+help_spy_create		New here? Pick\na name and\na password.
+help_spy_stay		Yes: this device\nsigns in by itself\nfrom now on.
+help_spy_profile		The saved game that\ngoes with your\naccount.
+help_spy_guest		Play without an\naccount. Friends\nand progress stay\nout of it.
+help_own_sees		Who can see when\nyou play, and what.
+help_spy_out		Leave your account\non this device.
+needs_later		For %0, use the PS2 version or newer.
+needs_overdrive		Use Overdrive rules for %0.
+team_race		Team Gate Relay
+team_smacks		Team Smack Attack
+pickup		52 Pickup
+team_race_event		First team to finish %0 laps wins!\nOnly one car of each team races.
+help_team_race		Get your racer\nthrough %0 laps\nfirst!
+team_smacks_event		First team to %0 smacks wins!
+help_team_smacks		First team to\n%0 smacks wins!
+pickup_event		First to collect 52 cents wins!\nEvery hit costs you coins.
+help_pickup		First to collect\n52 cents wins!
+time_limit		Time limit
+time_minutes		%0 min
+time_line		Time limit: %0 min
+help_time		After this time\nthe best score\nwins.
+help_time_flags		After this time\nnobody comes back.\nThe last one left\nwins, or whoever has\nall the flags.
+time_wise		A time limit is\nrecommended with\nmore than %0\nplayers.
+sudden_death		Sudden death!
+sudden_note		Nobody comes back now!
+still_in		%0 left
+team		Team
+tournament		Tournament
+tournament_won		%0 wins the tournament!
+tournament_tie		Tie!
+tournament_decides		%0 decides
+tournament_open		Everybody can win!
+discord_join		Join our Discord!
+discord_open		Open link
+discord_talk		Join the conversation
+tournament_next		Next Level
+tournament_gates		Gates
+team_wins		Team %0 wins!
+team.1		Orange
+team.2		Blue
+team.3		Anvils
+team.4		Bombs
+team.5		Skulls
+team.6		Cacti
+team.7		Bones
+team.8		Fish
+team.9		Lightning
+team.10		Crowns
+team.11		Hearts
+team.12		Ghosts
+team.13		Gears
+team.14		Horseshoes
+team.15		Rockets
+team.16		Mushrooms
+racer		Racer
+boss_bash		Boss Bash
+end_game		Quit to Desktop
+sound_behind		Background Sound
+help_sound_behind		Keep playing sound\nwhen you switch\nwindows.
+display		Display
+help_display		Adjust the window\nand graphics.
+automatic		Auto
+window		Window
+window_window		Windowed
+window_borderless		Borderless
+window_full		Full Screen
+help_window		Play in a window\nor fill the screen.
+monitor		Monitor
+help_monitor		Choose the screen\nfor the game.
+resolution		Resolution
+help_resolution		Full screen only.\nAuto uses your\nscreen's resolution.
+aspect		Aspect Ratio
+help_aspect		Auto fills the\nwindow. Other\nratios may add\nblack bars.
+scale		Render Scale
+help_scale		Lower the scale\nfor more speed\nand less detail.
+samples		Anti-Aliasing
+help_samples		Smooth jagged\nedges. Lower is\nfaster.
+vsync		VSync
+help_vsync		Prevents tearing.\nTurn off for\nfaster response.
+rate		Frame Rate
+rate_display		Match Display
+rate_unlimited		No Limit
+help_rate		Frames per second.\nThe original ran\nat 30.
+view		Field of View
+help_view		How much of the\narena you see.\n100% matches\nthe original.
+score_size		HUD Size
+help_score_size		Resize the score,\nweapon and driver\nicons.
+score_width		HUD Width
+score_edges		Edges
+help_score_width		Position the score\nand weapon on\nwide screens.
+two_players		Two Players
+players_beside		Side by side
+players_above		Stacked
+help_two_players		Split a wide screen\ndown the middle or\nacross.
+lighting		Lighting
+lighting_original		Original
+help_lighting		Use the lighting\nfrom HD or from\nyour edition.
+films		Films
+films_television		Television
+films_plain		Plain
+help_films		Watch films on an\nold television or\nwithout it.
+lettering		Lettering
+lettering_new		New
+lettering_original		Original
+help_lettering		Use the new letters\nor those of your\nedition.
+usual_display		Reset Display
+help_usual_display		Restore the default\ndisplay settings.
+# Controls
+controls		Controls
+help_controls		Set up keys,\nmouse and\ncontroller.
+help_avatar		Choose the picture\nbeside your name.
+keys		Keyboard and Mouse
+help_keys		Change keys and\nmouse buttons.
+pad		Controller
+help_pad		Change controller\nbuttons.
+buttons		Button Icons
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Keyboard
+help_buttons		Auto follows the\nlast device used.
+help_buttons_player		Auto shows what\nthis player holds.
+dead_zone		Dead Zone
+help_dead_zone		How far the stick\nmoves before it\nregisters. Original\nsetting is 20%.
+keyboard		Keyboard
+keyboard_shared		With Controller 1
+keyboard_alone		Separate Player
+help_keyboard		With a separate\nplayer, the first\ncontroller goes to\nplayer 2.
+usual_controls		Reset Controls
+help_usual_controls		Reset all controls\nand settings on\nthis page.
+usual_keys		Reset Keys
+usual_pad		Reset Buttons
+xbox_pad		Original Xbox Buttons
+help_xbox_pad		The buttons of the\nfirst Xbox version.
+help_usual_places		Restore the\ndefault layout.
+steer_left		Steer Left
+steer_right		Steer Right
+nose_up		Nose Up
+nose_down		Nose Down
+help_place		Select, then press\nthe new key. Move\nleft or right to\nswitch slots.
+help_place_pad		Select, then press\nthe new button.\nMove left or right\nto switch slots.
+press_key		Press a key or a\nmouse button.\n\n%s
+press_button		Press a button or\ntrigger, or move\na stick.\n\n%s
+swapped		Swapped with\n%s
+left_without		No input left for\n%s
+view_controls		View Controls
+help_view_controls		Show your current\ncontrols.
+turn		Turn
+pitch		Pitch
+drive		Drive
+stunt_up		Flip
+stunt_down		Hop
+stunt_left		Dodge Left
+stunt_right		Dodge Right
+boost		Turbo Boost
+name_right_shift		R Shift
+name_right_ctrl		R Ctrl
+name_right_alt		R Alt
+name_left_gui		L Meta
+name_right_gui		R Meta
+name_application		Menu
+name_printscreen		Print
+name_scrolllock		Scroll
+name_pause		Pause
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Home
+name_misc1		Share
+name_paddle1		Paddle 1
+name_paddle2		Paddle 2
+name_paddle3		Paddle 3
+name_paddle4		Paddle 4
+name_touchpad		Touch Pad
+award_message		Achievement!
+award_messages_on		Messages: On
+award_messages_off		Messages: Off
+award_done		Done %0
+award_open		Not yet
+award_hidden		Secret
+award_hidden_text		You will see when you have it.
+award_not_here		Your version of the game does not have what this takes.
+award_other_rules		Needs the Overdrive rules.
+rule_set		Rules
+overdrive_rules		Overdrive
+xbox_rules		Original Xbox
+help_overdrive_rules		As on PS2 and in HD:\nstunts and boosts,\nlaps, and points for\nflags you bring in.
+help_xbox_rules		The Xbox game of 2001:\nno stunts or boosts,\ngates instead of laps,\n4 flags at once to win.
+touch_size		Touch Size
+help_touch_size		Size of the touch\ncontrols.
+touch_inset		Touch Inset
+help_touch_inset		Move the controls\naway from the sides.
+touch_lift		Touch Height
+help_touch_lift		Raise the controls\nabove the lower edge.
+touch_opacity		Touch Opacity
+help_touch_opacity		How much you can see\nthrough the buttons.
+touch_left		Left Handed
+help_touch_left		Steer with your right\nthumb and fire with\nyour left.
+# Numbered entries in the order of CelText.txt. The five extra weapons use the empty Xbox slots.
+cel.7		Meet today's contestants!
+cel.9		Mortar
+cel.10		Scimitar
+cel.11		Axe
+cel.12		Baseball Bat
+cel.13		Grenade
+cel.14		Boxing Gloves
+cel.15		Broadside Cannons
+cel.16		Chain Gun
+cel.17		Chainsaw
+cel.18		Cluster Bombs
+cel.19		Dynamite Crossbow
+cel.20		Woodchipper
+cel.21		Vacuum
+cel.22		Javelin
+cel.23		Freeze Ray
+cel.24		Sledgehammer
+cel.25		Harpoon
+cel.26		Gunship
+cel.27		TNT Sheep
+cel.28		Cleavers
+cel.29		Cloak
+cel.30		Buzz Saw
+cel.31		Nuclear Mine
+cel.32		Personal Weapon
+cel.33		Portable Hole
+cel.34		Rocket Booster
+cel.35		Seeking Missile
+cel.36		Shrink Ray
+cel.37		Tommy Gun
+cel.38		Spring
+cel.39		Lightning
+cel.40		Laser
+cel.41		All
+cel.42		Melee
+cel.43		Range
+cel.44		Movement
+cel.45		Hazard
+cel.46		Smack Attack
+cel.47		Gate Relay
+cel.48		Flag Rally
+cel.49		First to %0 smacks wins!
+cel.50		First through %0 gates wins!
+cel.51		Be first to bring four flags\nto the winner's circle!
+cel.52		First to %0\nsmacks wins!
+cel.53		First through\n%0 gates wins!
+cel.54		Be first to bring\nfour flags to the\nwinner's circle!
+cel.55		Toon Training
+cel.56		Toon Pro
+cel.57		Insane Toon
+cel.58		Never
+cel.59		Slow
+cel.60		Normal
+cel.61		Fast
+cel.62		Arena: %0\n(%1)
+cel.63		Weapon: %0
+cel.64		Character and Vehicle:\n%0
+cel.65		Congratulations!
+cel.66		Here's what you've unlocked!
+cel.67		Start
+cel.68		Intro Movies
+cel.69		Loading...
+cel.70		Start game
+cel.71		Join
+cel.72		Just Play
+cel.73		Create/Load
+cel.74		Player
+cel.75		Difficulty
+cel.76		Continue
+cel.77		Waiting for %0...
+cel.78		Resize the screen\nuntil you can see\nboth Violets.\nScale %.2f
+cel.79		Move the screen\nuntil you can see\nboth Violets.\nx=%d, y=%d
+cel.80		This event is still locked.
+cel.81		Select Event
+cel.82		This arena is still locked.
+cel.83		Enter Name
+cel.84		Select Save Game
+cel.85		Pick a nickname or\nenter a new one.
+cel.86		Nicknames
+cel.87		New Name
+cel.88		Pick a picture\nfor your save.
+cel.89		No games
+cel.90		Storage
+cel.91		OK
+cel.92		Create
+cel.93		Create new
+cel.94		Delete
+cel.95		Delete existing
+cel.96		Delete '%0'\nfor good?
+cel.97		enabled
+cel.98		disabled
+cel.99		Enable All
+cel.100		Disable All
+cel.101		Enable Melee
+cel.102		Disable Melee
+cel.103		Enable Ranged
+cel.104		Disable Ranged
+cel.105		Enable Movement
+cel.106		Disable Movement
+cel.107		locked
+cel.108		Continue
+cel.109		Restart
+cel.110		Restart?
+cel.111		Options
+cel.112		Event Settings
+cel.113		Set Defaults
+cel.114		These settings\nblock unlocks.\nSet Unlock Mode\nto Yes to earn\nnew stuff.
+cel.115		Scale Screen
+cel.116		Move Screen
+cel.117		Quit
+cel.118		Quit?
+cel.119		PAUSED
+cel.120		Yes
+cel.121		No
+cel.122		Draw Radar
+cel.123		Draw Text
+cel.124		Play Voices
+cel.125		Show Smacks
+cel.126		Add Flags
+cel.127		Music
+cel.128		F/X
+cel.129		Voices
+cel.130		Weapons
+cel.131		Main Menu
+cel.132		Computer Cars
+cel.133		Gates to Win
+cel.134		Smacks to Win
+cel.135		Wild Wooly West
+cel.136		Death Valley
+cel.137		Mesa Madness
+cel.138		Swamp Stomp
+cel.139		Temple of Boom
+cel.140		Shmoe vs. the Volcano
+cel.141		Monster Mosh
+cel.142		Count's Castle
+cel.143		Bohemian Raspberry
+cel.144		Babbling 5
+cel.145		Lunarcy
+cel.146		Shooting Stars
+cel.147		Desert
+cel.148		Jungle
+cel.149		Transylvania
+cel.150		Space
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Fowl Mouth
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Count Earl
+cel.160		Brian the Brain
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Fowl Mouth
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		Tonight @ 8
+cel.172		Celebrity Spotlight
+cel.173		Man Sized Serving
+cel.174		Pink Slip
+cel.175		555-DOMX
+cel.176		Fowled Up
+cel.177		Zogar's Calling!
+cel.178		M.E.A.T.
+cel.179		Big Step Brother
+cel.180		Chef Lightning
+cel.181		Trix's Treehouse
+cel.182		Digging and You
+cel.183		Simply Bruce
+cel.184		Rendering Modes
+cel.185		Render: %0
+cel.186		Plastic
+cel.187		Pencil Sketch
+cel.188		Black & White TV
+cel.189		Chalkboard
+cel.190		Cartoon (default)
+cel.191		View Progress
+language		Language
+help_language		Choose the menu\nlanguage.
+language_system		System
+language_name		English
+# Stunts and achievements
+tip.598		Tip: %0
+tip.600		Stunts are important! Use the %0 to Dodge, Flip or Hop.
+tip.601		Damage opponents during a Stunt or Powerslide to earn double points!
+tip.602		Flipping and collecting Health builds your Boost Meter. Use %0 to Boost.
+tip.603		You are extra resistant to damage when you Dodge.
+tip.604		Use Hop to jump over trap doors or moguls that could send you flying.
+tip.605		Combine Violet's Mortar with a Flip to pull off rocket jumps and earn double points!
+tip.606		While driving fast, slam on the brakes and turn hard to do a powerslide.
+tip.607		Pro Move: Do a Flip as soon as you hit a small hill and you will get giant airtime!
+tip.613		Combine Boosts and flips to launch yourself up to secret areas or away from your enemies.
+tip.614		Use the %0 to control your orientation while in the air.
+tip.623		Dynamite stuck to your car? Dodge just before it explodes to avoid most of the damage.
+tip.624		After tagging people with the Dynamite Crossbow, do Dodges to double your smacks!
+tip.628		Playing on Count's Castle? Use Hop to get across the moat faster than taking the bridge.
+tip.635		Your Boost Meter is in the bottom right corner of the HUD.
+action.right_stick		right stick
+action.forward_stunt		Forward Stunt
+action.stunt		Stunt
+action.do_stunts		Do Stunts!
+action.powerslide		Powerslide
+achievements		Achievements
+help_achievements		View your\nachievements.
+achievement.0.name		Toon Star
+achievement.0.detail		Win all levels in all modes
+achievement.1.name		New Talent
+achievement.1.detail		Win any level
+achievement.2.name		Smacker
+achievement.2.detail		Win all levels in Smack Attack mode
+achievement.3.name		Speedster
+achievement.3.detail		Win all levels in Gate Relay mode
+achievement.4.name		Collector
+achievement.4.detail		Win all levels in Flag Rally mode
+achievement.5.name		Finale
+achievement.5.detail		Win 12 different matches with a single character
+achievement.6.name		Be The Boss
+achievement.6.detail		Earn a first place finish in each Desert level in Smack Attack, Gate Relay and Flag Rally modes
+achievement.7.name		Drifter
+achievement.7.detail		Earn double smacks by damaging an opponent in Smack Attack while powersliding with the brake
+achievement.8.name		Flipping Out
+achievement.8.detail		Earn 10 boosts in one match by doing forward flips
+achievement.9.name		Dodgy
+achievement.9.detail		Dodge sideways 10 times in one match
+achievement.10.name		Steamroller
+achievement.10.detail		Flatten 3 different opponents in one Gate Relay race by dodging into them
+achievement.11.name		No Favorites
+achievement.11.detail		Win Smack Attack while getting points from at least 10 different weapons
+achievement.12.name		Purist
+achievement.12.detail		Win Smack Attack while using only your character's favorite weapon
+achievement.13.name		Nitro
+achievement.13.detail		Win Gate Relay having used turbo boost 20 times
+achievement.14.name		Hoarder
+achievement.14.detail		Win Flag Rally with at least two captures of 3 or more flags at a time
+achievement.15.name		Smart Coyote
+achievement.15.detail		In Death Valley, drop the 100 tonne weight on an opponent by shooting the nearby target with your Basic Attack
+no_vulkan		ReRun draws with Vulkan, and no graphics card in this computer offers it.\nA newer driver for the graphics card usually helps.
+stopped		ReRun had to stop:\n%0
+stopped_files		A file of the game is missing or damaged:\n%0\nInstalling the game again in the launcher usually helps.

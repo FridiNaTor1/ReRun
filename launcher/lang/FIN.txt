@@ -1,0 +1,200 @@
+language_name		Suomi
+language_tag		fi
+play		PELAA
+install		ASENNA
+game_files		PELITIEDOSTOT
+settings		ASETUKSET
+about		TIETOJA
+quit		LOPETA
+hint_move		Liiku
+hint_point		Osoita
+hint_choose		Valitse
+hint_back		Takaisin
+hint_change		Vaihda
+hint_stop		Pysäytä
+hint_use_folder		Käytä tätä kansiota
+hint_pages		Sivu
+yes		KYLLÄ
+no		EI
+on		PÄÄLLÄ
+off		POIS
+ok		OK
+back		TAKAISIN
+cancel		PERUUTA
+stop		PYSÄYTÄ
+bar_game		Peli: %0
+bar_no_game		Peliä ei ole vielä asennettu
+starts_at_once		Pelin alkuun: %0. Jää tähän painamalla mitä tahansa näppäintä.
+new_version		UUTTA: %0
+quit_while_working		Tiedostoja kopioidaan yhä.\nKeskeytetäänkö ja lopetetaanko? Voit jatkaa myöhemmin tästä.
+starting		MENOKSI!
+start_failed		Peli ei käynnistynyt.\n%0
+game_broke_off		Peli sulkeutui virheen takia (%0).
+no_vulkan		ReRun piirtää Vulkanilla, eikä mikään tämän tietokoneen näytönohjain tue sitä.\nYleensä näytönohjaimen uudempi ajuri auttaa.
+game_missing		Pelin ohjelma puuttuu käynnistimen kansiosta. Lataa ReRun uudelleen sen sivuilta.
+not_complete		Asenna tämä versio ensin loppuun.
+
+files_none		ReRun käyttää omaa pelikopiotasi.\nValitse levykuva tai kansio, jossa on levyn kaikki tiedostot.
+files_some		Voit asentaa useita versioita rinnakkain.
+files_recommended		Suosittelemme PlayStation 2 -versiota tai uudempaa. Niissä on enemmän sisältöä.
+files_hd_folder		PS3-KANSIO
+files_install		ASENNA VERSIO
+state_ready		Valmis
+state_plays		Valmis ja valittu
+state_unfinished		Kesken
+state_waits		Asennettu, pelattavissa myöhemmin
+state_absent		Ei asennettu
+plays_later		Voit jo asentaa tämän peliversion. Pelaamiseen tarvitset uudemman ReRunin.
+version_xbox-usa		Xbox, USA
+version_xbox-eur		Xbox, Eurooppa
+version_gc-usa		GameCube, USA
+version_gc-eur		GameCube, Eurooppa
+version_ps2-eur		PlayStation 2, Eurooppa
+version_ps3-usa		PlayStation 3, USA
+version_ps3-eur		PlayStation 3, Eurooppa
+content_original		Kaikki Xbox-version sisältö
+content_boss_bash		Pomomättö-areena
+content_new_weapons		Sapeli, Keihäs, TNT-lammas, Näkymättömyys, Salama
+content_other_edition		Muut voivat silti käyttää lisäsisältöä. Valitkaa verkossa tähdellä (*) merkitty aula, niin voitte pelata yhdessä.
+version_play		PELAA TÄTÄ
+version_verify		TARKISTA
+version_remove		POISTA
+version_continue		JATKA
+version_repair		KORJAA
+remove_question		Poistetaanko %0 tältä laitteelta?\nTallennukset ja asetukset säilyvät.
+installed_at		Sijainti: %0
+
+choose_source		MISSÄ PELI ON?
+choose_folder		MIKÄ KANSIO?
+folder_up		Taso ylöspäin
+folder_empty		Täällä ei ole peliä
+folder_empty_folders		Ei alikansioita
+folder_closed		Kansiota ei voi avata
+use_folder		KÄYTÄ KANSIOTA
+system_chooser		JÄRJESTELMÄN VALITSIN
+place_home		Koti
+place_downloads		Lataukset
+place_computer		Tietokone
+place_last		Edellinen kansio
+
+looking_for		KATSOTAANPA
+found		LÖYTYI!
+not_found		HMM...
+looking		Etsitään...
+found_is		%0
+found_room		Tarve: %0. Vapaana: %1.
+found_to		Kohde: %0
+found_there		Versio on jo asennettu. Uudelleenasennus korjaa sen.
+source_unsupported		ReRun ei tunnista tätä versiota.\nValitse levykuva (ISO, RVZ, BIN, DPK) tai levyn kaikki tiedostot sisältävä kansio.
+source_incomplete		Pelitiedosto puuttuu: %0
+source_bad		Viallinen pelitiedosto: %0
+source_unreadable		Lukuvirhe. Onko levy yhä paikallaan?
+source_other_game		Tämä on toinen peli tai versio, jota ReRun ei tunne.\nNämä toimivat: PlayStation 3 (Eurooppa, USA), PlayStation 2 (Eurooppa), Xbox (Eurooppa, USA), GameCube (Eurooppa, USA).
+source_cut_short		Levykuva on katkennut tai viallinen. Kopioi se uudelleen tai tee levystä uusi.
+source_packed		Tiedosto on pakattu, eikä ReRun näe sen sisään.\nPura se ensin. Valitse sitten siinä ollut ISO, BIN tai DPK.
+another		VALITSE TOINEN
+
+installing		ASENNETAAN
+verifying		TARKISTETAAN
+removing		POISTETAAN
+work_part		%0 / %1
+work_checking		Etsitään aiempia tiedostoja
+stop_question		Keskeytetäänkö nyt?\nTiedostot säilyvät. Voit jatkaa myöhemmin.
+done		VALMISTA!
+install_done		%0 on asennettu.
+verify_done		Kaikki tiedostot ovat kunnossa (%0).
+remove_done		%0 on poistettu.
+stopped		KESKEYTETTY
+install_stopped		Asennus jäi kesken. Jatka tästä käynnistämällä asennus uudelleen.
+verify_stopped		Tarkistus keskeytettiin.
+remove_stopped		Kaikkia tiedostoja ei poistettu.
+went_wrong		AUTS!
+verify_damaged		Puuttuvia tai viallisia tiedostoja: %0.\nTarvitset levykuvan tai kansion niiden korjaamiseen.
+no_space		Tilaa tarvitaan vielä %0.
+unsafe_folder		Kansiossa on muita tiedostoja. Valitse asetuksista tyhjä kansio.
+wrong_version		Kansiossa on toinen versio.
+write_failed		Tiedostoa ei voitu kirjoittaa: %0
+
+set_language		Kieli
+set_language_help		Valitse käynnistimen ja pelin kieli.
+set_base		Pääversio
+set_auto		Automaattinen
+set_base_help		Xbox ja GameCube käyttävät PS3:n tai PS2:n lisäaseita. Valitse uudempi versio pelataksesi vain sitä.
+set_updates		Tarkista päivitykset
+set_updates_help		Jokaisella käynnistyskerralla. Mitään ei asenneta ilman lupaasi.
+set_look_now		Tarkista nyt
+set_look_now_help		Etsii uutta versiota projektin sivuilta.
+set_at_once		Käynnistä peli heti
+set_at_once_help		Käynnistin odottaa hetken. Paina silloin mitä tahansa näppäintä jäädäksesi tähän.
+set_whole_screen		Koko näyttö
+set_whole_screen_help		Ikkunatilassa voit siirtää käynnistintä. Myös Alt+Enter vaihtaa tilaa.
+set_calm		Vähemmän liikettä
+set_calm_help		Sivut ja kyltit pysyvät paikallaan.
+set_folder		Pelikansio
+set_folder_help		Uudet versiot asennetaan tänne. Aiemmat asennukset pysyvät paikoillaan.
+set_steam		Lisää Steamiin
+set_steam_help		ReRun peliesi joukkoon, sohvalle ja Steamin pelitilaan.
+set_desktop		Lisää sovellusvalikkoon
+set_desktop_help		Oma kuvake muiden sovellusten tapaan.
+is_added		Lisätty
+steam_absent		Steamia ei löydy
+steam_done		ReRun näkyy Steamissa, kun käynnistät Steamin seuraavan kerran.
+desktop_done		ReRun on nyt sovellusvalikossa.
+steam_running		Steam on käynnissä ja kumoaisi muutoksen.\nSulje Steam kokonaan (Steam, Lopeta) ja yritä uudelleen.
+steam_bad_file		Steamin ulkopuolisten pelien luetteloa ei voi lukea. Mitään ei muutettu.
+steam_cannot_write		Steamin ulkopuolisten pelien luetteloa ei voi tallentaa.
+desktop_cannot_write		Pikakuvaketta ei voitu tallentaa.
+
+update		UUSI VERSIO
+update_looking		Etsitään päivityksiä...
+update_none		Sinulla on uusin versio.
+update_there		ReRun %0 on täällä! Käytössäsi on %1.
+update_now		LATAA
+update_later		MYÖHEMMIN
+update_skip		OHITA
+update_page		AVAA SIVU
+update_loading		LADATAAN %0
+update_restart		ReRun käynnistyy pian uudelleen.
+update_done		Nyt käytössä on ReRun %0. Pidä hauskaa!
+update_failed		Päivitys epäonnistui. Vanha versio on yhä tallessa.\n%0
+update_no_info		Uutta versiota ei ole vielä saatavilla.
+net_not_yet		ReRunia ei ole vielä julkaistu. Sitä ennen päivityksiä ei etsitä.
+update_not_package		Tämä itse käännetty versio ei päivity automaattisesti.
+update_by_hand		Androidissa lataa uusi APK sivulta ja asenna se tämän päälle.
+update_no_package		Uudessa versiossa ei ole pakettia tälle laitteelle.
+update_bad_answer		Projektin sivusto antoi virheellisen vastauksen.
+update_bad_package		Paketti ei vastaa odotettua.
+update_bad_plan		Päivityssuunnitelmaa ei voi lukea.
+update_damaged		Lataus on vioittunut. Yritä uudelleen.
+update_cannot_write_folder		ReRunin kansioon ei voi kirjoittaa: %0
+update_cannot_replace		Tiedostoa ei voi korvata: %0
+update_half		Vanhoja ja uusia tiedostoja on sekaisin. Lataa ReRun uudelleen sen sivuilta.
+update_still_open		ReRun on yhä auki.
+net_unreachable		Sivulle ei saada yhteyttä. Toimiiko netti?
+net_timeout		Sivu ei vastaa.
+net_interrupted		Yhteys katkesi.
+net_refused		Pyyntö hylättiin (%0).
+net_too_large		Liian suuri vastaus.
+net_cannot_write		Kirjoitusvirhe. Onko levy täynnä?
+net_no_curl		Latauksiin tarvittava kirjasto (libcurl) puuttuu.
+net_address		Virheellinen osoite.
+cancelled		Keskeytetty.
+
+about_text		ReRun on fanien tekemä ilmainen ohjelma, jolla voit pelata Cel Damagea oman pelikopiosi tiedostoilla.
+about_owners		Cel Damage, sen nimi ja logo kuuluvat omistajilleen, joilla ei ole yhteyttä ReRuniin.
+about_version		Versio %0
+about_thanks		KIITOKSET
+about_page		VERKKOSIVU
+about_saves		TALLENNUKSET
+about_report		TALLENNA RAPORTTI
+broke_off_before		ReRun sulkeutui viime kerralla virheen takia.
+report_ask		Tallennetaanko virheestä raportti? Sinä päätät, kuka sen saa.
+report_done		Raportti on tallennettu:\n%0\nSiinä ovat lokit, asetukset ja viimeisimmät tallenteet pelaajien nimineen. Ei pelin tiedostoja eikä salasanoja.
+report_share		Jaetaanko se nyt?
+thanks_game		teki Cel Damagen autot, aseet, maailmat ja kaiken sen metelin.
+thanks_hd		teki Cel Damage HD:n, josta saavutusten kuvat ovat peräisin.
+thanks_buttons		piirsi kaikkialla näkyvät painikkeet, näppäimet ja ohjaimet.
+thanks_letters		piirsivät käynnistysohjelman kirjaimet.
+thanks_sdl		kirjoitti koodin, joka avaa ikkunan, lukee ohjaimia ja toistaa äänen.
+thanks_stb		kirjoitti koodin, joka muuntaa kirjasimet kuviksi.
+notices		LISENSSIT

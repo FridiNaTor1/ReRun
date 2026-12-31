@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} FOR AT DELTAGE
+no_controller		INGEN CONTROLLER
+back		TILBAGE
+select		VÆLG
+continue		FORTSÆT
+delete		SLET
+cancel		ANNULLER
+overwrite		OVERSKRIV
+where_to_load		INDLÆS\nHVORFRA?
+which_to_load		HVILKET SPIL?
+load_corrupt		Kan ikke læse\n'%s' i %s.
+load_failed		Kunne ikke\nindlæse spillet.
+where_to_save		GEM HVOR?
+free_blocks_many		PLADS NOK
+blocks_needed		KRÆVER %d
+nickname		HVAD HEDDER DU?
+already_there		'%s' findes\nallerede i %s.
+which_icon		VÆLG ET BILLEDE\nTIL DIT SPIL
+saving		Gemmer '%s'
+created		'%s' gemt
+saving_settings		Gemmer indstillinger
+saving_player		Gemmer spil for spiller %d
+save_failed		Kunne ikke gemme\n'%s'.\n{accept} Fortsæt\n{back} Prøv igen
+retry		PRØV IGEN
+create_failed		Kunne ikke\noprette spillet.
+where_to_delete		SLET HVORFRA?
+which_to_delete		SLET HVILKET SPIL?
+deleted		'%s' slettet
+delete_failed		Kunne ikke slette\n'%s'.
+reconnect		Tilslut din\ncontroller igen,\nog tryk på {start}.
+continue_prompt		Fortsæt med {accept}
+load_existing		Indlæs spil
+no_storage		Intet sted at gemme
+no_games		Ingen spil
+default_name		SPILLER
+icon		Billede %d
+hard_disk		Lokale spil
+press_start		Tryk på {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Spil
+credits		Medvirkende
+key_space		Mellemrum
+key_back		<<
+key_done		Færdig
+race_locked		Vind i en arena i Øretæver\nfor at låse Portløb op.
+flags_locked		Vind i fire arenaer i Øretæver\neller Portløb for at låse\nFlagjagt op.
+select_arena		Hvilken arena?
+play_arena		SPIL
+yes		Ja
+no		Nej
+accept		GODKEND
+enable		SLÅ TIL
+disable		SLÅ FRA
+toggle		SKIFT
+weapons_all		ALLE
+weapons_melee		NÆR-\nKAMP
+weapons_range		AFSTAND
+weapons_movement		FART
+weapons_hazard		FARE
+unlock_mode		Lås op
+adjust_screen		Tilpas skærm
+reset_settings		Nulstil valg
+help_unlock		Vind kampe for\nat låse op for\nnye løjer!
+help_insane		%s!\nHurtige biler og\nnådesløse rivaler.
+help_difficulty		Bilernes fart og\ncomputerens\nkøreevner.
+help_computers		Vælg Nej for at\nspille uden\ncomputerbiler.
+help_weapons		Vælg de våben,\nder dukker op\ni arenaen.
+help_options		Skift indstillinger\nfor alle spilformer.
+help_progress		Se, hvad hver\nkører har vundet.
+help_music		Musikstyrke\n%d%%
+help_effects		Effektstyrke\n%d%%
+help_voices		Stemmestyrke\n%d%%
+help_screen		Flyt billedet, eller\nskift størrelse.
+help_looks		Vælg en stil.\nDu bruger nu\n%s
+help_reset		Gendan de\noprindelige valg.
+help_look		Aktuel stil\n%s
+progress		Fremskridt
+progress_where		Hvor er spillet gemt?
+progress_which		Hvilket gemt spil?
+progress_character		Hvilken figur?
+progress_weapon		Våben til %0\n%1
+weapon_open		låst op
+weapon_locked		låst
+arena_won		...denne figur har vundet her
+arena_not_won		...denne figur har ikke vundet her endnu
+arena_locked		...låst
+film_play		Afspil %s
+film_finale		Finalen med %s
+progress_trouble		Kunne ikke indlæse spillet
+of_player		%0 (spiller %1)
+pad_gone		Controller afbrudt
+pad_again		Tilslut din controller igen,\nog tryk på {start}.
+pad_weapon		Affyr våben
+pad_personal		Eget våben
+pad_taunt		Hån
+pad_horn		Dyt
+pad_radar		Radar
+pad_layout		Vis\nstyring
+pad_pause		Pause
+pad_view		Skift visning
+pad_reverse		Brems\nBak
+pad_ahead		Giv gas
+vibration		Vibration
+on		Til
+off		Fra
+help_vibration_on		Vibration er til.
+help_vibration_off		Vibration er fra.
+loading		Indlæser %s
+loading_demo		Indlæser arena...
+countdown_go		Kør!
+meet_cast		Mød heltene...
+preview_flags		Flagjagt!
+preview_race		Portløb!
+preview_take		Hent et flag
+preview_return		Kør det til vindercirklen
+last_one		Sidste!
+laps_to_win		Omgange for sejr
+flag_points_to_win		Point for sejr
+laps_event		Første bil med %0 omgange vinder!
+help_laps		Kør først\n%0 omgange!
+flag_points_event		Kør flag til vindercirklen.\nJo flere på én gang, jo flere point!\nFørste bil med %0 point vinder!
+help_flag_points		Kør flag til\nvindercirklen,\nog få %0 point!
+stunt_smacks		Stunt-slag x2!
+slide_smacks		Slag i udskridning x2!
+flag_point		1 point
+flag_points		%0 point
+missed_gate		Porten blev overset
+wrong_way		Forkert vej
+follow_arrow		Følg pilen
+driver		%s!
+quick_save		Hurtigt spil
+trademark		TM
+no_films		Ingen film
+help_film		{accept} Afspil film\n%s
+help_no_film		Vælg en film,\nog tryk på {accept}.
+wins		%0%1 vinder!
+smacks		%d tæsk!
+wrap_up		RESULTATER
+weapon_smacks		Tæsk med våben
+smacks_of_weapon		Tæsk
+go_on		fortsæt
+exit		afslut
+replay		spil igen
+won_race		Portløb
+won_flags		Flagjagt
+won_film		Film: %s
+# Ours: the original has no such lines
+spy_in		Log ind
+spy_create		Opret konto
+spy_stay		Forbliv logget ind
+spy_out		Log ud
+spy_name		Kontonavn
+spy_rule		3 til 16 bogstaver og tal, først et bogstav
+spy_guest		Spil som gæst
+spy_denied		Tjek dit navn og din adgangskode.
+spy_taken		Navnet er optaget.
+spy_later		Prøv igen senere.
+spy_version		En anden spilversion er påkrævet.
+spy_failed		Kunne ikke oprette forbindelse til WarriorSpy.
+spy_storage		Kunne ikke gemme login på denne enhed.
+spy_password		Tjek spillets adgangskode.
+spy_profile		Profil
+spy_sync		Kunne ikke synkronisere dine fremskridt.
+spy_capacity		Serveren kan ikke oprette flere konti.
+spy_disabled		Onlinespil er slået fra på denne server.
+spy_suspended		Denne konto er suspenderet.
+spy_in_use		Denne konto er allerede online.
+spy_changed		Rummet er ændret. Opdater listen.
+own_page		Konto
+own_sees		Hvem ser, hvad jeg spiller
+own_friends		Venner
+own_everybody		Alle
+own_nobody		Ingen
+own_played		Spilletid   %0 t. %1 min.
+spy_removed		Du kan ikke blive i dette rum.
+spy_timeout		Værten svarede ikke i tide.
+spy_lost		Forbindelsen til WarriorSpy blev afbrudt.
+spy_edition		Dette rum kræver samme udgave som værtens.
+spy_content		Du mangler spilindhold. Vælg et rum med *.
+news_restart		Serveren genstarter om %0 minutter
+news_restart_one		Serveren genstarter om 1 minut
+news_restart_now		Serveren genstarter nu
+news_newer		Version %0 er ude! Opdater, når du har lyst
+news_update		Version %0 er ude! Opdater inden for %1 minutter for at blive ved med at spille online
+news_update_one		Version %0 er ude! Opdater inden for 1 minut for at blive ved med at spille online
+news_update_now		Version %0 er ude! Opdater for at spille online
+update_title		Tid til at opdatere!
+update_needed		Dette er version %0. WarriorSpy kræver version %1.
+update_how		Afslut spillet, og opdater det i launcheren.
+spy_restarting		Serveren genstarter for at blive opdateret. Spillet logger selv ind igen.
+party		Gruppe
+party_friends		Venner
+party_add		Tilføj en ven
+party_choose		Vælg
+party_invite		Inviter
+party_uninvite		Træk invitationen tilbage
+party_join		Gå med i gruppen
+party_decline		Afvis
+party_accept		Accepter
+party_befriend		Tilføj som ven
+party_unfriend		Fjern ven
+party_withdraw		Træk anmodningen tilbage
+party_block		Bloker
+party_leave		Forlad gruppen
+party_remove		Fjern fra gruppen
+party_follow		Følg lederen
+party_offline		Offline
+party_online		Online
+party_lobby		I en lobby
+party_match		I en kamp
+party_elsewhere		I en gruppe
+party_together		I din gruppe
+party_invited		Inviteret
+party_declined		Afvist
+party_invites_you		Inviterer dig
+party_asks		Vil være din ven
+party_waits		Intet svar endnu
+party_leads		Leder
+party_stays		Bliver tilbage
+party_cannot		Kan ikke være med
+party_invites		%0 inviterer dig til en gruppe
+party_asked		%0 har fået din venneanmodning.
+party_nobody		Ingen spiller hedder %0.
+party_many		Din venneliste er fuld.
+party_full		Gruppen er fuld.
+party_over		Den gruppe findes ikke mere.
+party_no		Det virkede ikke.
+party_removed		Du blev fjernet fra gruppen.
+party_places		Der er ikke plads til hele gruppen.
+party_cannot_come		%0 kan ikke være med i dette spil.
+party_picks		%0 vælger spillet.
+party_account		Log ind med en konto\nfor at spille med venner.
+party_none		Inviter venner\nog spil sammen.
+party_no_friends		Tilføj venner med\nderes kontonavn.
+online_rooms		Onlinespil
+online_create		Opret spil
+online_join		Deltag
+online_unique		Kun én af hver kører
+online_players		Spillere
+online_ready		Klar
+online_choose		Vælg kører
+online_waiting		Venter
+online_watch		Se med
+online_skip		Spring over
+online_chat		Chat
+online_send		Send
+online_password		Adgangskode
+online_leave		Forlad
+online_connecting		Forbinder…
+online_refresh		Opdater
+online_failed		Kunne ikke deltage
+online_original		* Det originale Xbox-spil uden %0
+online_full		Fyldt
+online_phone		På telefoner kan højst %0 spillere være med.
+online_content		Indhold
+content_original		Original Xbox
+content_all		PS2 og HD
+content_only		Spillere med kun Xbox-versionen kan ikke være med.
+content_held		%0 har kun Xbox-versionen.
+online_sit		Spiller %0: tryk på {accept} for at spille her
+event		Spil
+arena		Arena
+room		Rum
+help_tournament		Tre arenaer i træk.\nAlle point tæller!
+help_players		Hvor mange spillere\nder er plads til.
+help_unique		Ingen kører to gange.\nKun for op til\n10 spillere.
+help_password		Kun spillere, der\nkender den, kan\nvære med.
+help_room		Spillere, tid,\nindhold og\nadgangskode.
+help_host		Lav dit eget spil.\nAndre finder det\npå denne liste.
+help_no_games		Ingen har et spil\nåbent lige nu.\nOpret et!
+help_spy_in		Brug den konto,\ndu har.
+help_spy_create		Ny her? Vælg\net navn og\nen adgangskode.
+help_spy_stay		Ja: denne enhed\nlogger selv ind\nfra nu af.
+help_spy_profile		Det gemte spil, der\nhører til din\nkonto.
+help_spy_guest		Spil uden konto.\nVenner og fremskridt\ner ikke med.
+help_own_sees		Hvem kan se, hvornår\ndu spiller, og hvad.
+help_spy_out		Log ud af din konto\npå denne enhed.
+needs_later		%0 kræver PS2-versionen eller nyere.
+needs_overdrive		Vælg Overdrive-regler for %0.
+team_race		Portløb for hold
+team_smacks		Øretæver for hold
+pickup		52 øre
+team_race_event		Første hold med %0 omgange vinder!\nKun én bil fra hvert hold er med i løbet.
+help_team_race		Hjælp jeres racer\nførst gennem\n%0 omgange!
+team_smacks_event		Første hold med %0 tæsk vinder!
+help_team_smacks		Første hold med\n%0 tæsk vinder!
+pickup_event		Først til 52 øre vinder!\nHvert slag koster dig mønter.
+help_pickup		Saml 52 øre\nførst!
+time_limit		Tidsgrænse
+time_minutes		%0 min
+time_line		Tidsgrænse: %0 min
+help_time		Efter denne tid\nvinder den bedste\nscore.
+help_time_flags		Efter denne tid\nkommer ingen tilbage.\nDen sidste vinder,\neller den der har\nalle flag.
+time_wise		En tidsgrænse\nanbefales ved flere\nend %0 spillere.
+sudden_death		Pludselig død!
+sudden_note		Nu kommer ingen tilbage!
+still_in		%0 tilbage
+team		Hold
+tournament		Turnering
+tournament_won		%0 vinder turneringen!
+tournament_tie		Uafgjort!
+tournament_decides		%0 afgør det
+tournament_open		Alle kan vinde!
+discord_join		Kom på vores Discord!
+discord_open		Åbn link
+discord_talk		Vær med i snakken
+tournament_next		Næste bane
+tournament_gates		Porte
+team_wins		Hold %0 vinder!
+team.1		Orange
+team.2		Blå
+team.3		Ambolt
+team.4		Bombe
+team.5		Kranie
+team.6		Kaktus
+team.7		Kødben
+team.8		Fisk
+team.9		Lyn
+team.10		Krone
+team.11		Hjerte
+team.12		Spøgelse
+team.13		Tandhjul
+team.14		Hestesko
+team.15		Raket
+team.16		Svamp
+racer		Racer
+boss_bash		Boss Bash
+end_game		Afslut spillet
+sound_behind		Lyd i baggrunden
+help_sound_behind		Lad lyden spille,\nnår du skifter\nvindue.
+display		Skærm
+help_display		Tilpas vindue\nog grafik.
+automatic		Auto
+window		Vindue
+window_window		I vindue
+window_borderless		Uden kant
+window_full		Fuld skærm
+help_window		Spil i et vindue\neller på hele\nskærmen.
+monitor		Skærmvalg
+help_monitor		Vælg en skærm\ntil spillet.
+resolution		Opløsning
+help_resolution		Kun fuld skærm.\nAuto følger din\nskærms opløsning.
+aspect		Billedformat
+help_aspect		Auto fylder hele\nvinduet. Andre\nformater kan give\nsorte bjælker.
+scale		Billedskala
+help_scale		Sænk for mere\nfart og færre\ndetaljer.
+samples		Kantudjævning
+help_samples		Udjævn kanter.\nLavere er\nhurtigere.
+vsync		VSync
+help_vsync		Undgå revner i\nbilledet. Slå fra\nfor hurtigere\nreaktion.
+rate		Billedfrekvens
+rate_display		Som skærmen
+rate_unlimited		Ubegrænset
+help_rate		Billeder i sekundet.\nOprindeligt 30.
+view		Synsfelt
+help_view		Hvor meget du\nser af arenaen.\n100% er som i\noriginalen.
+score_size		Panelstørrelse
+help_score_size		Tilpas point og\nikoner for våben\nog kører.
+score_width		Panelbredde
+score_edges		Kanter
+help_score_width		Placer point og\nvåben på brede\nskærme.
+two_players		To spillere
+players_beside		Ved siden af
+players_above		Over hinanden
+help_two_players		Del en bred skærm\npå langs eller\npå tværs.
+lighting		Belysning
+lighting_original		Oprindelig
+help_lighting		Brug lyset fra HD\neller din udgave.
+films		Film
+films_television		Fjernsyn
+films_plain		Enkel
+help_films		Se film i et\ngammelt fjernsyn\neller uden.
+lettering		Skrift
+lettering_new		Ny
+lettering_original		Original
+help_lettering		Vælg ny skrift\neller den fra\ndin udgave.
+usual_display		Nulstil billede
+help_usual_display		Gendan alle valg\npå denne side.
+# Controls
+controls		Styring
+help_controls		Indstil tastatur,\nmus og controller.
+help_avatar		Vælg billedet ved\nsiden af dit navn.
+keys		Tastatur og mus
+help_keys		Skift taster og\nmuseknapper.
+pad		Controller
+help_pad		Skift knapper på\ndin controller.
+buttons		Knapikoner
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Tastatur
+help_buttons		Auto følger den\nsenest brugte\nenhed.
+help_buttons_player		Auto viser det,\nspilleren holder.
+dead_zone		Dødzone
+help_dead_zone		Hvor langt pinden\nflyttes, før den\nreagerer. Før var\ndet 20%.
+keyboard		Tastatur
+keyboard_shared		Med controller 1
+keyboard_alone		Egen spiller
+help_keyboard		Med egen spiller\ngår den første\ncontroller til\nspiller 2.
+usual_controls		Nulstil styring
+help_usual_controls		Gendan taster,\nknapper og valg\npå denne side.
+usual_keys		Nulstil taster
+usual_pad		Nulstil knapper
+xbox_pad		Original Xbox
+help_xbox_pad		Knapperne fra den\nførste Xbox-version.
+help_usual_places		Gendan den\noprindelige\nfordeling.
+steer_left		Drej til venstre
+steer_right		Drej til højre
+nose_up		Snuden op
+nose_down		Snuden ned
+help_place		Vælg, og tryk på\nden nye tast.\nSkift felt med\nvenstre og højre.
+help_place_pad		Vælg, og tryk på\nden nye knap.\nSkift felt med\nvenstre og højre.
+press_key		Tryk på en tast\neller museknap.\n\n%s
+press_button		Tryk på en knap\neller aftrækker,\neller flyt en pind.\n\n%s
+swapped		Byttet med\n%s
+left_without		Ingen knap til\n%s
+view_controls		Vis styring
+help_view_controls		Vis din aktuelle\nstyring.
+turn		Drej
+pitch		Vip
+drive		Kør
+stunt_up		Salto
+stunt_down		Hop
+stunt_left		Undvig til venstre
+stunt_right		Undvig til højre
+boost		Turbo
+name_right_shift		Skift H
+name_right_ctrl		Ctrl H
+name_right_alt		Alt Gr
+name_left_gui		Meta V
+name_right_gui		Meta H
+name_application		Menu
+name_printscreen		PrtSc
+name_scrolllock		Scroll
+name_pause		Pause
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Hjem
+name_misc1		Del
+name_paddle1		Greb 1
+name_paddle2		Greb 2
+name_paddle3		Greb 3
+name_paddle4		Greb 4
+
+touch_size		Knapstørrelse
+help_touch_size		Størrelsen på\nskærmknapperne.
+touch_inset		Kantafstand
+help_touch_inset		Flyt knapperne væk\nfra skærmens sider.
+touch_lift		Knaphøjde
+help_touch_lift		Løft knapperne\nfra underkanten.
+touch_opacity		Gennemsigtighed
+help_touch_opacity		Hvor meget du ser\ngennem knapperne.
+touch_left		Venstrehåndet
+help_touch_left		Styr med højre\ntommelfinger, og\nskyd med venstre.
+name_touchpad		Pegefelt
+award_message		Præstation!
+award_messages_on		Beskeder: til
+award_messages_off		Beskeder: fra
+award_done		Den %0
+award_open		Ikke endnu
+award_hidden		Hemmelig
+award_hidden_text		Du ser den, når du har den.
+award_not_here		Din version af spillet har ikke det, der skal til.
+award_other_rules		Kun med Overdrive-reglerne.
+rule_set		Regler
+overdrive_rules		Overdrive
+xbox_rules		Original Xbox
+help_overdrive_rules		Som på PS2 og i HD:\nstunts og turbo,\nomgange og point for\nflag, du bringer hjem.
+help_xbox_rules		Xbox-spillet fra 2001:\ningen stunts eller turbo,\nporte i stedet for omgange,\n4 flag på én gang vinder.
+# Numbered entries in the order of CelText.txt.
+cel.7		Her er dagens deltagere!
+cel.9		Mortér
+cel.10		Krumsabel
+cel.11		Økse
+cel.12		Baseballbat
+cel.13		Granat
+cel.14		Boksehandsker
+cel.15		Sidekanoner
+cel.16		Gatlinggevær
+cel.17		Motorsav
+cel.18		Klyngebomber
+cel.19		Dynamitarmbrøst
+cel.20		Flishugger
+cel.21		Støvsuger
+cel.22		Kastespyd
+cel.23		Frysestråle
+cel.24		Forhammer
+cel.25		Harpun
+cel.26		Kamphelikopter
+cel.27		TNT-får
+cel.28		Kødøkser
+cel.29		Sløring
+cel.30		Rundsav
+cel.31		Atommine
+cel.32		Eget våben
+cel.33		Bærbart hul
+cel.34		Raketmotor
+cel.35		Målsøgende missil
+cel.36		Krympestråle
+cel.37		Maskinpistol
+cel.38		Fjeder
+cel.39		Lyn
+cel.40		Laser
+cel.41		Alle
+cel.42		Nærkamp
+cel.43		Afstand
+cel.44		Fart
+cel.45		Fare
+cel.46		Øretæver
+cel.47		Portløb
+cel.48		Flagjagt
+cel.49		Først til %0 tæsk vinder!
+cel.50		Første bil gennem %0 porte vinder!
+cel.51		Kom først med fire flag\ni vindercirklen!
+cel.52		Først til %0\ntæsk vinder!
+cel.53		Først gennem\n%0 porte!
+cel.54		Kom først med\nfire flag til\nvindercirklen!
+cel.55		Tegnefilmslærling
+cel.56		Tegnefilmshelt
+cel.57		Bindegal
+cel.58		Aldrig
+cel.59		Langsom
+cel.60		Normal
+cel.61		Hurtig
+cel.62		Arena: %0\n(%1)
+cel.63		Våben: %0
+cel.64		Figur og bil:\n%0
+cel.65		Tillykke!
+cel.66		Se, hvad du har låst op!
+cel.67		Start
+cel.68		Introfilm
+cel.69		Indlæser...
+cel.70		Start spillet
+cel.71		Vær med
+cel.72		Hurtigt spil
+cel.73		Opret/indlæs
+cel.74		Spiller
+cel.75		Sværhedsgrad
+cel.76		Fortsæt
+cel.77		Venter på %0...
+cel.78		Tilpas størrelsen,\nså du kan se\nbegge Violet'er.\nSkala %.2f
+cel.79		Flyt billedet,\nså du kan se\nbegge Violet'er.\nx=%d, y=%d
+cel.80		Denne spilform er stadig låst.
+cel.81		Vælg spilform
+cel.82		Denne arena er stadig låst.
+cel.83		Skriv navn
+cel.84		Vælg gemt spil
+cel.85		Vælg et kælenavn,\neller skriv et nyt.
+cel.86		Kælenavne
+cel.87		Nyt navn
+cel.88		Vælg et billede\ntil dit spil.
+cel.89		Ingen spil
+cel.90		Lager
+cel.91		OK
+cel.92		Opret
+cel.93		Opret nyt
+cel.94		Slet
+cel.95		Slet spil
+cel.96		Slet '%0'\nfor altid?
+cel.97		til
+cel.98		fra
+cel.99		Slå alle til
+cel.100		Slå alle fra
+cel.101		Slå nærkamp til
+cel.102		Slå nærkamp fra
+cel.103		Slå afstand til
+cel.104		Slå afstand fra
+cel.105		Slå fart til
+cel.106		Slå fart fra
+cel.107		låst
+cel.108		Fortsæt
+cel.109		Start forfra
+cel.110		Start forfra?
+cel.111		Indstillinger
+cel.112		Spilvalg
+cel.113		Gendan standard
+cel.114		Du kan ikke låse\nnoget op nu.\nSæt Lås op til Ja\nfor at vinde\nnye ting.
+cel.115		Tilpas størrelse
+cel.116		Flyt billede
+cel.117		Afslut
+cel.118		Afslut?
+cel.119		PAUSE
+cel.120		Ja
+cel.121		Nej
+cel.122		Vis radar
+cel.123		Vis tekst
+cel.124		Afspil stemmer
+cel.125		Vis tæsk
+cel.126		Tilføj flag
+cel.127		Musik
+cel.128		Effekter
+cel.129		Stemmer
+cel.130		Våben
+cel.131		Hovedmenu
+cel.132		Computerbiler
+cel.133		Porte for sejr
+cel.134		Tæsk for sejr
+cel.135		Det uldne vesten
+cel.136		Dødens dal
+cel.137		Vanvid på toppen
+cel.138		Sumptramp
+cel.139		Bummets tempel
+cel.140		Fjolset og vulkanen
+cel.141		Monsterbal
+cel.142		Grevens slot
+cel.143		Bøhmisk hindbær
+cel.144		Pladder 5
+cel.145		Månesyge
+cel.146		Stjerneskud
+cel.147		Ørken
+cel.148		Jungle
+cel.149		Transsylvanien
+cel.150		Rummet
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Grovnæb
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Grev Earl
+cel.160		Hjernen Brian
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Grovnæb
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		I aften kl. 8
+cel.172		I rampelyset
+cel.173		En voksen portion
+cel.174		Fyresedlen
+cel.175		555-DOMX
+cel.176		Hønseballade
+cel.177		Zogar ringer!
+cel.178		M.E.A.T.
+cel.179		Stor stedbror
+cel.180		Lynkokken
+cel.181		Trix' træhytte
+cel.182		Grav med mig
+cel.183		Bare Bruce
+cel.184		Billedstile
+cel.185		Stil: %0
+cel.186		Plastik
+cel.187		Blyantsskitse
+cel.188		Sort-hvidt tv
+cel.189		Kridttavle
+cel.190		Tegnefilm (normal)
+cel.191		Fremskridt
+language		Sprog
+help_language		Vælg sproget\ni menuerne.
+language_system		System
+language_name		Dansk
+# Stunts and achievements
+tip.598		Tip: %0
+tip.600		Stunts betaler sig! Brug %0 til at undvige, slå saltoer eller hoppe.
+tip.601		Giv en rival tæsk under et stunt eller en udskridning, og få dobbelt så mange point!
+tip.602		Fyld turbomåleren ved at slå saltoer og samle liv. Brug %0 for turbo.
+tip.603		Du tager mindre skade, når du undviger.
+tip.604		Hop over faldlemme og bump, der ellers sender dig på flyvetur.
+tip.605		Kombiner Violets mortér med en salto for at lave et rakethop og få dobbelt så mange point!
+tip.606		Kør stærkt, brems hårdt op, og drej skarpt for at skride ud.
+tip.607		Tip fra de skrappe! Slå en salto lige i starten af en bakke, og flyv helt op i skyerne!
+tip.613		Sæt turbo på dine saltoer for at nå hemmelige steder eller slippe fra fjenderne.
+tip.614		Brug %0 til at styre bilen i luften.
+tip.623		Dynamit på bilen? Undvig lige før braget for at slippe for det værste.
+tip.624		Ramt nogen med dynamitarmbrøsten? Undvig for at få dobbelt så mange tæsk på kontoen!
+tip.628		På Grevens slot er det hurtigere at hoppe over voldgraven end at tage broen.
+tip.635		Turbomåleren er nederst til højre på skærmen.
+action.right_stick		Højre pind
+action.forward_stunt		Stunt fremad
+action.stunt		Stunt
+action.do_stunts		Lav stunts!
+action.powerslide		Udskridning
+achievements		Præstationer
+help_achievements		Se dine\npræstationer.
+achievement.0.name		Tegnefilmsstjerne
+achievement.0.detail		Vind i alle arenaer i alle spilformer
+achievement.1.name		Nyt talent
+achievement.1.detail		Vind i en valgfri arena
+achievement.2.name		Slagsbror
+achievement.2.detail		Vind i alle arenaer i Øretæver
+achievement.3.name		Fartdjævel
+achievement.3.detail		Vind i alle arenaer i Portløb
+achievement.4.name		Samler
+achievement.4.detail		Vind i alle arenaer i Flagjagt
+achievement.5.name		Finale
+achievement.5.detail		Vind 12 forskellige kampe med samme figur
+achievement.6.name		Vis, hvem der bestemmer
+achievement.6.detail		Bliv nummer et i alle ørkenarenaer i Øretæver, Portløb og Flagjagt
+achievement.7.name		På glatis
+achievement.7.detail		Brems og skrid ud i Øretæver, og ram en rival imens for at give dobbelt så mange tæsk
+achievement.8.name		Helt på hovedet
+achievement.8.detail		Få 10 turboer i én kamp ved at slå forlæns saltoer
+achievement.9.name		Smutteren
+achievement.9.detail		Undvig sidelæns 10 gange i én kamp
+achievement.10.name		Damptromle
+achievement.10.detail		Mas 3 forskellige rivaler i ét Portløb ved at undvige sidelæns ind i dem
+achievement.11.name		Ingen favoritter
+achievement.11.detail		Vind Øretæver med point fra mindst 10 forskellige våben
+achievement.12.name		Purist
+achievement.12.detail		Vind Øretæver kun med din figurs yndlingsvåben
+achievement.13.name		Nitro
+achievement.13.detail		Vind et Portløb, hvor du har brugt turbo 20 gange
+achievement.14.name		Hamsteren
+achievement.14.detail		Vind Flagjagt, og aflevér mindst 3 flag ad gangen mindst to gange
+achievement.15.name		Snedig prærieulv
+achievement.15.detail		Skyd på skiven i Dødens dal med dit grundvåben, så loddet på 100 ton lander på en rival
+no_vulkan		ReRun tegner med Vulkan, og det kan intet grafikkort i denne computer.\nEn nyere driver til grafikkortet hjælper som regel.
+stopped		ReRun måtte stoppe:\n%0
+stopped_files		En af spillets filer mangler eller er beskadiget:\n%0\nDet hjælper som regel at installere spillet igen i startprogrammet.

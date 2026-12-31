@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} 참가
+no_controller		컨트롤러 없음
+back		뒤로
+select		선택
+continue		계속
+delete		삭제
+cancel		취소
+overwrite		덮어쓰기
+where_to_load		어디서 불러올까?
+which_to_load		어떤 게임을 불러올까?
+load_corrupt		'%s' 읽기 실패\n위치: %s
+load_failed		게임을 불러오지\n못했어.
+where_to_save		어디에 저장할까?
+free_blocks_many		공간 충분
+blocks_needed		필요한 공간: %d
+nickname		이름이 뭐야?
+already_there		'%s' 이름이\n이미 있어.\n위치: %s
+which_icon		저장할 게임의\n그림을 골라 봐.
+saving		'%s' 저장 중
+created		'%s' 저장 완료
+saving_settings		설정 저장 중
+saving_player		플레이어 %d 게임 저장 중
+save_failed		'%s'\n저장 실패\n{accept} 계속\n{back} 다시 시도
+retry		다시 시도
+create_failed		저장 데이터를\n만들지 못했어.
+where_to_delete		어디서 지울까?
+which_to_delete		어떤 게임을 지울까?
+deleted		'%s' 삭제 완료
+delete_failed		'%s' 삭제 실패
+reconnect		컨트롤러를 다시\n연결하고 {start} 눌러.
+continue_prompt		{accept} 계속하기
+load_existing		게임 불러오기
+no_storage		저장 위치 없음
+no_games		게임 없음
+default_name		플레이어
+icon		그림 %d
+hard_disk		내 저장 데이터
+press_start		{start} 눌러서 시작
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		게임 시작
+credits		만든 사람들
+key_space		띄어쓰기
+key_back		<<
+key_done		완료
+race_locked		난투전에서 한 번만 이겨도\n게이트 경주가 열려!
+flags_locked		난투전이나 게이트 경주에서\n네 곳을 제패하면 깃발 쟁탈전을\n즐길 수 있어!
+select_arena		어디서 할까?
+play_arena		시작
+yes		예
+no		아니요
+accept		확인
+enable		켜기
+disable		끄기
+toggle		전환
+weapons_all		모두
+weapons_melee		근접
+weapons_range		원거리
+weapons_movement		이동
+weapons_hazard		함정
+unlock_mode		보상 해제
+adjust_screen		화면 조정
+reset_settings		설정 초기화
+help_unlock		시합에서 이기고\n새 아이템을\n받아 봐!
+help_insane		%s!\n무섭게 빠른 차와\n무자비한 상대!
+help_difficulty		자동차의 속도와\n컴퓨터의 운전\n실력을 정해.
+help_computers		사람끼리만\n하려면 아니요를\n선택해.
+help_weapons		경기장에 나올\n무기를 골라 봐.
+help_options		모든 종목의\n설정을 바꿔.
+help_progress		선수별로 이긴\n경기를 확인해.
+help_music		음악 음량\n%d%%
+help_effects		효과음 음량\n%d%%
+help_voices		목소리 음량\n%d%%
+help_screen		화면 크기와\n위치를 조정해.
+help_looks		그림체를 골라 봐.\n현재 그림체\n%s
+help_reset		처음 설정으로\n되돌려.
+help_look		현재 그림체\n%s
+progress		전적 보기
+progress_where		어디에 저장했어?
+progress_which		어떤 저장 데이터를 볼까?
+progress_character		어떤 캐릭터를 볼까?
+progress_weapon		%0 전용 무기: %1
+weapon_open		해제됨
+weapon_locked		잠김
+arena_won		이 캐릭터로 이긴 곳
+arena_not_won		이 캐릭터로 아직 못 이긴 곳
+arena_locked		잠긴 곳
+film_play		%s 재생
+film_finale		%s 엔딩
+progress_trouble		게임 불러오기 실패
+of_player		%0 (플레이어 %1)
+pad_gone		컨트롤러 연결 끊김
+pad_again		컨트롤러를 다시 연결하고\n{start} 눌러.
+pad_weapon		무기 발사
+pad_personal		전용 무기
+pad_taunt		도발
+pad_horn		경적
+pad_radar		레이더
+pad_layout		조작법\n보기
+pad_pause		일시 정지
+pad_view		시점 변경
+pad_reverse		브레이크\n후진
+pad_ahead		가속
+vibration		진동
+on		켜짐
+off		꺼짐
+help_vibration_on		진동이 켜져 있어.
+help_vibration_off		진동이 꺼져 있어.
+loading		%s 불러오는 중
+loading_demo		경기장 불러오는 중...
+countdown_go		출발!
+meet_cast		오늘의 주인공들을 소개합니다!
+preview_flags		깃발 쟁탈전!
+preview_race		게이트 경주!
+preview_take		깃발을 잡아
+preview_return		결승 원으로 가져와
+last_one		마지막!
+laps_to_win		승리에 필요한 바퀴 수
+flag_points_to_win		승리에 필요한 점수
+laps_event		먼저 %0바퀴를 돌면 승리!
+help_laps		먼저 %0바퀴를\n완주해!
+flag_points_event		깃발을 결승 원으로 가져와.\n한꺼번에 많이 가져올수록 점수가 높아져!\n먼저 %0점을 얻으면 승리!
+help_flag_points		깃발을 결승 원에\n가져와서 %0점을\n얻어!
+stunt_smacks		스턴트 타격 2배!
+slide_smacks		드리프트 타격 2배!
+flag_point		1점
+flag_points		%0점
+missed_gate		게이트 통과 실패!
+wrong_way		반대 방향이야!
+follow_arrow		화살표를 따라가!
+driver		%s!
+quick_save		바로 하기
+trademark		TM
+no_films		영상 없음
+help_film		{accept} 재생\n%s
+help_no_film		영상을 고르고\n{accept} 눌러.
+wins		%0%1 승리!
+smacks		%d대 적중!
+wrap_up		경기 결과
+weapon_smacks		무기별 타격
+smacks_of_weapon		타격
+go_on		계속
+exit		나가기
+replay		다시 하기
+won_race		게이트 경주
+won_flags		깃발 쟁탈전
+won_film		영상: %s
+# Ours: the original has no such lines
+spy_in		로그인
+spy_create		계정 만들기
+spy_stay		로그인 유지
+spy_out		로그아웃
+spy_name		계정 이름
+spy_rule		영문자와 0-9, 3-16자, 첫 글자는 영문자
+spy_guest		게스트로 플레이
+spy_denied		이름과 비밀번호를 확인하세요.
+spy_taken		이미 사용 중인 이름입니다.
+spy_later		나중에 다시 시도하세요.
+spy_version		다른 버전의 게임이 필요합니다.
+spy_failed		WarriorSpy에 연결할 수 없습니다.
+spy_storage		이 기기에 로그인 정보를 저장할 수 없습니다.
+spy_password		방 비밀번호를 확인하세요.
+spy_profile		프로필
+spy_sync		진행 상황을 동기화할 수 없습니다.
+spy_capacity		서버에 계정을 더 만들 수 없습니다.
+spy_disabled		이 서버에서는 온라인 플레이를 할 수 없습니다.
+spy_suspended		이 계정은 이용이 정지되었습니다.
+spy_in_use		이 계정은 이미 접속 중입니다.
+spy_changed		방이 변경되었습니다. 목록을 새로 고치세요.
+own_page		계정
+own_sees		내 플레이 공개
+own_friends		동료
+own_everybody		모두
+own_nobody		비공개
+own_played		플레이 시간   %0시간 %1분
+spy_removed		이 방에 머무를 수 없습니다.
+spy_timeout		호스트가 제시간에 응답하지 않았습니다.
+spy_lost		WarriorSpy와의 연결이 끊겼습니다.
+spy_edition		이 방에서는 호스트와 같은 에디션이 필요합니다.
+spy_content		게임 콘텐츠가 부족합니다. * 표시가 있는 방을 선택하세요.
+news_restart		%0분 후에 서버가 다시 시작합니다
+news_restart_one		1분 후에 서버가 다시 시작합니다
+news_restart_now		서버를 다시 시작하는 중입니다
+news_newer		새 버전 %0! 원할 때 설치하세요
+news_update		새 버전 %0! 온라인으로 계속하려면 %1분 안에 설치하세요
+news_update_one		새 버전 %0! 온라인으로 계속하려면 1분 안에 설치하세요
+news_update_now		새 버전 %0! 온라인으로 플레이하려면 설치하세요
+update_title		새 버전!
+update_needed		이 게임은 버전 %0입니다. WarriorSpy에는 버전 %1이 필요합니다.
+update_how		게임을 끝내고 ReRun 시작 화면에서 새 버전을 설치하세요.
+spy_restarting		새 버전을 위해 서버를 다시 시작하는 중입니다. 게임이 자동으로 다시 로그인합니다.
+party		파티
+party_friends		친구
+party_add		친구 추가
+party_choose		선택
+party_invite		초대
+party_uninvite		초대 취소
+party_join		파티 참가
+party_decline		거절
+party_accept		수락
+party_befriend		친구로 추가
+party_unfriend		친구 삭제
+party_withdraw		요청 취소
+party_block		차단
+party_leave		파티 나가기
+party_remove		파티에서 내보내기
+party_follow		파티장 따라가기
+party_offline		오프라인
+party_online		온라인
+party_lobby		대기실에 있음
+party_match		경기 중
+party_elsewhere		파티 중
+party_together		내 파티
+party_invited		초대함
+party_declined		거절함
+party_invites_you		나를 초대함
+party_asks		친구가 되고 싶어 함
+party_waits		아직 대답 없음
+party_leads		파티장
+party_stays		남아 있음
+party_cannot		참가할 수 없음
+party_invites		%0 님이 파티에 초대했어
+party_asked		%0 님에게 친구 요청을 보냈어.
+party_nobody		%0(이)라는 플레이어는 없어.
+party_many		친구 목록이 가득 찼어.
+party_full		파티가 가득 찼어.
+party_over		그 파티는 이제 없어.
+party_no		잘 안 됐어.
+party_removed		파티에서 나가게 됐어.
+party_places		파티 모두가 들어갈 자리가 없어.
+party_cannot_come		%0 님은 이 게임에 참가할 수 없어.
+party_picks		%0 님이 게임을 골라.
+party_account		친구와 게임하려면\n계정으로 로그인해.
+party_none		친구를 초대해서\n같이 게임하자.
+party_no_friends		계정 이름으로\n친구를 추가해.
+online_rooms		온라인 경기
+online_create		방 만들기
+online_join		참가
+online_unique		운전자 중복 금지
+online_players		플레이어
+online_ready		준비 완료
+online_choose		운전자 선택
+online_waiting		대기 중
+online_watch		관전
+online_skip		넘기기
+online_chat		채팅
+online_send		보내기
+online_password		비밀번호
+online_leave		나가기
+online_connecting		연결 중…
+online_refresh		새로 고침
+online_failed		참가할 수 없습니다
+online_original		* Xbox 원작에는 %0 콘텐츠가 없습니다
+online_full		정원 초과
+online_phone		휴대폰에서는 최대 %0명까지 참가할 수 있습니다.
+online_content		콘텐츠
+content_original		초대 Xbox
+content_all		PS2, HD
+content_only		Xbox 버전만 있는 플레이어는 참가할 수 없습니다.
+content_held		%0: Xbox 버전만 있습니다.
+online_sit		플레이어 %0: {accept} 버튼으로 참가
+event		종목
+arena		경기장
+room		방
+help_tournament		경기장 세 곳을 연속으로.\n모든 점수를 합산!
+help_players		이 방에 들어올 수\n있는 인원.
+help_unique		같은 운전자는 불가.\n10명까지만 가능.
+help_password		비밀번호를 아는\n사람만 참가 가능.
+help_room		플레이어, 시간,\n콘텐츠, 비밀번호.
+help_host		직접 방을 만드세요.\n다른 플레이어가\n이 목록에서 찾습니다.
+help_no_games		지금은 열린 방이\n없습니다.\n하나 만들어 보세요!
+help_spy_in		이미 있는 계정을\n사용합니다.
+help_spy_create		처음이신가요?\n이름과 비밀번호를\n정하세요.
+help_spy_stay		예: 이 기기에서\n다음부터 자동으로\n로그인합니다.
+help_spy_profile		계정과 연결할\n저장 데이터입니다.
+help_spy_guest		계정 없이 합니다.\n친구와 진행 상황은\n사용할 수 없습니다.
+help_own_sees		언제 무엇을 하는지\n누가 볼 수 있는지\n정합니다.
+help_spy_out		이 기기에서\n로그아웃합니다.
+needs_later		%0 사용에는 PS2 버전 이상이 필요합니다.
+needs_overdrive		%0 사용 시 Overdrive 규칙을 선택하세요.
+team_race		팀 게이트 경주
+team_smacks		팀 난투전
+pickup		52센트 모으기
+team_race_event		먼저 %0바퀴를 돈 팀이 승리!\n팀마다 한 대만 경주에 나가.
+help_team_race		우리 팀 레이서가\n먼저 %0바퀴를\n돌게 해!
+team_smacks_event		먼저 %0대를 때린 팀이 승리!
+help_team_smacks		먼저 %0대를\n때린 팀이\n승리!
+pickup_event		먼저 52센트를 모으면 승리!\n맞을 때마다 동전을 떨어뜨려.
+help_pickup		먼저 52센트를\n모아!
+time_limit		제한 시간
+time_minutes		%0분
+time_line		제한 시간: %0분
+help_time		이 시간이 지나면\n최고 점수가\n승리합니다.
+help_time_flags		이 시간이 지나면\n아무도 돌아오지\n않습니다. 마지막 1명\n또는 모든 깃발을\n모은 사람이 승리.
+time_wise		%0명이 넘으면\n제한 시간을\n권장합니다.
+sudden_death		서든 데스!
+sudden_note		이제 아무도 돌아오지 않는다!
+still_in		%0명 남음
+team		팀
+tournament		토너먼트
+tournament_won		%0 우승!
+tournament_tie		동점!
+tournament_decides		%0에서 결정
+tournament_open		누구나 이길 수 있다!
+discord_join		Discord에 참여하세요!
+discord_open		링크 열기
+discord_talk		대화에 참여하세요
+tournament_next		다음 스테이지
+tournament_gates		게이트
+team_wins		%0 팀 승리!
+team.1		주황
+team.2		파랑
+team.3		모루
+team.4		폭탄
+team.5		해골
+team.6		선인장
+team.7		뼈다귀
+team.8		물고기
+team.9		번개
+team.10		왕관
+team.11		하트
+team.12		유령
+team.13		톱니바퀴
+team.14		말굽
+team.15		로켓
+team.16		버섯
+racer		레이서
+boss_bash		Boss Bash
+end_game		게임 종료
+sound_behind		백그라운드 소리
+help_sound_behind		다른 창으로\n넘어가도 소리가\n계속 나와.
+display		화면
+help_display		창과 그래픽을\n조정해.
+automatic		자동
+window		창 모드
+window_window		창
+window_borderless		테두리 없음
+window_full		전체 화면
+help_window		창이나 전체\n화면으로 즐겨.
+monitor		모니터
+help_monitor		게임을 할 화면을\n골라 봐.
+resolution		해상도
+help_resolution		전체 화면 전용.\n자동은 모니터의\n해상도를 따라가.
+aspect		화면 비율
+help_aspect		자동은 창을 꽉\n채워. 다른 비율은\n검은 여백이\n생길 수 있어.
+scale		렌더링 배율
+help_scale		낮추면 빨라지지만\n덜 선명해져.
+samples		계단 현상 완화
+help_samples		모서리를 부드럽게\n다듬어. 낮출수록\n빨라져.
+vsync		수직 동기화
+help_vsync		화면이 찢어지는\n현상을 막아 줘.\n끄면 반응이\n더 빨라져.
+rate		프레임 속도
+rate_display		모니터에 맞춤
+rate_unlimited		무제한
+help_rate		초당 화면 수야.\n원작은 30이야.
+view		시야각
+help_view		경기장이 얼마나\n넓게 보일지 정해.\n원작은 100%야.
+score_size		정보창 크기
+help_score_size		점수와 무기,\n선수 아이콘의\n크기를 바꿔.
+score_width		정보창 너비
+score_edges		양쪽 끝
+help_score_width		넓은 화면에서\n점수와 무기의\n위치를 정해.
+two_players		2인 화면
+players_beside		좌우로
+players_above		위아래로
+help_two_players		넓은 화면을 둘이서\n나누는 방법을\n골라 봐.
+lighting		조명
+lighting_original		원본
+help_lighting		HD 버전이나 원본의\n조명을 골라 봐.
+films		영화
+films_television		TV
+films_plain		없음
+help_films		영화를 TV 안에서\n볼지 없이 볼지\n골라 봐.
+lettering		글자
+lettering_new		새 글자
+lettering_original		원본 글자
+help_lettering		새 글자나 원본의\n글자를 골라 봐.
+usual_display		화면 초기화
+help_usual_display		이 페이지의 설정을\n처음으로 되돌려.
+# Controls
+controls		조작 설정
+help_controls		키보드, 마우스,\n컨트롤러를\n설정해.
+help_avatar		이름 옆의\n그림을 골라.
+keys		키보드와 마우스
+help_keys		키와 마우스 버튼을\n바꿔 봐.
+pad		컨트롤러
+help_pad		컨트롤러 버튼을\n바꿔 봐.
+buttons		버튼 그림
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		키보드
+help_buttons		자동은 마지막에\n사용한 기기를\n따라가.
+help_buttons_player		자동은 이\n플레이어가 든\n기기를 보여줘.
+dead_zone		데드존
+help_dead_zone		스틱을 움직여도\n반응하지 않는\n범위야. 원작은\n20%야.
+keyboard		키보드
+keyboard_shared		컨트롤러 1과 함께
+keyboard_alone		별도 플레이어
+help_keyboard		별도로 설정하면\n플레이어 2가\n첫 컨트롤러를 써.
+usual_controls		조작 초기화
+help_usual_controls		모든 키와 버튼,\n이 페이지의 설정을\n처음으로 되돌려.
+usual_keys		키 초기화
+usual_pad		버튼 초기화
+xbox_pad		초대 Xbox
+help_xbox_pad		첫 Xbox 버전의\n버튼 배치입니다.
+help_usual_places		처음 배치로\n되돌려.
+steer_left		좌회전
+steer_right		우회전
+nose_up		앞쪽 들기
+nose_down		앞쪽 내리기
+help_place		선택한 뒤 새 키를\n눌러. 좌우로\n다른 칸을 고를\n수 있어.
+help_place_pad		선택한 뒤 새 버튼을\n눌러. 좌우로\n다른 칸을 고를\n수 있어.
+press_key		키나 마우스\n버튼을 눌러.\n\n%s
+press_button		버튼이나 트리거를\n누르거나 스틱을\n움직여 봐.\n\n%s
+swapped		교환한 동작\n%s
+left_without		지정 해제됨\n%s
+view_controls		조작법 보기
+help_view_controls		지금 쓰는\n조작법을 확인해.
+turn		회전
+pitch		기울이기
+drive		운전
+stunt_up		공중제비
+stunt_down		점프
+stunt_left		왼쪽 회피
+stunt_right		오른쪽 회피
+boost		터보
+name_right_shift		오른쪽 Shift
+name_right_ctrl		오른쪽 Ctrl
+name_right_alt		오른쪽 Alt
+name_left_gui		왼쪽 Meta
+name_right_gui		오른쪽 Meta
+name_application		메뉴
+name_printscreen		화면 캡처
+name_scrolllock		Scroll
+name_pause		일시 정지
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		홈
+name_misc1		공유
+name_paddle1		패들 1
+name_paddle2		패들 2
+name_paddle3		패들 3
+name_paddle4		패들 4
+
+touch_size		버튼 크기
+help_touch_size		화면의 터치 버튼\n크기를 바꿔요.
+touch_inset		좌우 여백
+help_touch_inset		버튼을 양쪽 가장자리에서\n안쪽으로 옮겨요.
+touch_lift		버튼 높이
+help_touch_lift		화면 아래쪽의 버튼을\n위로 올려요.
+touch_opacity		버튼 불투명도
+help_touch_opacity		버튼 너머가 얼마나\n비쳐 보일지 정해요.
+touch_left		왼손잡이
+help_touch_left		오른쪽 엄지로 운전하고\n왼쪽 엄지로 쏴요.
+name_touchpad		터치패드
+award_message		도전 과제 달성!
+award_messages_on		알림: 켬
+award_messages_off		알림: 끔
+award_done		달성일 %0
+award_open		미달성
+award_hidden		비밀
+award_hidden_text		달성하면 볼 수 있습니다.
+award_not_here		사용 중인 버전에는 필요한 콘텐츠가 없습니다.
+award_other_rules		Overdrive 규칙이 필요합니다.
+rule_set		규칙
+overdrive_rules		Overdrive
+xbox_rules		초대 Xbox
+help_overdrive_rules		PS2판과 HD판 방식.\n스턴트와 부스트, 랩,\n가져온 깃발로\n점수를 얻습니다.
+help_xbox_rules		첫 Xbox 버전.\n스턴트와 부스트 없음.\n랩 대신 게이트, 깃발\n4개를 동시에 들면 승리.
+# Numbered entries in the order of CelText.txt.
+cel.7		오늘의 선수들을 소개합니다!
+cel.9		박격포
+cel.10		시미터
+cel.11		도끼
+cel.12		야구 방망이
+cel.13		수류탄
+cel.14		권투 장갑
+cel.15		측면 대포
+cel.16		개틀링건
+cel.17		전기톱
+cel.18		집속탄
+cel.19		다이너마이트 석궁
+cel.20		나무 분쇄기
+cel.21		청소기
+cel.22		투창
+cel.23		냉동 광선
+cel.24		대형 망치
+cel.25		작살
+cel.26		공격 헬기
+cel.27		TNT 양
+cel.28		고기칼
+cel.29		은신 망토
+cel.30		원형 톱
+cel.31		핵지뢰
+cel.32		전용 무기
+cel.33		휴대용 구멍
+cel.34		로켓 부스터
+cel.35		유도 미사일
+cel.36		축소 광선
+cel.37		톰슨 기관단총
+cel.38		용수철
+cel.39		번개
+cel.40		레이저
+cel.41		모두
+cel.42		근접
+cel.43		원거리
+cel.44		이동
+cel.45		함정
+cel.46		난투전
+cel.47		게이트 경주
+cel.48		깃발 쟁탈전
+cel.49		먼저 %0대를 때리면 승리!
+cel.50		게이트 %0개를 먼저 통과하면 승리!
+cel.51		깃발 네 개를 가장 먼저\n결승 원 안으로 가져와!
+cel.52		먼저 %0대를\n때리면 승리!
+cel.53		게이트 %0개를\n먼저 통과해!
+cel.54		깃발 네 개를\n결승 원에 먼저\n가져와!
+cel.55		초보 선수
+cel.56		만화 스타
+cel.57		광란의 질주
+cel.58		없음
+cel.59		느리게
+cel.60		보통
+cel.61		빠르게
+cel.62		경기장: %0\n(%1)
+cel.63		무기: %0
+cel.64		캐릭터와 자동차:\n%0
+cel.65		축하해!
+cel.66		새로 얻은 걸 확인해 봐!
+cel.67		시작
+cel.68		오프닝 영상
+cel.69		불러오는 중...
+cel.70		게임 시작
+cel.71		참가
+cel.72		바로 하기
+cel.73		만들기/불러오기
+cel.74		플레이어
+cel.75		난이도
+cel.76		계속
+cel.77		%0 대기 중...
+cel.78		바이올렛이 둘 다\n보일 때까지 화면\n크기를 조정해.\n배율 %.2f
+cel.79		바이올렛이 둘 다\n보일 때까지 화면을\n움직여 봐.\nx=%d, y=%d
+cel.80		아직 잠긴 종목이야.
+cel.81		종목 선택
+cel.82		아직 잠긴 경기장이야.
+cel.83		이름 입력
+cel.84		저장 데이터 선택
+cel.85		별명을 고르거나\n새로 지어 봐.
+cel.86		별명
+cel.87		새 이름
+cel.88		저장할 게임의\n그림을 골라 봐.
+cel.89		게임 없음
+cel.90		저장 위치
+cel.91		확인
+cel.92		만들기
+cel.93		새로 만들기
+cel.94		삭제
+cel.95		기존 게임 삭제
+cel.96		'%0'\n정말 지울까?
+cel.97		켜짐
+cel.98		꺼짐
+cel.99		모두 켜기
+cel.100		모두 끄기
+cel.101		근접 켜기
+cel.102		근접 끄기
+cel.103		원거리 켜기
+cel.104		원거리 끄기
+cel.105		이동 켜기
+cel.106		이동 끄기
+cel.107		잠김
+cel.108		계속
+cel.109		다시 시작
+cel.110		다시 시작할까?
+cel.111		설정
+cel.112		종목 설정
+cel.113		기본값 복원
+cel.114		지금은 보상을\n못 받아. 보상 해제를\n예로 바꾸면\n다시 받을 수 있어.
+cel.115		화면 크기
+cel.116		화면 이동
+cel.117		나가기
+cel.118		나갈까?
+cel.119		일시 정지
+cel.120		예
+cel.121		아니요
+cel.122		레이더 표시
+cel.123		글자 표시
+cel.124		목소리 재생
+cel.125		타격 수 표시
+cel.126		깃발 추가
+cel.127		음악
+cel.128		효과음
+cel.129		목소리
+cel.130		무기
+cel.131		메인 메뉴
+cel.132		컴퓨터 차량
+cel.133		승리에 필요한 게이트
+cel.134		승리에 필요한 타격 수
+cel.135		털북숭이 서부
+cel.136		죽음의 계곡
+cel.137		고원 대소동
+cel.138		늪지대 난장판
+cel.139		폭발의 사원
+cel.140		얼간이와 화산
+cel.141		괴물 무도회
+cel.142		백작의 성
+cel.143		보헤미안 산딸기
+cel.144		수다쟁이 5
+cel.145		달나라 광란
+cel.146		별똥별
+cel.147		사막
+cel.148		정글
+cel.149		트란실바니아
+cel.150		우주
+cel.151		바이올렛
+cel.152		비티 브루노
+cel.153		신더
+cel.154		도미니크 트릭스
+cel.155		막말닭
+cel.156		플레밍
+cel.157		왝 앵거스
+cel.158		티 렉스
+cel.159		얼 백작
+cel.160		천재 브라이언
+cel.161		바이올렛
+cel.162		브루노
+cel.163		신더
+cel.164		도미니크
+cel.165		막말닭
+cel.166		플레밍
+cel.167		앵거스
+cel.168		티 렉스
+cel.169		얼
+cel.170		브라이언
+cel.171		오늘 밤 8시
+cel.172		스타 집중 조명
+cel.173		통 큰 한 끼
+cel.174		넌 해고야!
+cel.175		555-DOMX
+cel.176		닭장 대소동
+cel.177		조가의 전화!
+cel.178		M.E.A.T.
+cel.179		덩치 큰 의붓형
+cel.180		번개 요리사
+cel.181		트릭스의 나무집
+cel.182		같이 파자
+cel.183		그냥 브루스
+cel.184		그림체
+cel.185		그림체: %0
+cel.186		플라스틱
+cel.187		연필 스케치
+cel.188		흑백 TV
+cel.189		칠판
+cel.190		만화 (기본)
+cel.191		전적 보기
+language		언어
+help_language		메뉴 언어를\n골라 봐.
+language_system		시스템 설정
+language_name		한국어
+# Stunts and achievements
+tip.598		팁: %0
+tip.600		스턴트가 중요해! %0 조작으로 피하고, 공중제비를 돌고, 점프해 봐.
+tip.601		스턴트나 드리프트 중에 상대를 공격하면 점수가 두 배!
+tip.602		공중제비를 돌거나 체력을 모으면 터보 게이지가 차올라. %0 조작으로 터보를 써 봐.
+tip.603		회피 중에는 피해를 덜 받아.
+tip.604		함정 문과 턱에 걸려 날아가지 않게 점프로 넘어가!
+tip.605		바이올렛의 박격포와 공중제비를 조합하면 로켓 점프에 점수까지 두 배!
+tip.606		빠르게 달리다가 급브레이크를 밟고 확 꺾으면 드리프트가 돼.
+tip.607		고수의 비법! 언덕이 시작되는 지점에서 공중제비를 돌면 하늘 높이 날아가!
+tip.613		터보와 공중제비를 조합해 비밀 장소로 날아가거나 추격자를 따돌려 봐.
+tip.614		공중에서는 %0 조작으로 방향을 바꿔.
+tip.623		차에 다이너마이트가 붙었어? 터지기 직전에 피하면 피해가 확 줄어!
+tip.624		다이너마이트 석궁으로 상대를 맞힌 다음 회피하면 타격 수가 두 배!
+tip.628		백작의 성에서는 다리로 가는 것보다 점프로 해자를 넘는 게 빨라.
+tip.635		터보 게이지는 화면 오른쪽 아래에 있어.
+action.right_stick		오른쪽 스틱
+action.forward_stunt		전방 스턴트
+action.stunt		스턴트
+action.do_stunts		스턴트를 보여 줘!
+action.powerslide		드리프트
+achievements		도전 과제
+help_achievements		내 도전 과제를\n확인해 봐.
+achievement.0.name		만화 스타
+achievement.0.detail		모든 종목의 모든 경기장에서 승리하기
+achievement.1.name		떠오르는 신예
+achievement.1.detail		아무 경기장에서나 승리하기
+achievement.2.name		주먹왕
+achievement.2.detail		난투전의 모든 경기장에서 승리하기
+achievement.3.name		속도광
+achievement.3.detail		게이트 경주의 모든 경기장에서 승리하기
+achievement.4.name		수집가
+achievement.4.detail		깃발 쟁탈전의 모든 경기장에서 승리하기
+achievement.5.name		대단원
+achievement.5.detail		캐릭터 하나로 서로 다른 경기 12번 이기기
+achievement.6.name		내가 보스다
+achievement.6.detail		사막의 각 경기장에서 난투전, 게이트 경주, 깃발 쟁탈전 모두 1위 하기
+achievement.7.name		옆으로 질주
+achievement.7.detail		난투전에서 브레이크로 드리프트를 하며 상대를 공격해 타격 수 두 배 얻기
+achievement.8.name		빙글빙글
+achievement.8.detail		한 경기에서 전방 공중제비로 터보 10개 얻기
+achievement.9.name		약 오르지?
+achievement.9.detail		한 경기에서 옆으로 10번 회피하기
+achievement.10.name		로드롤러
+achievement.10.detail		게이트 경주 한 판에서 옆으로 회피하며 서로 다른 상대 3명을 들이받아 납작하게 만들기
+achievement.11.name		편식은 금물
+achievement.11.detail		무기를 10종류 이상 써서 각각 점수를 얻고 난투전에서 승리하기
+achievement.12.name		외길 인생
+achievement.12.detail		캐릭터가 가장 좋아하는 무기만 써서 난투전에서 승리하기
+achievement.13.name		니트로
+achievement.13.detail		터보를 20번 사용하고 게이트 경주에서 승리하기
+achievement.14.name		욕심쟁이
+achievement.14.detail		깃발을 한 번에 3개 이상 가져오는 데 두 번 이상 성공하고 깃발 쟁탈전에서 승리하기
+achievement.15.name		영리한 코요테
+achievement.15.detail		죽음의 계곡에서 기본 공격으로 근처 표적을 맞혀 상대 위에 100톤짜리 추 떨어뜨리기
+no_vulkan		ReRun에는 Vulkan이 필요하지만, 이 컴퓨터의 그래픽 장치가 지원하지 않습니다.\n대부분 그래픽 드라이버를 새로 설치하면 해결할 수 있습니다.
+stopped		오류로 ReRun을 종료합니다.\n%0
+stopped_files		게임 파일이 없거나 손상되었습니다.\n%0\n대부분 ReRun에서 게임을 다시 설치하면 해결할 수 있습니다.

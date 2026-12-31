@@ -1,0 +1,200 @@
+language_name		Deutsch
+language_tag		de
+play		SPIELEN
+install		INSTALLIEREN
+game_files		SPIELDATEIEN
+settings		EINSTELLUNGEN
+about		INFO
+quit		BEENDEN
+hint_move		Bewegen
+hint_point		Zeigen
+hint_choose		Wählen
+hint_back		Zurück
+hint_change		Ändern
+hint_stop		Stopp
+hint_use_folder		Ordner wählen
+hint_pages		Seite
+yes		JA
+no		NEIN
+on		AN
+off		AUS
+ok		OK
+back		ZURÜCK
+cancel		ABBRECHEN
+stop		STOPP
+bar_game		Spiel: %0
+bar_no_game		Noch kein Spiel installiert
+starts_at_once		Spielstart in %0. Beliebige Taste drücken, um hier zu bleiben.
+new_version		NEU: %0
+quit_while_working		Es werden noch Dateien kopiert.\nStoppen und beenden? Du kannst später hier weitermachen.
+starting		LOS GEHT'S!
+start_failed		Spielstart fehlgeschlagen.\n%0
+game_broke_off		Das Spiel wurde wegen eines Fehlers beendet (%0).
+no_vulkan		ReRun zeichnet mit Vulkan, und das beherrscht keine Grafikkarte in diesem Computer.\nMeist hilft ein neuerer Treiber für die Grafikkarte.
+game_missing		Das Spielprogramm fehlt im Ordner des Starters. Lade ReRun erneut von der Projektseite herunter.
+not_complete		Schließe zuerst die Installation dieser Version ab.
+
+files_none		ReRun braucht deine eigene Spielkopie.\nWähle ein Disc-Abbild oder einen Ordner mit allen Dateien der Disc.
+files_some		Du kannst mehrere Versionen nebeneinander installieren.
+files_recommended		Tipp: Ab der PlayStation 2 gibt es mehr Spielinhalte.
+files_hd_folder		PS3-ORDNER
+files_install		VERSION INSTALLIEREN
+state_ready		Bereit
+state_plays		Bereit, ausgewählt
+state_unfinished		Unvollständig
+state_waits		Installiert, erst später spielbar
+state_absent		Nicht installiert
+plays_later		Schon jetzt installierbar. Spielen kannst du diese Ausgabe erst mit einer späteren Version von ReRun.
+version_xbox-usa		Xbox, USA
+version_xbox-eur		Xbox, Europa
+version_gc-usa		GameCube, USA
+version_gc-eur		GameCube, Europa
+version_ps2-eur		PlayStation 2, Europa
+version_ps3-usa		PlayStation 3, USA
+version_ps3-eur		PlayStation 3, Europa
+content_original		Alle Inhalte der Xbox-Version
+content_boss_bash		Arena Boss-Kampf
+content_new_weapons		Krummsäbel, Speer, TNT-Schaf, Tarnung, Blitz
+content_other_edition		Andere können die Extras weiterhin spielen. Wählt online Lobbys mit *, um gemeinsam zu spielen.
+version_play		DIESE SPIELEN
+version_verify		DATEIEN PRÜFEN
+version_remove		ENTFERNEN
+version_continue		FORTSETZEN
+version_repair		REPARIEREN
+remove_question		%0 von diesem Gerät entfernen?\nSpielstände und Einstellungen bleiben erhalten.
+installed_at		In %0
+
+choose_source		WO IST DAS SPIEL?
+choose_folder		WELCHER ORDNER?
+folder_up		Eine Ebene höher
+folder_empty		Kein Spiel gefunden
+folder_empty_folders		Keine Unterordner
+folder_closed		Ordner lässt sich nicht öffnen
+use_folder		ORDNER WÄHLEN
+system_chooser		SYSTEMDIALOG
+place_home		Persönlicher Ordner
+place_downloads		Downloads
+place_computer		Computer
+place_last		Zuletzt
+
+looking_for		MAL SEHEN
+found		GEFUNDEN!
+not_found		HMM...
+looking		Suche läuft...
+found_is		%0
+found_room		Benötigt %0, verfügbar sind %1.
+found_to		Ziel: %0
+found_there		Schon installiert. Erneutes Installieren repariert diese Version.
+source_unsupported		ReRun erkennt diese Version nicht.\nWähle ein Abbild (ISO, RVZ, BIN, DPK) oder einen Ordner mit allen Disc-Dateien.
+source_incomplete		Spieldatei fehlt: %0
+source_bad		Spieldatei beschädigt: %0
+source_unreadable		Lesefehler. Ist das Laufwerk noch angeschlossen?
+source_other_game		Das ist ein anderes Spiel oder eine Version, die ReRun nicht kennt.\nDiese gehen: PlayStation 3 (Europa, USA), PlayStation 2 (Europa), Xbox (Europa, USA), GameCube (Europa, USA).
+source_cut_short		Das Abbild ist abgeschnitten oder beschädigt. Kopiere es noch einmal oder erstelle ein neues von der Disc.
+source_packed		Die Datei ist gepackt, und ReRun kann nicht hineinsehen.\nEntpacke sie zuerst. Wähle dann die ISO, BIN oder DPK, die darin war.
+another		NEU WÄHLEN
+
+installing		INSTALLATION
+verifying		PRÜFUNG
+removing		ENTFERNEN
+work_part		%0 von %1
+work_checking		Suche nach vorhandenen Dateien
+stop_question		Jetzt stoppen?\nDie Dateien bleiben erhalten. Du kannst später weitermachen.
+done		FERTIG!
+install_done		%0 ist installiert.
+verify_done		Alle Dateien von %0 sind in Ordnung.
+remove_done		%0 wurde entfernt.
+stopped		GESTOPPT
+install_stopped		Installation unvollständig. Zum Fortsetzen erneut installieren.
+verify_stopped		Prüfung gestoppt.
+remove_stopped		Einige Dateien wurden nicht entfernt.
+went_wrong		AUTSCH!
+verify_damaged		Fehlende oder beschädigte Dateien: %0.\nFür die Reparatur brauchst du dein Disc-Abbild oder den Ordner.
+no_space		Es fehlen noch %0 Speicherplatz.
+unsafe_folder		Der Ordner enthält andere Dateien. Wähle in den Einstellungen einen leeren Ordner.
+wrong_version		Im Ordner liegt eine andere Version.
+write_failed		Schreibfehler bei %0
+
+set_language		Sprache
+set_language_help		Sprache für Starter und Spiel wählen.
+set_base		Hauptversion
+set_auto		Automatisch
+set_base_help		Xbox und GameCube nutzen zusätzliche Waffen von PS3 oder PS2. Wähle eine neuere Version, um sie allein zu spielen.
+set_updates		Nach Updates suchen
+set_updates_help		Bei jedem Start. Installiert wird nur mit deiner Zustimmung.
+set_look_now		Jetzt suchen
+set_look_now_help		Sucht auf der Projektseite nach einer neuen Version.
+set_at_once		Spiel direkt starten
+set_at_once_help		Der Starter wartet kurz. Drücke in dieser Zeit eine beliebige Taste, um hier zu bleiben.
+set_whole_screen		Vollbild
+set_whole_screen_help		Im Fenster lässt sich der Starter verschieben. Umschalten geht auch mit Alt+Enter.
+set_calm		Weniger Bewegung
+set_calm_help		Seiten und Schilder bewegen sich nicht.
+set_folder		Spielordner
+set_folder_help		Neue Versionen landen hier. Vorhandene Installationen bleiben an ihrem Ort.
+set_steam		Zu Steam hinzufügen
+set_steam_help		ReRun in deiner Bibliothek, bequem vom Sofa aus im Spielmodus von Steam.
+set_desktop		Zum Programmmenü hinzufügen
+set_desktop_help		Mit Symbol wie bei anderen Programmen.
+is_added		Hinzugefügt
+steam_absent		Steam fehlt
+steam_done		Beim nächsten Start von Steam findest du ReRun in der Bibliothek.
+desktop_done		ReRun steht jetzt im Programmmenü.
+steam_running		Steam läuft und würde die Änderung rückgängig machen.\nBeende Steam ganz (Steam, Beenden) und versuche es erneut.
+steam_bad_file		Steams Liste der externen Spiele ist unlesbar. Nichts geändert.
+steam_cannot_write		Steams Liste der externen Spiele lässt sich nicht speichern.
+desktop_cannot_write		Eintrag konnte nicht gespeichert werden.
+
+update		NEUE VERSION
+update_looking		Suche nach Updates...
+update_none		Du hast die neueste Version.
+update_there		ReRun %0 ist da! Du hast %1.
+update_now		HER DAMIT
+update_later		SPÄTER
+update_skip		ÜBERSPRINGEN
+update_page		ZUR SEITE
+update_loading		LADE %0
+update_restart		ReRun startet gleich neu.
+update_done		Jetzt läuft ReRun %0. Viel Spaß!
+update_failed		Update fehlgeschlagen. Die alte Version ist noch da.\n%0
+update_no_info		Noch keine neue Version verfügbar.
+net_not_yet		ReRun ist noch nicht veröffentlicht. Bis dahin sucht es nicht nach Updates.
+update_not_package		Diese selbst erstellte Version aktualisiert sich nicht automatisch.
+update_by_hand		Auf Android lädst du die neue APK von der Seite und installierst sie über diese.
+update_no_package		Für dieses Gerät gibt es kein neues Paket.
+update_bad_answer		Ungültige Antwort der Projektseite.
+update_bad_package		Falsches Paket.
+update_bad_plan		Update-Plan nicht lesbar.
+update_damaged		Download beschädigt. Versuche es erneut.
+update_cannot_write_folder		Kein Schreibzugriff auf den ReRun-Ordner: %0
+update_cannot_replace		Datei nicht ersetzbar: %0
+update_half		Alte und neue Dateien gemischt. Lade ReRun erneut von der Projektseite herunter.
+update_still_open		ReRun ist noch geöffnet.
+net_unreachable		Seite nicht erreichbar. Besteht eine Internetverbindung?
+net_timeout		Die Seite antwortet nicht.
+net_interrupted		Verbindung unterbrochen.
+net_refused		Anfrage abgelehnt (%0).
+net_too_large		Antwort zu groß.
+net_cannot_write		Schreibfehler. Ist der Speicher voll?
+net_no_curl		Die Bibliothek für Downloads fehlt (libcurl).
+net_address		Ungültige Adresse.
+cancelled		Gestoppt.
+
+about_text		ReRun ist ein kostenloses Programm von Fans. Damit spielst du Cel Damage mit den Dateien deiner eigenen Kopie.
+about_owners		Cel Damage, Name und Logo gehören den jeweiligen Rechteinhabern. Sie sind an ReRun nicht beteiligt.
+about_version		Version %0
+about_thanks		DANKE AN
+about_page		WEBSEITE
+about_saves		SPIELSTÄNDE
+about_report		BERICHT SICHERN
+broke_off_before		ReRun wurde beim letzten Mal wegen eines Fehlers beendet.
+report_ask		Einen Bericht darüber speichern? Du entscheidest, wer ihn bekommt.
+report_done		Der Bericht ist gespeichert:\n%0\nEr enthält Protokolle, Einstellungen und die letzten Aufzeichnungen mit den Namen der Spieler. Keine Spieldateien, keine Passwörter.
+report_share		Jetzt teilen?
+thanks_game		hat Cel Damage mit all seinen Autos, Waffen, Welten und dem ganzen Krach gemacht.
+thanks_hd		hat Cel Damage HD gemacht. Daher stammen die Bilder der Erfolge.
+thanks_buttons		hat die Knöpfe, Tasten und Controller gezeichnet, die du überall siehst.
+thanks_letters		haben die Buchstaben des Startprogramms gezeichnet.
+thanks_sdl		schrieb den Code für das Fenster, die Controller-Eingaben und den Ton.
+thanks_stb		schrieb den Code, der Schrift in Bilder umwandelt.
+notices		LIZENZEN

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-120 -120 250 250">
+<defs><clipPath id="p"><rect x="-86" y="-86" width="172" height="172" fill="#000"/></clipPath></defs>
+<rect x="-98" y="-96" width="216" height="216" fill="#000000" fill-opacity=".25"/>
+<rect x="-108" y="-108" width="216" height="216" fill="#7b4a36" stroke="#1b1411" stroke-width="6"/>
+<path d="M-103 103L-103 -103L103 -103" fill="none" stroke="#b27a58" stroke-width="5"/>
+<path d="M101 -98L101 101L-98 101" fill="none" stroke="#4a2a1e" stroke-width="5"/>
+<rect x="-88" y="-88" width="176" height="176" fill="#e8d9b5" stroke="#1b1411" stroke-width="4.5"/>
+<g clip-path="url(#p)"><rect x="-90" y="-90" width="180" height="180" fill="#33446b"/>
+<path d="M0 0L150 0L145 38.6Z" fill="#3f5484"/>
+<path d="M0 0L129.9 75L106.3 105.9Z" fill="#3f5484"/>
+<path d="M0 0L75 129.9L39.1 144.8Z" fill="#3f5484"/>
+<path d="M0 0L0 150L-38.6 145Z" fill="#3f5484"/>
+<path d="M0 0L-75 129.9L-105.9 106.3Z" fill="#3f5484"/>
+<path d="M0 0L-129.9 75L-144.8 39.1Z" fill="#3f5484"/>
+<path d="M0 0L-150 0L-145 -38.6Z" fill="#3f5484"/>
+<path d="M0 0L-129.9 -75L-106.3 -105.9Z" fill="#3f5484"/>
+<path d="M0 0L-75 -129.9L-39.1 -144.8Z" fill="#3f5484"/>
+<path d="M0 0L0 -150L38.6 -145Z" fill="#3f5484"/>
+<path d="M0 0L75 -129.9L105.9 -106.3Z" fill="#3f5484"/>
+<path d="M0 0L129.9 -75L144.8 -39.1Z" fill="#3f5484"/>
+<path d="M75.1 13.4L35.8 19.9L41.3 42.7L17.5 35.7L11.8 73L-5.4 37.6L-26.9 55.7L-26.7 29.1L-71 38.8L-39.5 8.5L-59.3 -7L-30.4 -13.2L-49.8 -47.1L-17.5 -31.7L-9.8 -57.2L5.4 -33.6L33.1 -64.2L26.7 -25.1L51.5 -24.7L39.5 -4.5Z" fill="#d8402c" stroke="#1b1411" stroke-width="5"/>
+<path d="M53.6 12.9L25.8 16.6L28.2 32.8L11.7 27.6L5.9 53.5L-5.3 28.1L-21.2 39.6L-20.7 21L-52.4 25.9L-29.4 5.4L-42.3 -6.6L-21.9 -10.4L-34.1 -35.1L-11.7 -23.6L-4.9 -40.9L5.3 -24.1L26.2 -44.4L20.7 -17L38 -15.3L29.4 -1.4Z" fill="#f7b733"/>
+<path d="M30.2 5L16.8 9.4L17.3 17.4L8.8 17.1L6.1 30.1L-1.7 18.5L-9.7 24L-11.6 15L-27.6 18.1L-18 5.9L-23.9 -0.4L-14.3 -4.3L-20.9 -16.6L-8.8 -13.1L-5.1 -21.5L1.7 -14.5L11.9 -25.1L11.6 -11L20 -9.7L18 -1.9Z" fill="#fff3c0"/></g>
+<rect x="-88" y="-88" width="176" height="176" fill="none" stroke="#1b1411" stroke-width="4.5"/>
+</svg>

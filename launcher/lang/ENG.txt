@@ -1,0 +1,211 @@
+# The launcher's words: key, tab, tab, words (as game/data/text). \n starts a new line, %0 and %1 are places for values.
+# Every other language is a file like this one beside it; what is missing there is shown in English. Letters shrink to fit their board, but short words look best on it.
+# language_name is the language in itself, language_tag what the system calls it.
+language_name		English
+language_tag		en
+play		PLAY
+install		INSTALL
+game_files		GAME FILES
+settings		SETTINGS
+about		ABOUT
+quit		QUIT
+hint_move		Move
+hint_point		Point
+hint_choose		Choose
+hint_back		Back
+hint_change		Change
+hint_stop		Stop
+hint_use_folder		Use this folder
+hint_pages		Page
+yes		YES
+no		NO
+on		ON
+off		OFF
+ok		OK
+back		BACK
+cancel		CANCEL
+stop		STOP
+bar_game		Game: %0
+bar_no_game		No game installed yet
+starts_at_once		The game starts in %0. Press anything to stay here.
+new_version		NEW: %0
+quit_while_working		Files are still being copied.\nStop and quit? What is there stays, and you can go on later.
+starting		HERE WE GO!
+start_failed		The game did not start.\n%0
+game_broke_off		The game closed by itself because of an error (%0).
+no_vulkan		ReRun draws with Vulkan, and no graphics card in this computer offers it.\nA newer driver for the graphics card usually helps.
+game_missing		The game's program is not beside the launcher. Get ReRun again from its page.
+not_complete		This version is not installed completely. Install it to the end first.
+
+# Game files
+files_none		ReRun plays the game from your own copy.\nChoose a disc image, or a folder with the files of a disc.
+files_some		Several versions can be installed side by side.
+files_recommended		Best: the PlayStation 2 version or a newer one. They have more in them.
+files_hd_folder		PS3 FOLDER
+files_install		INSTALL A VERSION
+state_ready		Ready
+state_plays		Ready, this one plays
+state_unfinished		Not finished
+state_waits		Installed, plays in a later ReRun
+state_absent		Not installed
+plays_later		It can be installed already, but only a later ReRun can play it.
+version_xbox-usa		Xbox, USA
+version_xbox-eur		Xbox, Europe
+version_gc-usa		GameCube, USA
+version_gc-eur		GameCube, Europe
+version_ps2-eur		PlayStation 2, Europe
+version_ps3-usa		PlayStation 3, USA
+version_ps3-eur		PlayStation 3, Europe
+content_original		Everything of the Xbox version
+content_boss_bash		The Boss Bash arena
+content_new_weapons		Scimitar, Javelin, TNT Sheep, Cloak, Lightning
+content_other_edition		What it lacks can still be played by others: online, choose lobbies with a * to play together.
+version_play		PLAY THIS ONE
+version_verify		CHECK FILES
+version_remove		REMOVE
+version_continue		GO ON
+version_repair		REPAIR
+remove_question		Remove %0 from this computer?\nYour saved games and settings stay.
+installed_at		In %0
+
+# Choosing a file or folder
+choose_source		WHERE IS IT?
+choose_folder		WHICH FOLDER?
+folder_up		One folder up
+folder_empty		Nothing here that could be the game
+folder_empty_folders		No folders in here
+folder_closed		This folder cannot be opened
+use_folder		USE THIS FOLDER
+system_chooser		SYSTEM'S CHOOSER
+place_home		Home
+place_downloads		Downloads
+place_computer		Computer
+place_last		Last time
+
+# What was found
+looking_for		LET'S SEE
+found		FOUND IT!
+not_found		HMM...
+looking		Looking at it...
+found_is		%0
+found_room		Needs %0, there are %1 free.
+found_to		Goes to %0
+found_there		This version is already installed. Installing it again repairs it.
+source_unsupported		This is not a version of the game that ReRun knows.\nDisc images (ISO, RVZ, BIN, DPK) and folders with all files of a disc work.
+source_incomplete		A file of the game is missing: %0
+source_bad		A file of the game is damaged: %0
+source_unreadable		It cannot be read. Is the disk still there?
+source_other_game		This is another game, or a version of it that ReRun does not know.\nThese work: PlayStation 3 (Europe, USA), PlayStation 2 (Europe), Xbox (Europe, USA), GameCube (Europe, USA).
+source_cut_short		This disc image is cut short or damaged. Copy it again, or make a new one from the disc.
+source_packed		This file is packed, and ReRun cannot look inside.\nUnpack it first. Then choose the ISO, BIN or DPK that was in it.
+another		ANOTHER ONE
+
+# Work
+installing		INSTALLING
+verifying		CHECKING
+removing		REMOVING
+work_part		%0 of %1
+work_checking		Looking for what is already there
+stop_question		Stop now?\nWhat is there stays, and you can go on later.
+done		DONE!
+install_done		%0 is installed.
+verify_done		All files of %0 are in order.
+remove_done		%0 has been removed.
+stopped		STOPPED
+install_stopped		Not finished. Install it again to go on from here.
+verify_stopped		The check was stopped.
+remove_stopped		Not everything has been removed.
+went_wrong		OUCH!
+verify_damaged		Files that are missing or damaged: %0.\nYour disc image or folder is needed to repair them.
+no_space		There is not enough room: %0 more are needed.
+unsafe_folder		There are other things in the folder. Choose an empty one in the settings.
+wrong_version		Another version is in that folder.
+write_failed		A file could not be written: %0
+
+# Settings
+set_language		Language
+set_language_help		Choose the language for the launcher and the game.
+set_base		Main version
+set_auto		Automatic
+set_base_help		Xbox and GameCube use extra weapons from PS3 or PS2. Choose either later version to play it on its own.
+set_updates		Look for new versions
+set_updates_help		At every start. Nothing is installed without your word.
+set_look_now		Look now
+set_look_now_help		Asks the project's page for a newer version.
+set_at_once		Start the game at once
+set_at_once_help		The launcher waits a moment first. Press anything then to stay in it.
+set_whole_screen		Whole screen
+set_whole_screen_help		In a window the launcher can be moved about. Alt+Enter changes it too.
+set_calm		Less movement
+set_calm_help		Pages and boards stand still.
+set_folder		Folder for the game
+set_folder_help		New versions are installed here. What is already installed elsewhere is not moved.
+set_steam		Add to Steam
+set_steam_help		ReRun among your games, for the couch and Steam's Game Mode.
+set_desktop		Add to the list of programs
+set_desktop_help		With an icon, like other programs.
+is_added		Added
+steam_absent		No Steam here
+steam_done		ReRun is in Steam from its next start on.
+desktop_done		ReRun is in the list of programs now.
+steam_running		Steam is running and would undo it.\nClose Steam completely (Steam, Exit), then try again.
+steam_bad_file		Steam's list of other games cannot be read. Nothing was changed.
+steam_cannot_write		Steam's list of other games cannot be written.
+desktop_cannot_write		The entry could not be written.
+
+# New versions
+update		NEW VERSION
+update_looking		Looking for a new version...
+update_none		This is the newest version.
+update_there		ReRun %0 is here. You have %1.
+update_now		GET IT
+update_later		LATER
+update_skip		SKIP IT
+update_page		OPEN PAGE
+update_loading		LOADING %0
+update_restart		ReRun starts again in a moment.
+update_done		Now it is ReRun %0. Have fun!
+update_failed		The new version could not be installed. The old one is still there.\n%0
+update_no_info		There is no new version to look at yet.
+net_not_yet		ReRun has not been published yet. Until then it looks for nothing.
+update_not_package		This copy was built by hand and does not replace itself.
+update_by_hand		On Android, get the new APK from the page and install it over this one.
+update_no_package		There is no package for this computer in the new version.
+update_bad_answer		The project's page gave an answer that makes no sense.
+update_bad_package		The package is not what it should be.
+update_bad_plan		The plan for the update cannot be read.
+update_damaged		What was loaded is damaged. Try again.
+update_cannot_write_folder		The folder of ReRun cannot be written: %0
+update_cannot_replace		A file cannot be replaced: %0
+update_half		Some files are new and some old. Get ReRun again from its page.
+update_still_open		ReRun is still open.
+net_unreachable		The page cannot be reached. Is there a connection to the internet?
+net_timeout		The page does not answer.
+net_interrupted		The connection broke off.
+net_refused		The page refused (%0).
+net_too_large		More was sent than it should be.
+net_cannot_write		It cannot be written. Is the disk full?
+net_no_curl		This system lacks the library for loading things (libcurl).
+net_address		The address is not one.
+cancelled		Stopped.
+
+# About
+about_text		ReRun is a new program that plays Cel Damage from the files of your own copy. It is free, and made by people who love the game.
+about_owners		Cel Damage, its name and logo belong to their owners, who have nothing to do with ReRun.
+about_version		Version %0
+about_thanks		THANKS TO
+about_page		WEB PAGE
+about_saves		SAVED GAMES
+about_report		SAVE REPORT
+broke_off_before		ReRun broke off the last time because of an error.
+report_ask		Save a report about it? You decide who gets it.
+report_done		The report is saved:\n%0\nIt holds the logs, the settings and the last recordings with the players' names. No files of the game, no passwords.
+report_share		Share it now?
+# Under the name of who made it
+thanks_game		made Cel Damage: the cars, the weapons, the worlds and all the noise.
+thanks_hd		made Cel Damage HD, where the pictures of the achievements come from.
+thanks_buttons		drew the buttons, keys and controllers that you see everywhere.
+thanks_letters		drew the letters of the launcher.
+thanks_sdl		wrote what opens the window, hears the controllers and plays the sound.
+thanks_stb		wrote what turns the fonts into pictures.
+notices		LICENCES

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180">
+<rect x="0" y="56" width="480" height="130" fill="#6b452d"/>
+<rect x="0" y="58" width="480" height="12" fill="#70492f"/>
+<path d="M0 58L480 58" fill="none" stroke="#3b2416" stroke-width="1.6"/>
+<path d="M90 58L90 70" fill="none" stroke="#3b2416" stroke-width="1.6"/>
+<path d="M350 58L350 70" fill="none" stroke="#3b2416" stroke-width="1.6"/>
+<path d="M98 64.7C113.7 62.7 129.4 66.7 150.2 64.7" fill="none" stroke="#5a3823" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M233.5 65.1C243.6 63.1 253.8 67.1 267.4 65.1" fill="none" stroke="#5a3823" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M14.9 66.2C28.5 64.2 42.2 68.2 60.4 66.2" fill="none" stroke="#5a3823" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="0" y="70" width="480" height="17" fill="#66412a"/>
+<path d="M0 70L480 70" fill="none" stroke="#3b2416" stroke-width="2.1"/>
+<path d="M230 70L230 87" fill="none" stroke="#3b2416" stroke-width="2.1"/>
+<path d="M96.7 84C114.2 82 131.6 86 154.9 84" fill="none" stroke="#5a3823" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M319.5 78.8C340 76.8 360.5 80.8 387.8 78.8" fill="none" stroke="#5a3823" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M65.7 80.3C90.4 78.3 115 82.3 147.8 80.3" fill="none" stroke="#5a3823" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="0" y="87" width="480" height="23" fill="#744c31"/>
+<path d="M0 87L480 87" fill="none" stroke="#3b2416" stroke-width="2.5"/>
+<path d="M60 87L60 110" fill="none" stroke="#3b2416" stroke-width="2.5"/>
+<path d="M300 87L300 110" fill="none" stroke="#3b2416" stroke-width="2.5"/>
+<path d="M203.6 102.9C224.7 100.9 245.7 104.9 273.9 102.9" fill="none" stroke="#5a3823" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M33.7 103.1C53.3 101.1 73 105.1 99.2 103.1" fill="none" stroke="#5a3823" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M121.5 91.5C146 89.5 170.6 93.5 203.4 91.5" fill="none" stroke="#5a3823" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M184.9 102.5C209.7 100.5 234.6 104.5 267.6 102.5" fill="none" stroke="#5a3823" stroke-width="2.1" stroke-linecap="round"/>
+<rect x="0" y="110" width="480" height="30" fill="#694329"/>
+<path d="M0 110L480 110" fill="none" stroke="#3b2416" stroke-width="3"/>
+<path d="M180 110L180 140" fill="none" stroke="#3b2416" stroke-width="3"/>
+<path d="M440 110L440 140" fill="none" stroke="#3b2416" stroke-width="3"/>
+<path d="M274.2 135.2C290.3 133.2 306.4 137.2 327.9 135.2" fill="none" stroke="#5a3823" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M306.3 124.2C332.2 122.2 358 126.2 392.5 124.2" fill="none" stroke="#5a3823" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M335.2 116.2C346.6 114.2 358.1 118.2 373.3 116.2" fill="none" stroke="#5a3823" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M90.3 136.2C107.1 134.2 124 138.2 146.5 136.2" fill="none" stroke="#5a3823" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="0" y="140" width="480" height="44" fill="#70482e"/>
+<path d="M0 140L480 140" fill="none" stroke="#3b2416" stroke-width="3.4"/>
+<path d="M330 140L330 184" fill="none" stroke="#3b2416" stroke-width="3.4"/>
+<path d="M241.9 155.1C260 153.1 278.1 157.1 302.3 155.1" fill="none" stroke="#5a3823" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M152.8 157C172.3 155 191.8 159 217.9 157" fill="none" stroke="#5a3823" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M226.2 177.5C247.4 175.5 268.7 179.5 297.1 177.5" fill="none" stroke="#5a3823" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M353.7 175.7C380.5 173.7 407.4 177.7 443.2 175.7" fill="none" stroke="#5a3823" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M258.4 150C282.9 148 307.4 152 340 150" fill="none" stroke="#5a3823" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="0" y="56" width="480" height="12" fill="#000000" fill-opacity=".28"/>
+<rect x="-9" y="4" width="498" height="54" fill="#b98755" stroke="#1b1411" stroke-width="5"/>
+<rect x="0" y="8" width="480" height="7" fill="#dcae78"/>
+<rect x="0" y="18" width="480" height="3.4" fill="#7d5533"/>
+<rect x="0" y="46" width="480" height="9" fill="#94683f"/>
+</svg>

@@ -1,0 +1,200 @@
+language_name		Norsk bokmål
+language_tag		nb
+play		SPILL
+install		INSTALLER
+game_files		SPILLFILER
+settings		INNSTILLINGER
+about		OM RERUN
+quit		AVSLUTT
+hint_move		Flytt
+hint_point		Pek
+hint_choose		Velg
+hint_back		Tilbake
+hint_change		Endre
+hint_stop		Stopp
+hint_use_folder		Bruk mappen
+hint_pages		Side
+yes		JA
+no		NEI
+on		PÅ
+off		AV
+ok		OK
+back		TILBAKE
+cancel		AVBRYT
+stop		STOPP
+bar_game		Spill: %0
+bar_no_game		Ingen spill installert ennå
+starts_at_once		Spillet starter om %0. Trykk på en knapp for å bli her.
+new_version		NYTT: %0
+quit_while_working		Filer kopieres fortsatt.\nStoppe og avslutte? Du kan fortsette herfra senere.
+starting		DA KJØRER VI!
+start_failed		Spillet startet ikke.\n%0
+game_broke_off		Spillet ble lukket på grunn av en feil (%0).
+no_vulkan		ReRun tegner med Vulkan, og ingen grafikkort i denne datamaskinen støtter det.\nEn nyere driver til grafikkortet hjelper som regel.
+game_missing		Spillprogrammet mangler i mappen til startprogrammet. Last ned ReRun på nytt fra nettstedet.
+not_complete		Fullfør installasjonen av denne versjonen først.
+
+files_none		ReRun bruker ditt eget eksemplar av spillet.\nVelg en diskavbildning eller en mappe med alle filene fra platen.
+files_some		Du kan ha flere versjoner installert samtidig.
+files_recommended		Vi anbefaler PlayStation 2-versjonen eller en nyere. De har mer innhold.
+files_hd_folder		PS3-MAPPE
+files_install		INSTALLER VERSJON
+state_ready		Klar
+state_plays		Klar og valgt
+state_unfinished		Uferdig
+state_waits		Installert, kan spilles senere
+state_absent		Ikke installert
+plays_later		Du kan installere denne utgaven nå, men du trenger en senere versjon av ReRun for å spille.
+version_xbox-usa		Xbox, USA
+version_xbox-eur		Xbox, Europa
+version_gc-usa		GameCube, USA
+version_gc-eur		GameCube, Europa
+version_ps2-eur		PlayStation 2, Europa
+version_ps3-usa		PlayStation 3, USA
+version_ps3-eur		PlayStation 3, Europa
+content_original		Alt fra Xbox-versjonen
+content_boss_bash		Arenaen Sjefssmell
+content_new_weapons		Krumsabel, Kastespyd, TNT-sau, Usynlighet, Lyn
+content_other_edition		Andre kan fortsatt bruke ekstrainnholdet. Velg en lobby med * for å spille sammen på nett.
+version_play		SPILL DENNE
+version_verify		SJEKK FILER
+version_remove		FJERN
+version_continue		FORTSETT
+version_repair		REPARER
+remove_question		Fjerne %0 fra denne enheten?\nDu beholder lagrede spill og innstillinger.
+installed_at		I %0
+
+choose_source		HVOR ER DET?
+choose_folder		HVILKEN MAPPE?
+folder_up		Én mappe opp
+folder_empty		Ingen spill her
+folder_empty_folders		Ingen undermapper
+folder_closed		Kan ikke åpne mappen
+use_folder		BRUK MAPPEN
+system_chooser		VELG VIA SYSTEMET
+place_home		Hjem
+place_downloads		Nedlastinger
+place_computer		Datamaskin
+place_last		Forrige mappe
+
+looking_for		LA OSS SE
+found		FANT DET!
+not_found		TJA...
+looking		Leter...
+found_is		%0
+found_room		Trenger %0. Ledig plass: %1.
+found_to		Installeres i %0
+found_there		Versjonen er allerede installert. Installer på nytt for å reparere den.
+source_unsupported		ReRun kjenner ikke igjen denne versjonen.\nVelg en diskavbildning (ISO, RVZ, BIN, DPK) eller en mappe med alle filene fra platen.
+source_incomplete		Mangler spillfil: %0
+source_bad		Skadet spillfil: %0
+source_unreadable		Lesefeil. Er disken fortsatt tilkoblet?
+source_other_game		Dette er et annet spill, eller en versjon som ReRun ikke kjenner.\nDisse virker: PlayStation 3 (Europa, USA), PlayStation 2 (Europa), Xbox (Europa, USA), GameCube (Europa, USA).
+source_cut_short		Diskavbildningen er avkortet eller skadet. Kopier den på nytt, eller lag en ny fra platen.
+source_packed		Filen er pakket, og ReRun kan ikke se inn i den.\nPakk den ut først. Velg så ISO-, BIN- eller DPK-filen som var i den.
+another		VELG EN ANNEN
+
+installing		INSTALLERER
+verifying		SJEKKER
+removing		FJERNER
+work_part		%0 av %1
+work_checking		Ser etter eksisterende filer
+stop_question		Stoppe nå?\nFilene blir liggende. Du kan fortsette senere.
+done		FERDIG!
+install_done		%0 er installert.
+verify_done		Alle filene i %0 er i orden.
+remove_done		%0 er fjernet.
+stopped		STOPPET
+install_stopped		Ikke ferdig. Installer på nytt for å fortsette herfra.
+verify_stopped		Kontrollen ble stoppet.
+remove_stopped		Noen filer er fortsatt der.
+went_wrong		AU!
+verify_damaged		Filer som mangler eller er skadet: %0.\nDu trenger diskavbildningen eller mappen for å reparere dem.
+no_space		Du trenger %0 mer ledig plass.
+unsafe_folder		Det er andre filer i mappen. Velg en tom mappe i innstillingene.
+wrong_version		Det ligger en annen versjon i mappen.
+write_failed		Kan ikke skrive filen %0
+
+set_language		Språk
+set_language_help		Velg språk for startprogrammet og spillet.
+set_base		Hovedversjon
+set_auto		Automatisk
+set_base_help		Xbox og GameCube bruker ekstra våpen fra PS3 eller PS2. Velg en nyere versjon for å spille bare den.
+set_updates		Se etter oppdateringer
+set_updates_help		Ved hver oppstart. Ingenting installeres uten at du sier ja.
+set_look_now		Søk nå
+set_look_now_help		Ser etter en ny versjon på prosjektsiden.
+set_at_once		Start spillet med én gang
+set_at_once_help		Startprogrammet venter litt. Trykk på en knapp i mellomtiden for å bli her.
+set_whole_screen		Fullskjerm
+set_whole_screen_help		I vindusmodus kan du flytte startprogrammet. Du kan også bytte med Alt+Enter.
+set_calm		Mindre bevegelse
+set_calm_help		Sider og skilt står stille.
+set_folder		Spillmappe
+set_folder_help		Nye versjoner installeres her. De gamle blir der de er.
+set_steam		Legg til i Steam
+set_steam_help		ReRun blant spillene dine, klart for sofaen og spillmodusen i Steam.
+set_desktop		Legg til i programlisten
+set_desktop_help		Med et ikon som andre programmer.
+is_added		Lagt til
+steam_absent		Finner ikke Steam
+steam_done		ReRun vises i Steam neste gang du starter Steam.
+desktop_done		ReRun står nå i programlisten.
+steam_running		Steam kjører og ville ha angret endringen.\nLukk Steam helt (Steam, Avslutt) og prøv igjen.
+steam_bad_file		Kan ikke lese listen over eksterne spill i Steam. Ingenting er endret.
+steam_cannot_write		Kan ikke lagre listen over eksterne spill i Steam.
+desktop_cannot_write		Kan ikke lagre snarveien.
+
+update		NY VERSJON
+update_looking		Ser etter oppdateringer...
+update_none		Du har den nyeste versjonen.
+update_there		ReRun %0 er her! Du har %1.
+update_now		LAST NED
+update_later		SENERE
+update_skip		HOPP OVER
+update_page		ÅPNE SIDE
+update_loading		LASTER NED %0
+update_restart		ReRun starter snart på nytt.
+update_done		Nå har du ReRun %0. God fornøyelse!
+update_failed		Oppdateringen mislyktes. Den gamle versjonen er fortsatt der.\n%0
+update_no_info		Ingen ny versjon ennå.
+net_not_yet		ReRun er ikke utgitt ennå. Før den tid ser programmet ikke etter oppdateringer.
+update_not_package		Denne selvbygde versjonen oppdaterer ikke seg selv.
+update_by_hand		På Android henter du den nye APK-en på siden og installerer den over denne.
+update_no_package		Den nye versjonen har ingen pakke for denne enheten.
+update_bad_answer		Ugyldig svar fra prosjektsiden.
+update_bad_package		Pakken stemmer ikke.
+update_bad_plan		Kan ikke lese oppdateringsplanen.
+update_damaged		Nedlastingen er skadet. Prøv på nytt.
+update_cannot_write_folder		Kan ikke skrive i ReRun-mappen: %0
+update_cannot_replace		Kan ikke erstatte filen %0
+update_half		Gamle og nye filer er blandet. Last ned ReRun på nytt fra nettstedet.
+update_still_open		ReRun er fortsatt åpent.
+net_unreachable		Kan ikke nå siden. Har du internettforbindelse?
+net_timeout		Siden svarer ikke.
+net_interrupted		Forbindelsen ble brutt.
+net_refused		Forespørselen ble avvist (%0).
+net_too_large		Svaret er for stort.
+net_cannot_write		Skrivefeil. Er disken full?
+net_no_curl		Biblioteket for nedlasting mangler (libcurl).
+net_address		Ugyldig adresse.
+cancelled		Stoppet.
+
+about_text		ReRun er et gratis program laget av fans. Med det kan du spille Cel Damage med filene fra ditt eget eksemplar.
+about_owners		Cel Damage, navnet og logoen tilhører sine respektive eiere, som ikke har noe med ReRun å gjøre.
+about_version		Versjon %0
+about_thanks		TAKK TIL
+about_page		NETTSIDE
+about_saves		LAGREDE SPILL
+about_report		LAGRE RAPPORT
+broke_off_before		ReRun ble lukket forrige gang på grunn av en feil.
+report_ask		Lagre en rapport om feilen? Du bestemmer selv hvem som får den.
+report_done		Rapporten er lagret:\n%0\nDen inneholder logger, innstillinger og de siste opptakene med spillernes navn. Ingen spillfiler og ingen passord.
+report_share		Dele den nå?
+thanks_game		laget Cel Damage med bilene, våpnene, verdenene og alt bråket.
+thanks_hd		laget Cel Damage HD, som bildene til prestasjonene er hentet fra.
+thanks_buttons		tegnet knappene, tastene og kontrollerne du ser overalt.
+thanks_letters		tegnet bokstavene i startprogrammet.
+thanks_sdl		skrev koden som åpner vinduet, leser av kontrollerne og spiller av lyden.
+thanks_stb		skrev koden som gjør skrifttyper om til bilder.
+notices		LISENSER

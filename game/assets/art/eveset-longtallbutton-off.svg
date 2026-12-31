@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 128">
+  <defs>
+    <g id="bolt">
+      <ellipse rx="2.65" ry="2.5" fill="#383840"/>
+      <ellipse cx="-.31" cy="-.14" rx="1.6" ry="1.42" fill="#827989"/>
+      <ellipse cx="-.73" cy="-.8" rx=".67" ry=".42" fill="#aea7b4"/>
+    </g>
+  </defs>
+  <path fill="#53515c" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M4 17.6L245 16.98L249.64 21.71L249.43 106.53L8.11 106.24L4 102.6Z"/>
+  <path fill="#807888" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M4 17.6L245 17.020000000000003L244.82 102.6L4.21 103.02Z"/>
+  <path fill="#a099a7" d="M5 18.59L244 17.94L239 18.68L5.9 19.66L5.2 97.6Z"/>
+  <path fill="#204d12" stroke="#14a61c" stroke-width="1" stroke-linejoin="round" d="M7.23 20.340000000000003L237.98 19.830000000000002L241.43 23.830000000000002L241.26 97.55999999999999L10.9 97.94L7.31 94.21Z"/>
+  <path fill="none" stroke="#14a61c" stroke-width="1" d="M7.32 94.44L237.67 94.08999999999999L237.98 19.830000000000002 M237.67 94.08999999999999L241.27 97.5"/>
+  <use href="#bolt" x="8" y="21.71"/>
+  <use href="#bolt" x="241.47" y="20.810000000000002"/>
+  <use href="#bolt" x="8.23" y="99.21"/>
+  <use href="#bolt" x="241.26" y="99.08"/>
+</svg>

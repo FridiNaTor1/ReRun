@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} ВСТУПИТЬ В ИГРУ
+no_controller		НЕТ КОНТРОЛЛЕРА
+back		НАЗАД
+select		ВЫБРАТЬ
+continue		ДАЛЬШЕ
+delete		УДАЛИТЬ
+cancel		ОТМЕНА
+overwrite		ЗАМЕНИТЬ
+where_to_load		ОТКУДА ЗАГРУЗИТЬ?
+which_to_load		КАКУЮ ИГРУ?
+load_corrupt		Не удалось прочесть\n«%s».\nМесто: %s.
+load_failed		Не удалось\nзагрузить игру.
+where_to_save		КУДА СОХРАНИТЬ?
+free_blocks_many		МЕСТА ХВАТАЕТ
+blocks_needed		НУЖНО МЕСТА: %d
+nickname		КАК ТЕБЯ ЗОВУТ?
+already_there		Имя «%s»\nуже занято.\nМесто: %s.
+which_icon		ВЫБЕРИ ЗНАЧОК\nДЛЯ ИГРЫ
+saving		Сохранение «%s»
+created		Игра «%s» сохранена
+saving_settings		Сохранение настроек
+saving_player		Сохранение игры участника %d
+save_failed		Ошибка сохранения\n«%s»\n{accept} Дальше\n{back} Повторить
+retry		ПОВТОРИТЬ
+create_failed		Не удалось\nсоздать запись.
+where_to_delete		ОТКУДА УДАЛИТЬ?
+which_to_delete		КАКУЮ ИГРУ УДАЛИТЬ?
+deleted		Игра «%s» удалена
+delete_failed		Не удалось удалить\n«%s».
+reconnect		Подключи\nконтроллер снова\nи нажми {start}.
+continue_prompt		{accept} Продолжить
+load_existing		Загрузить игру
+no_storage		Некуда сохранять
+no_games		Нет игр
+default_name		ИГРОК
+icon		Значок %d
+hard_disk		Мои сохранения
+press_start		Нажми {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Играть
+credits		Авторы
+key_space		Пробел
+key_back		<<
+key_done		Готово
+race_locked		Победи на любой арене в режиме\n«Мордобой», чтобы открыть\n«Гонку по воротам».
+flags_locked		Выиграй на 4 аренах в режимах\n«Мордобой» или «Гонка по воротам»,\nчтобы открыть «Охоту за флагами».
+select_arena		Какая арена?
+play_arena		ИГРАТЬ
+yes		Да
+no		Нет
+accept		ПРИНЯТЬ
+enable		ВКЛ.
+disable		ВЫКЛ.
+toggle		СМЕНИТЬ
+weapons_all		ВСЁ
+weapons_melee		БЛИЖНИЙ\nБОЙ
+weapons_range		СТРЕЛЬБА
+weapons_movement		ДВИЖЕНИЕ
+weapons_hazard		ЛОВУШКИ
+unlock_mode		Открывать призы
+adjust_screen		Настроить экран
+reset_settings		Сбросить настройки
+help_unlock		Побеждай и\nоткрывай новые\nштуки!
+help_insane		%s!\nБешеная скорость,\nсоперники\nбез пощады.
+help_difficulty		Скорость машин\nи мастерство\nкомпьютера.
+help_computers		Выбери «Нет»,\nчтобы играть\nбез компьютера.
+help_weapons		Выбери оружие,\nкоторое появится\nна арене.
+help_options		Настройки всех\nрежимов игры.
+help_progress		Посмотри, что\nвыиграл каждый\nгонщик.
+help_music		Громкость музыки\n%d%%
+help_effects		Громкость эффектов\n%d%%
+help_voices		Громкость голосов\n%d%%
+help_screen		Сдвинь картинку\nили измени\nеё размер.
+help_looks		Выбери стиль.\nСейчас\n%s
+help_reset		Верни исходные\nнастройки.
+help_look		Текущий стиль\n%s
+progress		Мои победы
+progress_where		Где сохранена игра?
+progress_which		Какое сохранение?
+progress_character		Какой персонаж?
+progress_weapon		%0: оружие %1
+weapon_open		открыто
+weapon_locked		закрыто
+arena_won		...этот гонщик здесь побеждал
+arena_not_won		...этот гонщик ещё не побеждал здесь
+arena_locked		...закрыто
+film_play		Смотреть: %s
+film_finale		Финал: %s
+progress_trouble		Не удалось загрузить игру
+of_player		%0 (игрок %1)
+pad_gone		Контроллер отключён
+pad_again		Подключи контроллер\nснова и нажми {start}.
+pad_weapon		Огонь
+pad_personal		Личное оружие
+pad_taunt		Дразнить
+pad_horn		Гудок
+pad_radar		Радар
+pad_layout		Схема\nуправления
+pad_pause		Пауза
+pad_view		Сменить вид
+pad_reverse		Тормоз\nЗадний ход
+pad_ahead		Газ
+vibration		Вибрация
+on		Вкл.
+off		Выкл.
+help_vibration_on		С вибрацией.
+help_vibration_off		Без вибрации.
+loading		Загрузка: %s
+loading_demo		Загрузка арены...
+countdown_go		Марш!
+meet_cast		Встречайте наших героев!
+preview_flags		Охота за флагами!
+preview_race		Гонка по воротам!
+preview_take		Подбери флаг
+preview_return		Отвези его в круг
+last_one		Финиш
+laps_to_win		Кругов до победы
+flag_points_to_win		Очков до победы
+laps_event		Финишируй первым! Кругов: %0
+help_laps		Приди первым!\nКругов: %0
+flag_points_event		Вези флаги в круг победителя.\nЧем больше флагов за раз, тем больше очков!\nНабери очки первым! Цель: %0
+help_flag_points		Вези флаги в круг!\nОчков до победы:\n%0
+stunt_smacks		Удары в трюке x2!
+slide_smacks		Удары в заносе x2!
+flag_point		1 очко
+flag_points		Очки: %0
+missed_gate		Ворота пропущены
+wrong_way		Не туда!
+follow_arrow		Следуй за стрелкой
+driver		%s!
+quick_save		Быстрая игра
+trademark		TM
+no_films		Нет роликов
+help_film		{accept} Смотреть\n%s
+help_no_film		Выбери ролик\nи нажми {accept}.
+wins		Победа! %0%1
+smacks		Ударов: %d!
+wrap_up		ИТОГИ
+weapon_smacks		Удары оружием
+smacks_of_weapon		Удары
+go_on		дальше
+exit		выйти
+replay		ещё раз
+won_race		Гонка по воротам
+won_flags		Охота за флагами
+won_film		Ролик: %s
+# Ours: the original has no such lines
+spy_in		Войти
+spy_create		Создать аккаунт
+spy_stay		Оставаться в системе
+spy_out		Выйти
+spy_name		Имя аккаунта
+spy_rule		От 3 до 16 букв и цифр, сначала буква
+spy_guest		Играть как гость
+spy_denied		Проверьте имя и пароль.
+spy_taken		Это имя занято.
+spy_later		Повторите попытку позже.
+spy_version		Нужна другая версия игры.
+spy_failed		Нет связи с WarriorSpy.
+spy_storage		Не удалось сохранить вход на устройстве.
+spy_password		Проверьте пароль комнаты.
+spy_profile		Профиль
+spy_sync		Не удалось синхронизировать прогресс.
+spy_capacity		Сервер не принимает новые учётные записи.
+spy_disabled		Сетевая игра на этом сервере отключена.
+spy_suspended		Эта учётная запись заблокирована.
+spy_in_use		Эта учётная запись уже в сети.
+spy_changed		Комната изменилась. Обновите список.
+own_page		Аккаунт
+own_sees		Кто видит, во что я играю
+own_friends		Друзья
+own_everybody		Все
+own_nobody		Никто
+own_played		Время в игре   %0 ч %1 мин
+spy_removed		Вы не можете оставаться в этой комнате.
+spy_timeout		Хозяин комнаты не ответил вовремя.
+spy_lost		Соединение с WarriorSpy потеряно.
+spy_edition		Нужно то же издание игры, что и у хозяина комнаты.
+spy_content		Не хватает игровых данных. Выберите комнату со звёздочкой (*).
+news_restart		Сервер перезапустится через %0 мин.
+news_restart_one		Сервер перезапустится через 1 мин.
+news_restart_now		Сервер перезапускается
+news_newer		Вышла версия %0! Обновись, когда захочешь
+news_update		Вышла версия %0! Обновись в течение %1 мин., чтобы и дальше играть по сети
+news_update_one		Вышла версия %0! Обновись в течение 1 мин., чтобы и дальше играть по сети
+news_update_now		Вышла версия %0! Обновись, чтобы играть по сети
+update_title		Пора обновиться!
+update_needed		Это версия %0. Для WarriorSpy нужна версия %1.
+update_how		Выйди из игры и обнови её в лаунчере.
+spy_restarting		Сервер перезапускается для обновления. Игра сама войдёт снова.
+party		Группа
+party_friends		Друзья
+party_add		Добавить друга
+party_choose		Выбрать
+party_invite		Пригласить
+party_uninvite		Отозвать приглашение
+party_join		Вступить в группу
+party_decline		Отклонить
+party_accept		Принять
+party_befriend		Добавить в друзья
+party_unfriend		Удалить из друзей
+party_withdraw		Отозвать запрос
+party_block		Заблокировать
+party_leave		Покинуть группу
+party_remove		Исключить из группы
+party_follow		Следовать за лидером
+party_offline		Не в сети
+party_online		В сети
+party_lobby		В комнате
+party_match		В матче
+party_elsewhere		В группе
+party_together		В твоей группе
+party_invited		Приглашение послано
+party_declined		Отказ
+party_invites_you		Приглашает тебя
+party_asks		Хочет дружить
+party_waits		Ответа пока нет
+party_leads		Лидер
+party_stays		Остаётся
+party_cannot		Не может войти
+party_invites		%0 приглашает тебя в группу
+party_asked		%0 получит твой запрос.
+party_nobody		Игрока с именем %0 нет.
+party_many		Твой список друзей заполнен.
+party_full		Группа заполнена.
+party_over		Этой группы больше нет.
+party_no		Не получилось.
+party_removed		Тебя исключили из группы.
+party_places		Не хватает мест для всей группы.
+party_cannot_come		%0 не может войти в эту игру.
+party_picks		%0 выбирает игру.
+party_account		Войди в аккаунт,\nчтобы играть с друзьями.
+party_none		Пригласи друзей\nи играйте вместе.
+party_no_friends		Добавь друзей\nпо имени аккаунта.
+online_rooms		Игра по сети
+online_create		Создать игру
+online_join		Войти
+online_unique		Разные гонщики
+online_players		Игроки
+online_ready		Готов
+online_choose		Выбрать водителя
+online_waiting		Ожидание
+online_watch		Смотреть
+online_skip		Пропустить
+online_chat		Чат
+online_send		Отправить
+online_password		Пароль
+online_leave		Выйти
+online_connecting		Подключение…
+online_refresh		Обновить
+online_failed		Не удалось войти
+online_original		* Версия Xbox без %0
+online_full		Нет мест
+online_phone		На телефонах могут играть не более %0 игроков.
+online_content		Содержимое
+content_original		Первая Xbox
+content_all		PS2 и HD
+content_only		Игроки только с версией для Xbox не смогут войти.
+content_held		У игрока %0 только версия для Xbox.
+online_sit		Игрок %0: нажмите {accept}, чтобы играть здесь
+event		Режим
+arena		Арена
+room		Комната
+help_tournament		Три арены подряд.\nСчитаются все очки!
+help_players		Сколько игроков\nпомещается здесь.
+help_unique		Гонщики не\nповторяются. Только\nдо 10 игроков.
+help_password		Войдёт только тот,\nкто его знает.
+help_room		Игроки, время,\nсодержимое\nи пароль.
+help_host		Создай свою игру.\nДругие найдут её\nв этом списке.
+help_no_games		Сейчас нет\nоткрытых игр.\nСоздай свою!
+help_spy_in		Войди в аккаунт,\nкоторый у тебя есть.
+help_spy_create		Впервые здесь?\nВыбери имя\nи пароль.
+help_spy_stay		Да: это устройство\nбудет входить само.
+help_spy_profile		Сохранение, которое\nсвязано с твоим\nаккаунтом.
+help_spy_guest		Игра без аккаунта:\nбез друзей\nи прогресса.
+help_own_sees		Кто видит, когда\nи во что ты играешь.
+help_spy_out		Выйти из аккаунта\nна этом устройстве.
+needs_later		Для %0 нужна версия для PS2 или новее.
+needs_overdrive		Для %0 выбери правила Overdrive.
+team_race		Командная гонка
+team_smacks		Командный мордобой
+pickup		52 цента
+team_race_event		Побеждает первая команда на финише!\nКругов: %0. В гонке по одной\nмашине от команды.
+help_team_race		Помоги гонщику\nкоманды победить!\nКругов: %0
+team_smacks_event		Побеждает самая боевая команда!\nУдаров до победы: %0
+help_team_smacks		Бейте соперников\nвсей командой!\nУдаров: %0
+pickup_event		Кто первым соберёт 52 цента, тот и победил!\nКаждый удар выбивает из тебя монеты.
+help_pickup		Собери 52 цента\nпервым!
+time_limit		Лимит времени
+time_minutes		%0 мин
+time_line		Лимит времени: %0 мин
+help_time		После этого времени\nпобеждает лучший\nсчёт.
+help_time_flags		После этого времени\nникто не вернётся.\nПобедит последний\nили тот, у кого\nвсе флаги.
+time_wise		Лимит времени\nрекомендуется, если\nигроков больше %0.
+sudden_death		Внезапная смерть!
+sudden_note		Теперь никто не вернётся!
+still_in		Осталось: %0
+team		Команда
+tournament		Турнир
+tournament_won		Победа в турнире: %0
+tournament_tie		Ничья!
+tournament_decides		Решает %0
+tournament_open		Победить может каждый!
+discord_join		Заходи в наш Discord!
+discord_open		Открыть ссылку
+discord_talk		Присоединяйся к общению
+tournament_next		Следующий уровень
+tournament_gates		Ворота
+team_wins		Победа! Команда: %0
+team.1		Оранжевые
+team.2		Синие
+team.3		Наковальни
+team.4		Бомбы
+team.5		Черепа
+team.6		Кактусы
+team.7		Кости
+team.8		Рыбы
+team.9		Молнии
+team.10		Короны
+team.11		Сердца
+team.12		Призраки
+team.13		Шестерни
+team.14		Подковы
+team.15		Ракеты
+team.16		Грибы
+racer		Гонщик
+boss_bash		Boss Bash
+end_game		Выйти из игры
+sound_behind		Фоновый звук
+help_sound_behind		Оставить звук\nпри смене\nокна.
+display		Изображение
+help_display		Настрой окно\nи графику.
+automatic		Авто
+window		Окно
+window_window		В окне
+window_borderless		Без рамки
+window_full		Во весь экран
+help_window		Играй в окне\nили на весь\nэкран.
+monitor		Монитор
+help_monitor		Выбери экран\nдля игры.
+resolution		Разрешение
+help_resolution		На полном экране\n«Авто» выбирает\nразрешение\nмонитора.
+aspect		Формат экрана
+help_aspect		«Авто» заполнит\nокно. В других\nрежимах возможны\nчёрные полосы.
+scale		Масштаб графики
+help_scale		Чем меньше,\nтем быстрее,\nно деталей\nтоже меньше.
+samples		Сглаживание
+help_samples		Сглаживает края.\nСлабее значит\nбыстрее.
+vsync		Верт. синхронизация
+help_vsync		Убирает разрывы\nкадра. Отключи\nдля быстрого\nотклика.
+rate		Частота кадров
+rate_display		Как у монитора
+rate_unlimited		Без лимита
+help_rate		Кадры в секунду.\nВ оригинале\nбыло 30.
+view		Угол обзора
+help_view		Какую часть\nарены ты видишь.\n100% как\nв оригинале.
+score_size		Размер панели
+help_score_size		Размер счёта\nи значков оружия\nи гонщика.
+score_width		Ширина панели
+score_edges		По краям
+help_score_width		Положение счёта\nи оружия на\nшироком экране.
+two_players		Два игрока
+players_beside		Рядом
+players_above		Друг над другом
+help_two_players		Как два игрока\nделят широкий\nэкран.
+lighting		Освещение
+lighting_original		Исходное
+help_lighting		Выберите свет\nиз HD или своей\nверсии игры.
+films		Ролики
+films_television		Телевизор
+films_plain		Без рамки
+help_films		Ролики в старом\nтелевизоре или\nбез него.
+lettering		Шрифт
+lettering_new		Новый
+lettering_original		Исходный
+help_lettering		Новый шрифт\nили шрифт своей\nверсии игры.
+usual_display		Сбросить графику
+help_usual_display		Верни исходные\nнастройки этой\nстраницы.
+# Controls
+controls		Управление
+help_controls		Настрой мышь,\nклавиатуру и\nконтроллер.
+help_avatar		Выбери картинку\nрядом со своим\nименем.
+keys		Клавиатура и мышь
+help_keys		Назначь клавиши\nи кнопки мыши.
+pad		Контроллер
+help_pad		Назначь кнопки\nконтроллера.
+buttons		Значки кнопок
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Клавиатура
+help_buttons		«Авто» покажет\nзначки последнего\nустройства.
+help_buttons_player		«Авто» покажет\nто, что в руках\nу игрока.
+dead_zone		Мёртвая зона
+help_dead_zone		Как далеко можно\nотклонить стик\nдо срабатывания.\nВ оригинале 20%.
+keyboard		Клавиатура
+keyboard_shared		С контроллером 1
+keyboard_alone		Отдельный игрок
+help_keyboard		Если играешь\nотдельно, первый\nконтроллер будет\nу игрока 2.
+usual_controls		Сбросить управление
+help_usual_controls		Сбрось кнопки,\nклавиши и все\nнастройки здесь.
+usual_keys		Сбросить клавиши
+usual_pad		Сбросить кнопки
+xbox_pad		Первая Xbox
+help_xbox_pad		Кнопки первой\nверсии для Xbox.
+help_usual_places		Верни исходную\nраскладку.
+steer_left		Налево
+steer_right		Направо
+nose_up		Нос вверх
+nose_down		Нос вниз
+help_place		Выбери действие\nи нажми новую\nклавишу. Влево\nи вправо меняют\nячейку.
+help_place_pad		Выбери действие\nи нажми новую\nкнопку. Влево\nи вправо меняют\nячейку.
+press_key		Нажми клавишу\nили кнопку мыши.\n\n%s
+press_button		Нажми кнопку,\nкурок или\nотклони стик.\n\n%s
+swapped		Обмен с\n%s
+left_without		Нет кнопки для\n%s
+view_controls		Схема управления
+help_view_controls		Посмотри, что\nсейчас назначено.
+turn		Поворот
+pitch		Наклон
+drive		Езда
+stunt_up		Сальто
+stunt_down		Прыжок
+stunt_left		Уклон влево
+stunt_right		Уклон вправо
+boost		Турбо
+name_right_shift		Пр. Shift
+name_right_ctrl		Пр. Ctrl
+name_right_alt		Пр. Alt
+name_left_gui		Лев. Meta
+name_right_gui		Пр. Meta
+name_application		Меню
+name_printscreen		Печать
+name_scrolllock		Scroll
+name_pause		Пауза
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Домой
+name_misc1		Поделиться
+name_paddle1		Лепесток 1
+name_paddle2		Лепесток 2
+name_paddle3		Лепесток 3
+name_paddle4		Лепесток 4
+
+touch_size		Размер кнопок
+help_touch_size		Размер кнопок\nна экране.
+touch_inset		Отступ от краёв
+help_touch_inset		Сдвинь кнопки\nот краёв к центру.
+touch_lift		Высота кнопок
+help_touch_lift		Подними кнопки\nнад нижним краем.
+touch_opacity		Непрозрачность
+help_touch_opacity		Насколько хорошо\nвидно сквозь кнопки.
+touch_left		Для левшей
+help_touch_left		Рули правым\nбольшим пальцем,\nа стреляй левым.
+name_touchpad		Сенсор
+award_message		Достижение!
+award_messages_on		Сообщения: вкл.
+award_messages_off		Сообщения: выкл.
+award_done		Получено %0
+award_open		Ещё нет
+award_hidden		Секрет
+award_hidden_text		Узнаешь, когда получишь!
+award_not_here		В вашей версии игры нет того, что для этого нужно.
+award_other_rules		Только с правилами Overdrive.
+rule_set		Правила
+overdrive_rules		Overdrive
+xbox_rules		Первая Xbox
+help_overdrive_rules		Как на PS2 и в HD:\nтрюки и турбо,\nкруги и очки за\nдоставленные флаги.
+help_xbox_rules		Игра 2001 года для Xbox:\nбез трюков и турбо,\nворота вместо кругов,\nпобеда с 4 флагами сразу.
+# Numbered entries in the order of CelText.txt.
+cel.7		Встречайте участников!
+cel.9		Миномёт
+cel.10		Сабля
+cel.11		Топор
+cel.12		Бейсбольная бита
+cel.13		Граната
+cel.14		Боксёрские перчатки
+cel.15		Бортовые пушки
+cel.16		Пулемёт Гатлинга
+cel.17		Бензопила
+cel.18		Кассетные бомбы
+cel.19		Арбалет с динамитом
+cel.20		Щепорез
+cel.21		Пылесос
+cel.22		Копьё
+cel.23		Ледяной луч
+cel.24		Кувалда
+cel.25		Гарпун
+cel.26		Боевой вертолёт
+cel.27		Овца с тротилом
+cel.28		Тесаки
+cel.29		Маскировка
+cel.30		Циркулярная пила
+cel.31		Ядерная мина
+cel.32		Личное оружие
+cel.33		Переносная дыра
+cel.34		Ракетный ускоритель
+cel.35		Самонаводящаяся ракета
+cel.36		Луч-уменьшитель
+cel.37		Автомат Томпсона
+cel.38		Пружина
+cel.39		Молния
+cel.40		Лазер
+cel.41		Всё
+cel.42		Ближний бой
+cel.43		Стрельба
+cel.44		Движение
+cel.45		Ловушки
+cel.46		Мордобой
+cel.47		Гонка по воротам
+cel.48		Охота за флагами
+cel.49		Нанеси удары раньше всех! Цель: %0
+cel.50		Пройди ворота первым! Цель: %0
+cel.51		Первым доставь четыре флага\nв круг победителя!
+cel.52		Ударов до\nпобеды: %0
+cel.53		Ворот до\nпобеды: %0
+cel.54		Первым привези\nчетыре флага\nв круг победителя!
+cel.55		Новичок
+cel.56		Мультпрофи
+cel.57		Безумец
+cel.58		Никогда
+cel.59		Медленно
+cel.60		Обычно
+cel.61		Быстро
+cel.62		Арена: %0\n(%1)
+cel.63		Оружие: %0
+cel.64		Герой и машина:\n%0
+cel.65		Поздравляем!
+cel.66		Вот что ты открыл!
+cel.67		Начать
+cel.68		Заставки
+cel.69		Загрузка...
+cel.70		Начать игру
+cel.71		Войти
+cel.72		Быстрая игра
+cel.73		Создать/загрузить
+cel.74		Игрок
+cel.75		Сложность
+cel.76		Продолжить
+cel.77		Ждём: %0...
+cel.78		Измени размер,\nчтобы видеть\nобеих Вайолет.\nМасштаб %.2f
+cel.79		Сдвинь картинку,\nчтобы видеть\nобеих Вайолет.\nx=%d, y=%d
+cel.80		Этот режим пока закрыт.
+cel.81		Выбери режим
+cel.82		Эта арена пока закрыта.
+cel.83		Введи имя
+cel.84		Выбери сохранение
+cel.85		Выбери прозвище\nили придумай своё.
+cel.86		Прозвища
+cel.87		Новое имя
+cel.88		Выбери значок\nдля сохранения.
+cel.89		Нет игр
+cel.90		Хранилище
+cel.91		ОК
+cel.92		Создать
+cel.93		Создать игру
+cel.94		Удалить
+cel.95		Удалить игру
+cel.96		Удалить «%0»\nнавсегда?
+cel.97		вкл.
+cel.98		выкл.
+cel.99		Включить всё
+cel.100		Выключить всё
+cel.101		Включить ближний бой
+cel.102		Выключить ближний бой
+cel.103		Включить стрельбу
+cel.104		Выключить стрельбу
+cel.105		Включить движение
+cel.106		Выключить движение
+cel.107		закрыто
+cel.108		Продолжить
+cel.109		Начать заново
+cel.110		Начать заново?
+cel.111		Настройки
+cel.112		Настройки режима
+cel.113		Сбросить настройки
+cel.114		Призы отключены.\nЧтобы получать\nих, выбери «Да»\nв пункте\n«Открывать призы».
+cel.115		Масштаб экрана
+cel.116		Сдвиг экрана
+cel.117		Выйти
+cel.118		Выйти?
+cel.119		ПАУЗА
+cel.120		Да
+cel.121		Нет
+cel.122		Показать радар
+cel.123		Показать текст
+cel.124		Включить голоса
+cel.125		Показать удары
+cel.126		Добавить флаги
+cel.127		Музыка
+cel.128		Эффекты
+cel.129		Голоса
+cel.130		Оружие
+cel.131		Главное меню
+cel.132		Машины компьютера
+cel.133		Ворот до победы
+cel.134		Ударов до победы
+cel.135		Дикий шерстяной Запад
+cel.136		Долина смерти
+cel.137		Плато безумия
+cel.138		Болотная давка
+cel.139		Храм бабаха
+cel.140		Болван и вулкан
+cel.141		Монстротека
+cel.142		Замок графа
+cel.143		Богемская малина
+cel.144		Болтовня 5
+cel.145		Лунатизм
+cel.146		Падающие звёзды
+cel.147		Пустыня
+cel.148		Джунгли
+cel.149		Трансильвания
+cel.150		Космос
+cel.151		Вайолет
+cel.152		Би Ти Бруно
+cel.153		Синдер
+cel.154		Доминик Трикс
+cel.155		Скверноклюв
+cel.156		Флемминг
+cel.157		Уэк Ангус
+cel.158		Ти Рекс
+cel.159		Граф Эрл
+cel.160		Брайан Мозг
+cel.161		Вайолет
+cel.162		Бруно
+cel.163		Синдер
+cel.164		Доминик
+cel.165		Скверноклюв
+cel.166		Флемминг
+cel.167		Ангус
+cel.168		Ти Рекс
+cel.169		Эрл
+cel.170		Брайан
+cel.171		Сегодня в восемь
+cel.172		В свете софитов
+cel.173		Мужская порция
+cel.174		Уволен!
+cel.175		555-DOMX
+cel.176		Куриные мозги
+cel.177		Звонит Зогар!
+cel.178		M.E.A.T.
+cel.179		Сводный брат
+cel.180		Шеф Молния
+cel.181		Домик Трикс
+cel.182		Копай со мной
+cel.183		Просто Брюс
+cel.184		Стили картинки
+cel.185		Стиль: %0
+cel.186		Пластик
+cel.187		Карандаш
+cel.188		Чёрно-белый ТВ
+cel.189		Доска и мел
+cel.190		Мультик (обычный)
+cel.191		Мои победы
+language		Язык
+help_language		Выбери язык\nменю.
+language_system		Системный
+language_name		Русский
+# Stunts and achievements
+tip.598		Совет: %0
+tip.600		Трюки решают! Используй %0 для уклонений, сальто и прыжков.
+tip.601		Задень соперника во время трюка или заноса и получи вдвое больше очков!
+tip.602		Делай сальто и собирай здоровье, чтобы заполнить шкалу турбо. Включай турбо с помощью %0.
+tip.603		При уклонении ты получаешь меньше урона.
+tip.604		Перепрыгивай люки и кочки, а то взлетишь!
+tip.605		Стреляй из миномёта Вайолет во время сальто для ракетного прыжка и двойных очков!
+tip.606		На большой скорости резко затормози и поверни, чтобы уйти в занос.
+tip.607		Совет профи! Делай сальто у подножия холма и взлетишь до небес!
+tip.613		Сочетай турбо и сальто, чтобы добраться до тайников или оторваться от врагов.
+tip.614		Используй %0 для управления машиной в воздухе.
+tip.623		На машине динамит? Уклонись перед взрывом, чтобы отделаться лёгким испугом.
+tip.624		Попал во врага из арбалета с динамитом? Уклонись, чтобы удвоить число ударов!
+tip.628		В замке графа быстрее перепрыгнуть ров, чем ехать по мосту.
+tip.635		Шкала турбо в правом нижнем углу экрана.
+action.right_stick		Правый стик
+action.forward_stunt		Трюк вперёд
+action.stunt		Трюк
+action.do_stunts		Делай трюки!
+action.powerslide		Занос
+achievements		Достижения
+help_achievements		Твои достижения
+achievement.0.name		Звезда мультиков
+achievement.0.detail		Победи на всех аренах во всех режимах
+achievement.1.name		Новый талант
+achievement.1.detail		Победи на любой арене
+achievement.2.name		Забияка
+achievement.2.detail		Победи на всех аренах в режиме «Мордобой»
+achievement.3.name		Лихач
+achievement.3.detail		Победи на всех аренах в режиме «Гонка по воротам»
+achievement.4.name		Коллекционер
+achievement.4.detail		Победи на всех аренах в режиме «Охота за флагами»
+achievement.5.name		Финал
+achievement.5.detail		Выиграй 12 разных матчей одним и тем же героем
+achievement.6.name		Кто тут босс?
+achievement.6.detail		Займи первое место на каждой арене пустыни в режимах «Мордобой», «Гонка по воротам» и «Охота за флагами»
+achievement.7.name		Боком круче
+achievement.7.detail		В режиме «Мордобой» затормози и войди в занос. Задень в нём соперника, чтобы удвоить удары
+achievement.8.name		Голова кругом
+achievement.8.detail		Получи 10 зарядов турбо за один матч, делая сальто вперёд
+achievement.9.name		Не догонишь
+achievement.9.detail		За один матч уклонись вбок 10 раз
+achievement.10.name		Каток
+achievement.10.detail		Расплющи трёх разных соперников боковыми уклонениями за одну гонку по воротам
+achievement.11.name		Без любимчиков
+achievement.11.detail		Выиграй «Мордобой», набрав очки хотя бы 10 разными видами оружия
+achievement.12.name		Пурист
+achievement.12.detail		Выиграй «Мордобой» только с любимым оружием своего героя
+achievement.13.name		Нитро
+achievement.13.detail		Выиграй гонку по воротам, использовав турбо 20 раз
+achievement.14.name		Запасливый
+achievement.14.detail		Победи в «Охоте за флагами», дважды доставив по 3 флага или больше за раз
+achievement.15.name		Хитрый койот
+achievement.15.detail		В Долине смерти выстрели из базового оружия по мишени, чтобы сбросить груз в 100 тонн на соперника
+no_vulkan		ReRun рисует с помощью Vulkan, а ни одна видеокарта этого компьютера его не поддерживает.\nОбычно помогает более новый драйвер видеокарты.
+stopped		ReRun пришлось закрыться:\n%0
+stopped_files		Файл игры отсутствует или повреждён:\n%0\nОбычно помогает установить игру заново в программе запуска.

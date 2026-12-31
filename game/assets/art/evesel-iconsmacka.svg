@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <g id="blast">
+      <path fill="#630010" stroke="#a30d00" stroke-width="1.8" stroke-linejoin="round" d="M24 2L29 2Q49 42 66 3L71 4Q62 35 96 32C63 45 68 64 103 73Q63 56 60 97L54 96Q45 59 17 97L12 96Q39 55 4 59Q26 47 0 28Q34 45 24 2Z"/>
+      <path fill="#c60021" d="M24 2Q46 42 66 3Q53 38 94 32C57 45 68 61 97 72Q55 56 54 96Q44 58 12 96Q36 56 4 59Q24 45 0 28Q33 46 24 2Z"/>
+      <path transform="translate(-4.8 -5.1) scale(1.11)" fill="#ffff00" d="M31.4 21Q43 38 58.2 24.5Q55 41 70.31 39.9Q57.2 51 69.44 59.4Q51.72 55 50.71 74Q42.6 56 28 69Q34.31 57 17 52.61Q29 49 19.11 36Q36 41 31.4 21Z"/>
+    </g>
+  </defs>
+  <use href="#blast" transform="translate(11 19) scale(.57 .61)"/>
+  <use href="#blast" transform="translate(32 29) scale(.88 .97)"/>
+  <use href="#blast" transform="translate(40 .31) scale(.31 .32)"/>
+</svg>

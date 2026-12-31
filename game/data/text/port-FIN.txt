@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} LIITY PELIIN
+no_controller		EI OHJAINTA
+back		TAKAISIN
+select		VALITSE
+continue		JATKA
+delete		POISTA
+cancel		PERU
+overwrite		KORVAA
+where_to_load		MISTÄ LADATAAN?
+which_to_load		MIKÄ PELI?
+load_corrupt		Luku epäonnistui.\n'%s'\n%s
+load_failed		Pelin lataus\nepäonnistui.
+where_to_save		MIHIN TALLENNETAAN?
+free_blocks_many		TILAA RIITTÄÄ
+blocks_needed		TILAA TARVITAAN %d
+nickname		MIKÄ NIMESI ON?
+already_there		'%s' on jo\ntäällä: %s.
+which_icon		VALITSE PELIN\nKUVA
+saving		Tallennetaan '%s'
+created		Tallennettu: '%s'
+saving_settings		Tallennetaan asetuksia
+saving_player		Tallennetaan pelaajan %d peliä
+save_failed		Tallennus ei onnistu.\n'%s'\n{accept} Jatka\n{back} Yritä uudelleen
+retry		YRITÄ UUDELLEEN
+create_failed		Pelin luonti\nepäonnistui.
+where_to_delete		MISTÄ POISTETAAN?
+which_to_delete		MIKÄ PELI POISTETAAN?
+deleted		Poistettu: '%s'
+delete_failed		Poisto epäonnistui.\n'%s'
+reconnect		Yhdistä ohjain\nuudelleen ja\npaina {start}.
+continue_prompt		Jatka painamalla {accept}
+load_existing		Lataa peli
+no_storage		Ei tallennuspaikkaa
+no_games		Ei pelejä
+default_name		PELAAJA
+icon		Kuva %d
+hard_disk		Omat tallennukset
+press_start		Paina {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Pelaa
+credits		Tekijät
+key_space		Välilyönti
+key_back		<<
+key_done		Valmis
+race_locked		Voita yksi areena Mätössä, niin\nPorttiralli avautuu.
+flags_locked		Voita neljä areenaa Mätössä tai\nPorttirallissa, niin Lippujahti\navautuu.
+select_arena		Mikä areena?
+play_arena		PELAA
+yes		Kyllä
+no		Ei
+accept		HYVÄKSY
+enable		KÄYTTÖÖN
+disable		POIS
+toggle		VAIHDA
+weapons_all		KAIKKI
+weapons_melee		LÄHI
+weapons_range		KAUKO
+weapons_movement		LIIKE
+weapons_hazard		VAARA
+unlock_mode		Avaa uutta
+adjust_screen		Säädä kuvaa
+reset_settings		Palauta asetukset
+help_unlock		Voita matseja ja\navaa uutta kamaa!
+help_insane		%s!\nNopeat autot ja\narmottomat\nvastustajat.
+help_difficulty		Autojen vauhti ja\ntietokoneen\najotaidot.
+help_computers		Valitse Ei, jos\nmukaan tulee\nvain ihmisiä.
+help_weapons		Valitse areenalle\nilmestyvät aseet.
+help_options		Muuta kaikkien\nlajien asetuksia.
+help_progress		Katso kunkin\nkuskin voitot.
+help_music		Musiikin taso\n%d%%
+help_effects		Tehosteiden taso\n%d%%
+help_voices		Puheen taso\n%d%%
+help_screen		Siirrä kuvaa tai\nmuuta sen kokoa.
+help_looks		Valitse tyyli.\nNyt käytössä\n%s
+help_reset		Palauta\noletusasetukset.
+help_look		Nykyinen tyyli\n%s
+progress		Edistyminen
+progress_where		Missä tallennus on?
+progress_which		Mikä tallennus?
+progress_character		Mikä hahmo?
+progress_weapon		%0: ase %1
+weapon_open		avattu
+weapon_locked		lukittu
+arena_won		...hahmo on voittanut täällä
+arena_not_won		...hahmo ei ole vielä voittanut täällä
+arena_locked		...lukittu
+film_play		Katso %s
+film_finale		Loppufilmi: %s
+progress_trouble		Peliä ei voitu ladata
+of_player		%0 (pelaaja %1)
+pad_gone		Ohjain irtosi
+pad_again		Yhdistä ohjain uudelleen\nja paina {start}.
+pad_weapon		Ammu
+pad_personal		Oma ase
+pad_taunt		Ivaile
+pad_horn		Tööttää
+pad_radar		Tutka
+pad_layout		Näytä\nohjaimet
+pad_pause		Tauko
+pad_view		Vaihda kuvakulmaa
+pad_reverse		Jarruta\nPeruuta
+pad_ahead		Kaasuta
+vibration		Värinä
+on		Päällä
+off		Pois
+help_vibration_on		Värinä on päällä.
+help_vibration_off		Värinä on pois.
+loading		Ladataan: %s
+loading_demo		Ladataan areenaa...
+countdown_go		Aja!
+meet_cast		Tässä ovat sankarimme...
+preview_flags		Lippujahti!
+preview_race		Porttiralli!
+preview_take		Ota lippu
+preview_return		Vie se voittoympyrään
+last_one		Viim.!
+laps_to_win		Kierroksia voittoon
+flag_points_to_win		Pisteitä voittoon
+laps_event		Aja ensimmäisenä %0 kierrosta!
+help_laps		Aja ensin\n%0 kierrosta!
+flag_points_event		Tuo liput voittoympyrään.\nUseampi lippu kerralla tuo lisäpisteitä!\nEnsimmäisenä %0 pistettä kerännyt voittaa!
+help_flag_points		Tuo liput\nvoittoympyrään.\nKerää %0 pistettä!
+stunt_smacks		Temppuosumat x2!
+slide_smacks		Sivuluisuosumat x2!
+flag_point		1 piste
+flag_points		%0 pistettä
+missed_gate		Portti jäi väliin
+wrong_way		Väärä suunta
+follow_arrow		Seuraa nuolta
+driver		%s!
+quick_save		Pikapeli
+trademark		TM
+no_films		Ei filmejä
+help_film		{accept} Katso filmi\n%s
+help_no_film		Valitse filmi ja\npaina {accept}.
+wins		%0%1 voitti!
+smacks		%d iskua!
+wrap_up		TULOKSET
+weapon_smacks		Aseiden iskut
+smacks_of_weapon		Iskua
+go_on		jatka
+exit		poistu
+replay		uudestaan
+won_race		Porttiralli
+won_flags		Lippujahti
+won_film		Filmi: %s
+# Ours: the original has no such lines
+spy_in		Kirjaudu sisään
+spy_create		Luo tili
+spy_stay		Pysy kirjautuneena
+spy_out		Kirjaudu ulos
+spy_name		Tilin nimi
+spy_rule		3–16 kirjainta ja numeroa, ensin kirjain
+spy_guest		Pelaa vieraana
+spy_denied		Tarkista nimi ja salasana.
+spy_taken		Nimi on varattu.
+spy_later		Yritä myöhemmin uudelleen.
+spy_version		Tarvitaan toinen peliversio.
+spy_failed		Yhteys WarriorSpy-palveluun epäonnistui.
+spy_storage		Kirjautumista ei voitu tallentaa laitteelle.
+spy_password		Tarkista pelin salasana.
+spy_profile		Profiili
+spy_sync		Edistymistä ei voitu synkronoida.
+spy_capacity		Palvelimelle ei voi luoda enempää tilejä.
+spy_disabled		Verkkopeli on poistettu käytöstä tällä palvelimella.
+spy_suspended		Tämä tili on jäädytetty.
+spy_in_use		Tämä tili on jo kirjautunut sisään.
+spy_changed		Huone on muuttunut. Päivitä luettelo.
+own_page		Tili
+own_sees		Kuka näkee mitä pelaan
+own_friends		Kaverit
+own_everybody		Kaikki
+own_nobody		Ei kukaan
+own_played		Peliaika   %0 h %1 min
+spy_removed		Et voi jäädä tähän huoneeseen.
+spy_timeout		Isäntä ei vastannut ajoissa.
+spy_lost		Yhteys WarriorSpy-palveluun katkesi.
+spy_edition		Huone vaatii saman peliversion kuin isännällä.
+spy_content		Sinulta puuttuu pelisisältöä. Valitse tähdellä (*) merkitty huone.
+news_restart		Palvelin käynnistyy uudelleen %0 minuutin päästä
+news_restart_one		Palvelin käynnistyy uudelleen minuutin päästä
+news_restart_now		Palvelin käynnistyy uudelleen
+news_newer		Versio %0 on ilmestynyt! Päivitä, kun haluat
+news_update		Versio %0 on ilmestynyt! Päivitä %1 minuutin sisällä, niin voit jatkaa verkkopeliä
+news_update_one		Versio %0 on ilmestynyt! Päivitä minuutin sisällä, niin voit jatkaa verkkopeliä
+news_update_now		Versio %0 on ilmestynyt! Päivitä, niin voit pelata verkossa
+update_title		Aika päivittää!
+update_needed		Tämä on versio %0. WarriorSpy vaatii version %1.
+update_how		Sulje peli ja päivitä se käynnistimessä.
+spy_restarting		Palvelin käynnistyy uudelleen päivitystä varten. Peli kirjautuu itse takaisin sisään.
+party		Ryhmä
+party_friends		Ystävät
+party_add		Lisää ystävä
+party_choose		Valitse
+party_invite		Kutsu
+party_uninvite		Peru kutsu
+party_join		Liity ryhmään
+party_decline		Hylkää
+party_accept		Hyväksy
+party_befriend		Lisää ystäväksi
+party_unfriend		Poista ystävä
+party_withdraw		Peru pyyntö
+party_block		Estä
+party_leave		Poistu ryhmästä
+party_remove		Poista ryhmästä
+party_follow		Seuraa johtajaa
+party_offline		Poissa
+party_online		Paikalla
+party_lobby		Aulassa
+party_match		Pelissä
+party_elsewhere		Ryhmässä
+party_together		Ryhmässäsi
+party_invited		Kutsuttu
+party_declined		Hylkäsi
+party_invites_you		Kutsuu sinua
+party_asks		Haluaa ystäväksi
+party_waits		Ei vielä vastausta
+party_leads		Johtaja
+party_stays		Jää pois
+party_cannot		Ei pääse mukaan
+party_invites		%0 kutsuu sinut ryhmään
+party_asked		%0 sai ystäväpyyntösi.
+party_nobody		Pelaajaa %0 ei ole.
+party_many		Ystävälistasi on täynnä.
+party_full		Ryhmä on täynnä.
+party_over		Ryhmää ei enää ole.
+party_no		Se ei onnistunut.
+party_removed		Sinut poistettiin ryhmästä.
+party_places		Koko ryhmälle ei ole tilaa.
+party_cannot_come		%0 ei pääse mukaan tähän peliin.
+party_picks		%0 valitsee pelin.
+party_account		Kirjaudu tilillä sisään,\nniin voit pelata ystävien kanssa.
+party_none		Kutsu ystäviä\nja pelatkaa yhdessä.
+party_no_friends		Lisää ystäviä\ntilin nimellä.
+online_rooms		Verkkopelit
+online_create		Luo peli
+online_join		Liity
+online_unique		Vain yksi kutakin kuljettajaa
+online_players		Pelaajat
+online_ready		Valmis
+online_choose		Valitse kuljettaja
+online_waiting		Odotetaan
+online_watch		Katso
+online_skip		Ohita
+online_chat		Keskustelu
+online_send		Lähetä
+online_password		Salasana
+online_leave		Poistu
+online_connecting		Yhdistetään…
+online_refresh		Päivitä
+online_failed		Liittyminen epäonnistui
+online_original		* Alkuperäinen Xbox-peli ilman sisältöä %0
+online_full		Täynnä
+online_phone		Puhelimella voi pelata enintään %0 pelaajaa.
+online_content		Sisältö
+content_original		Alkuperäinen Xbox
+content_all		PS2 ja HD
+content_only		Pelkän Xbox-version omistajat eivät voi liittyä.
+content_held		Pelaajalla %0 on vain Xbox-versio.
+online_sit		Pelaaja %0: liity peliin painamalla {accept}
+event		Laji
+arena		Areena
+room		Huone
+help_tournament		Kolme areenaa\nperäkkäin. Kaikki\npisteet lasketaan!
+help_players		Montako pelaajaa\nhuoneeseen mahtuu.
+help_unique		Ei samaa kuljettajaa\nkahdesti. Enintään\n10 pelaajalle.
+help_password		Vain sen tietävät\npääsevät mukaan.
+help_room		Pelaajat, aika,\nsisältö ja\nsalasana.
+help_host		Luo oma peli.\nMuut löytävät sen\ntästä luettelosta.
+help_no_games		Avoimia pelejä ei\nole juuri nyt.\nLuo oma!
+help_spy_in		Käytä tiliä,\njoka sinulla on.
+help_spy_create		Uusi täällä? Valitse\nnimi ja salasana.
+help_spy_stay		Kyllä: tämä laite\nkirjautuu jatkossa\nitse.
+help_spy_profile		Tallennus, joka\nkuuluu tiliisi.
+help_spy_guest		Pelaa ilman tiliä.\nYstävät ja edistyminen\neivät ole mukana.
+help_own_sees		Kuka näkee, milloin\npelaat ja mitä.
+help_spy_out		Kirjaudu ulos\ntällä laitteella.
+needs_later		%0 vaatii PS2-version tai uudemman.
+needs_overdrive		Valitse Overdrive-säännöt (%0).
+team_race		Joukkueralli
+team_smacks		Joukkuemättö
+pickup		52 senttiä
+team_race_event		Ensin %0 kierrosta ajanut joukkue voittaa!\nVain yksi auto joukkuetta kohti kisaa.
+help_team_race		Auttakaa kuskinne\nensin %0 kierroksen\nläpi!
+team_smacks_event		Ensin %0 iskua antanut joukkue voittaa!
+help_team_smacks		Joukkue, jolla on\nensin %0 iskua,\nvoittaa!
+pickup_event		Ensin 52 senttiä kerännyt voittaa!\nJokainen osuma vie sinulta kolikoita.
+help_pickup		Kerää ensin\n52 senttiä!
+time_limit		Aikaraja
+time_minutes		%0 min
+time_line		Aikaraja: %0 min
+help_time		Tämän ajan jälkeen\nparas tulos\nvoittaa.
+help_time_flags		Tämän ajan jälkeen\nkukaan ei palaa.\nViimeinen voittaa,\ntai se jolla on\nkaikki liput.
+time_wise		Aikaraja on\nsuositeltava, kun\npelaajia on yli %0.
+sudden_death		Äkkikuolema!
+sudden_note		Nyt kukaan ei palaa!
+still_in		%0 jäljellä
+team		Joukkue
+tournament		Turnaus
+tournament_won		%0 voittaa turnauksen!
+tournament_tie		Tasapeli!
+tournament_decides		%0 ratkaisee
+tournament_open		Kuka tahansa voi voittaa!
+discord_join		Tule Discordiimme!
+discord_open		Avaa linkki
+discord_talk		Tule mukaan juttelemaan
+tournament_next		Seuraava kenttä
+tournament_gates		Portit
+team_wins		Joukkue %0 voittaa!
+team.1		Oranssi
+team.2		Sininen
+team.3		Alasimet
+team.4		Pommit
+team.5		Kallot
+team.6		Kaktukset
+team.7		Luut
+team.8		Kalat
+team.9		Salamat
+team.10		Kruunut
+team.11		Sydämet
+team.12		Aaveet
+team.13		Rattaat
+team.14		Hevosenkengät
+team.15		Raketit
+team.16		Sienet
+racer		Kisaaja
+boss_bash		Boss Bash
+end_game		Lopeta peli
+sound_behind		Taustaäänet
+help_sound_behind		Ääni jatkuu,\nkun vaihdat\nikkunaa.
+display		Kuva
+help_display		Säädä ikkunaa ja\ngrafiikkaa.
+automatic		Autom.
+window		Ikkuna
+window_window		Ikkunassa
+window_borderless		Reunaton
+window_full		Koko näyttö
+help_window		Pelaa ikkunassa\ntai koko näytöllä.
+monitor		Näyttö
+help_monitor		Valitse pelinäyttö.
+resolution		Tarkkuus
+help_resolution		Vain koko näytöllä.\nAutom. käyttää\nnäytön tarkkuutta.
+aspect		Kuvasuhde
+help_aspect		Autom. täyttää\nikkunan. Muilla\nvoi näkyä mustat\nreunat.
+scale		Piirtotarkkuus
+help_scale		Pienennä, jos\nhaluat lisää vauhtia\nja vähemmän\nyksityiskohtia.
+samples		Reunanpehmennys
+help_samples		Tasoittaa sahalaidat.\nPienempi arvo on\nnopeampi.
+vsync		Pystytahdistus
+help_vsync		Estää kuvan\nrepeilyn. Poista\nkäytöstä, jos\nhaluat lyhyemmän\nviiveen.
+rate		Kuvataajuus
+rate_display		Näytön mukaan
+rate_unlimited		Rajaton
+help_rate		Kuvia sekunnissa.\nAlun perin 30.
+view		Näkökenttä
+help_view		Kuinka paljon\nareenaa näet.\nAlun perin 100%.
+score_size		Mittariston koko
+help_score_size		Säädä pisteiden,\naseiden ja kuskien\nkuvakkeiden kokoa.
+score_width		Mittariston leveys
+score_edges		Reunat
+help_score_width		Sijoita pisteet ja\naseet laajalla\nnäytöllä.
+two_players		Kaksi pelaajaa
+players_beside		Vierekkäin
+players_above		Päällekkäin
+help_two_players		Näin kaksi pelaajaa\njakaa leveän\nnäytön.
+lighting		Valaistus
+lighting_original		Alkuperäinen
+help_lighting		Valitse HD:n tai\noman versiosi\nvalaistus.
+films		Elokuvat
+films_television		Televisio
+films_plain		Pelkkä kuva
+help_films		Katso elokuvat\nvanhasta telkkarista\ntai ilman sitä.
+lettering		Kirjaimet
+lettering_new		Uudet
+lettering_original		Alkuperäiset
+help_lettering		Valitse uudet\nkirjaimet tai\noman versiosi.
+usual_display		Palauta kuva
+help_usual_display		Palauta tämän\nsivun oletukset.
+# Controls
+controls		Ohjaimet
+help_controls		Säädä näppäimistöä,\nhiirtä ja ohjainta.
+help_avatar		Valitse kuva\nnimesi viereen.
+keys		Näppäimistö ja hiiri
+help_keys		Vaihda näppäimiä\nja hiiren painikkeita.
+pad		Peliohjain
+help_pad		Vaihda ohjaimen\npainikkeita.
+buttons		Painikekuvat
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Näppäimistö
+help_buttons		Autom. seuraa\nviimeksi käytettyä\nlaitetta.
+help_buttons_player		Autom. näyttää\npelaajan oman\nohjaimen.
+dead_zone		Kuollut alue
+help_dead_zone		Miten pitkälle\nsauvaa voi liikuttaa\nennen kuin se\nreagoi. Alussa 20%.
+keyboard		Näppäimistö
+keyboard_shared		Ohjaimen 1 kanssa
+keyboard_alone		Oma pelaaja
+help_keyboard		Jos valitset Oman\npelaajan, ohjain 1\nkuuluu pelaajalle 2.
+usual_controls		Palauta ohjaimet
+help_usual_controls		Palauta näppäimet,\npainikkeet ja sivun\nmuut asetukset.
+usual_keys		Palauta näppäimet
+usual_pad		Palauta painikkeet
+xbox_pad		Alkuperäinen Xbox
+help_xbox_pad		Ensimmäisen Xbox-\nversion painikkeet.
+help_usual_places		Palauta alkuperäinen\njärjestys.
+steer_left		Käänny vasemmalle
+steer_right		Käänny oikealle
+nose_up		Keula ylös
+nose_down		Keula alas
+help_place		Valitse ja paina\nuutta näppäintä.\nVaihda paikkaa\nvasemmalle tai\noikealle.
+help_place_pad		Valitse ja paina\nuutta painiketta.\nVaihda paikkaa\nvasemmalle tai\noikealle.
+press_key		Paina näppäintä tai\nhiiren painiketta.\n\n%s
+press_button		Paina painiketta\ntai liipaisinta tai\nliikuta sauvaa.\n\n%s
+swapped		Vaihdettiin: %s
+left_without		Ei painiketta:\n%s
+view_controls		Näytä ohjaimet
+help_view_controls		Katso nykyiset\nvalinnat.
+turn		Käänny
+pitch		Kallista
+drive		Aja
+stunt_up		Voltti
+stunt_down		Hyppy
+stunt_left		Väistä vasemmalle
+stunt_right		Väistä oikealle
+boost		Turbo
+name_right_shift		Vaihto O
+name_right_ctrl		Ctrl O
+name_right_alt		Alt Gr
+name_left_gui		Meta V
+name_right_gui		Meta O
+name_application		Valikko
+name_printscreen		PrtSc
+name_scrolllock		Scroll
+name_pause		Tauko
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Koti
+name_misc1		Jaa
+name_paddle1		Vipu 1
+name_paddle2		Vipu 2
+name_paddle3		Vipu 3
+name_paddle4		Vipu 4
+
+touch_size		Painikkeiden koko
+help_touch_size		Kosketuspainikkeiden\nkoko.
+touch_inset		Sivumarginaali
+help_touch_inset		Siirrä painikkeita\nkauemmas reunoista.
+touch_lift		Korkeus
+help_touch_lift		Nosta painikkeita\nalareunasta.
+touch_opacity		Peittävyys
+help_touch_opacity		Kuinka hyvin näet\npainikkeiden läpi.
+touch_left		Vasenkätinen
+help_touch_left		Ohjaa oikealla\npeukalolla ja ammu\nvasemmalla.
+name_touchpad		Kosketuslevy
+award_message		Saavutus!
+award_messages_on		Ilmoitukset: Päällä
+award_messages_off		Ilmoitukset: Pois
+award_done		Saatu %0
+award_open		Ei vielä
+award_hidden		Salainen
+award_hidden_text		Näet sen, kun olet saanut sen.
+award_not_here		Pelisi versiossa ei ole tähän tarvittavaa sisältöä.
+award_other_rules		Vain Overdrive-säännöillä.
+rule_set		Säännöt
+overdrive_rules		Overdrive
+xbox_rules		Alkuperäinen Xbox
+help_overdrive_rules		Kuten PS2:lla ja HD:nä:\ntemput ja turbo,\nkierrokset ja pisteet\nperille tuoduista lipuista.
+help_xbox_rules		Vuoden 2001 Xbox-peli:\nei temppuja eikä turboa,\nportit kierrosten sijaan,\n4 lippua kerralla voittaa.
+# Numbered entries in the order of CelText.txt.
+cel.7		Ja tässä päivän kilpailijat!
+cel.9		Kranaatinheitin
+cel.10		Sapeli
+cel.11		Kirves
+cel.12		Baseballmaila
+cel.13		Kranaatti
+cel.14		Nyrkkeilyhanskat
+cel.15		Sivutykit
+cel.16		Gatling-ase
+cel.17		Moottorisaha
+cel.18		Rypälepommit
+cel.19		Dynamiittivarsijousi
+cel.20		Haketin
+cel.21		Pölynimuri
+cel.22		Keihäs
+cel.23		Jäädytyssäde
+cel.24		Leka
+cel.25		Harppuuna
+cel.26		Taisteluhelikopteri
+cel.27		TNT-lammas
+cel.28		Lihakirveet
+cel.29		Naamiointi
+cel.30		Sirkkeli
+cel.31		Ydinmiina
+cel.32		Oma ase
+cel.33		Kannettava kuoppa
+cel.34		Rakettimoottori
+cel.35		Hakeutuva ohjus
+cel.36		Kutistussäde
+cel.37		Konepistooli
+cel.38		Jousi
+cel.39		Salama
+cel.40		Laser
+cel.41		Kaikki
+cel.42		Lähiaseet
+cel.43		Kaukoaseet
+cel.44		Liike
+cel.45		Vaara
+cel.46		Mättö
+cel.47		Porttiralli
+cel.48		Lippujahti
+cel.49		Anna ensin %0 iskua!
+cel.50		Aja ensin %0 portin läpi!
+cel.51		Tuo ensimmäisenä neljä lippua\nvoittoympyrään!
+cel.52		Anna ensin\n%0 iskua!
+cel.53		Aja ensin %0\nportin läpi!
+cel.54		Tuo ensin\nneljä lippua\nvoittoympyrään!
+cel.55		Aloittelija
+cel.56		Sarjissankari
+cel.57		Täysin pimeä
+cel.58		Ei koskaan
+cel.59		Hidas
+cel.60		Normaali
+cel.61		Nopea
+cel.62		Areena: %0\n(%1)
+cel.63		Ase: %0
+cel.64		Hahmo ja auto:\n%0
+cel.65		Onneksi olkoon!
+cel.66		Nämä sait juuri auki!
+cel.67		Aloita
+cel.68		Alkufilmit
+cel.69		Ladataan...
+cel.70		Aloita peli
+cel.71		Liity
+cel.72		Pikapeli
+cel.73		Luo tai lataa
+cel.74		Pelaaja
+cel.75		Vaikeustaso
+cel.76		Jatka
+cel.77		Odotetaan: %0...
+cel.78		Muuta kokoa,\nkunnes molemmat\nVioletit näkyvät.\nKoko %.2f
+cel.79		Siirrä kuvaa,\nkunnes molemmat\nVioletit näkyvät.\nx=%d, y=%d
+cel.80		Tämä laji on vielä lukittu.
+cel.81		Valitse laji
+cel.82		Tämä areena on vielä lukittu.
+cel.83		Anna nimi
+cel.84		Valitse tallennus
+cel.85		Valitse lempinimi\ntai keksi oma.
+cel.86		Lempinimet
+cel.87		Uusi nimi
+cel.88		Valitse kuva\ntallennukselle.
+cel.89		Ei pelejä
+cel.90		Tallennuspaikka
+cel.91		OK
+cel.92		Luo
+cel.93		Luo uusi
+cel.94		Poista
+cel.95		Poista vanha
+cel.96		Poistetaanko '%0'\npysyvästi?
+cel.97		käytössä
+cel.98		pois
+cel.99		Kaikki käyttöön
+cel.100		Kaikki pois
+cel.101		Lähiaseet käyttöön
+cel.102		Lähiaseet pois
+cel.103		Kaukoaseet käyttöön
+cel.104		Kaukoaseet pois
+cel.105		Liikeaseet käyttöön
+cel.106		Liikeaseet pois
+cel.107		lukittu
+cel.108		Jatka
+cel.109		Aloita alusta
+cel.110		Aloitetaanko alusta?
+cel.111		Asetukset
+cel.112		Lajin asetukset
+cel.113		Palauta oletukset
+cel.114		Nämä asetukset\nestävät palkinnot.\nValitse Avaa uutta\nja Kyllä, niin saat\nuutta tavaraa.
+cel.115		Muuta kokoa
+cel.116		Siirrä kuvaa
+cel.117		Lopeta
+cel.118		Lopetetaanko?
+cel.119		TAUKO
+cel.120		Kyllä
+cel.121		Ei
+cel.122		Näytä tutka
+cel.123		Näytä teksti
+cel.124		Puhe päälle
+cel.125		Näytä iskut
+cel.126		Lisää lippuja
+cel.127		Musiikki
+cel.128		Tehosteet
+cel.129		Puhe
+cel.130		Aseet
+cel.131		Päävalikko
+cel.132		Tietokoneautot
+cel.133		Portteja voittoon
+cel.134		Iskuja voittoon
+cel.135		Villainen länsi
+cel.136		Kuolemanlaakso
+cel.137		Tasankosekoilu
+cel.138		Suosota
+cel.139		Paukun temppeli
+cel.140		Tollo ja tulivuori
+cel.141		Hirviöhipat
+cel.142		Kreivin linna
+cel.143		Böömiläinen vadelma
+cel.144		Pälätys 5
+cel.145		Kuutamolla
+cel.146		Tähdenlennot
+cel.147		Aavikko
+cel.148		Viidakko
+cel.149		Transilvania
+cel.150		Avaruus
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Rääväsuu
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Kreivi Earl
+cel.160		Aivo-Brian
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Rääväsuu
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		Tänään klo 8
+cel.172		Valokeilassa
+cel.173		Miehen annos
+cel.174		Potkut
+cel.175		555-DOMX
+cel.176		Kanala sekaisin
+cel.177		Zogar soittaa!
+cel.178		M.E.A.T.
+cel.179		Iso velipuoli
+cel.180		Salamakokki
+cel.181		Trixin puumaja
+cel.182		Kaiva kanssani
+cel.183		Pelkkä Bruce
+cel.184		Kuvatyylit
+cel.185		Tyyli: %0
+cel.186		Muovi
+cel.187		Lyijykynä
+cel.188		Mustavalko-TV
+cel.189		Liitutaulu
+cel.190		Piirretty (oletus)
+cel.191		Edistyminen
+language		Kieli
+help_language		Valitse valikoiden\nkieli.
+language_system		Järjestelmä
+language_name		Suomi
+# Stunts and achievements
+tip.598		Vinkki: %0
+tip.600		Temput kannattavat! Komennolla %0 voit väistää, tehdä voltin tai hypätä.
+tip.601		Osu vastustajaan tempun tai sivuluisun aikana, niin saat tuplapisteet!
+tip.602		Tee voltteja ja kerää terveyttä, niin turbomittari täyttyy. Kytke turbo komennolla %0.
+tip.603		Väistö vähentää saamaasi vahinkoa.
+tip.604		Hyppää luukkujen ja töyssyjen yli, ettet lennä taivaan tuuliin.
+tip.605		Yhdistä Violetin kranaatinheitin ja voltti, niin teet rakettihypyn ja saat tuplapisteet!
+tip.606		Jarruta kovassa vauhdissa ja käännä tiukasti, niin pääset sivuluisuun.
+tip.607		Ässävinkki! Tee voltti heti mäen juurella, niin lennät pilviin asti!
+tip.613		Yhdistä turbo ja voltit, niin pääset salapaikkoihin tai karkuun vihollisilta.
+tip.614		Ohjaa autoa ilmassa komennolla %0.
+tip.623		Dynamiittia autossa? Väistä juuri ennen pamausta, niin selviät vähemmällä.
+tip.624		Osuitko dynamiittivarsijousella? Väistä ja tuplaa iskut!
+tip.628		Kreivin linnassa pääset nopeammin perille hyppäämällä vallihaudan yli kuin siltaa pitkin.
+tip.635		Turbomittari on ruudun oikeassa alakulmassa.
+action.right_stick		Oikea sauva
+action.forward_stunt		Temppu eteen
+action.stunt		Temppu
+action.do_stunts		Tee temppuja!
+action.powerslide		Sivuluisu
+achievements		Saavutukset
+help_achievements		Katso saavutuksesi.
+achievement.0.name		Piirrettyjen tähti
+achievement.0.detail		Voita kaikilla areenoilla kaikissa lajeissa
+achievement.1.name		Uusi kyky
+achievement.1.detail		Voita millä tahansa areenalla
+achievement.2.name		Mätkijä
+achievement.2.detail		Voita Mätön kaikilla areenoilla
+achievement.3.name		Kaasujalka
+achievement.3.detail		Voita Porttirallin kaikilla areenoilla
+achievement.4.name		Keräilijä
+achievement.4.detail		Voita Lippujahdin kaikilla areenoilla
+achievement.5.name		Loppuhuipennus
+achievement.5.detail		Voita samalla hahmolla 12 eri ottelua
+achievement.6.name		Pomo
+achievement.6.detail		Tule ensimmäiseksi jokaisella aavikkoareenalla Mätössä, Porttirallissa ja Lippujahdissa
+achievement.7.name		Kylki edellä
+achievement.7.detail		Jarruta Mätössä auto sivuluisuun ja osu samalla vastustajaan, niin saat tuplaiskut
+achievement.8.name		Pää pyörällä
+achievement.8.detail		Ansaitse 10 turboa yhdessä ottelussa tekemällä voltteja eteenpäin
+achievement.9.name		Vikkelä väistelijä
+achievement.9.detail		Väistä sivulle 10 kertaa samassa ottelussa
+achievement.10.name		Höyryjyrä
+achievement.10.detail		Lyttää 3 eri vastustajaa samassa Porttirallissa väistämällä sivulle heitä päin
+achievement.11.name		Ei suosikkeja
+achievement.11.detail		Voita Mättö keräämällä pisteitä vähintään 10 eri aseella
+achievement.12.name		Puristi
+achievement.12.detail		Voita Mättö käyttämällä vain hahmosi lempiasetta
+achievement.13.name		Nitro
+achievement.13.detail		Voita Porttiralli, jossa käytit turboa 20 kertaa
+achievement.14.name		Hamsteri
+achievement.14.detail		Voita Lippujahti tuomalla vähintään 3 lippua kerralla ainakin kahdesti
+achievement.15.name		Ovela kojootti
+achievement.15.detail		Ammu Kuolemanlaaksossa perusaseella maalitauluun ja pudota 100 tonnin paino vastustajan päälle
+no_vulkan		ReRun piirtää Vulkanilla, eikä mikään tämän tietokoneen näytönohjain tue sitä.\nYleensä näytönohjaimen uudempi ajuri auttaa.
+stopped		ReRunin täytyi sulkeutua:\n%0
+stopped_files		Pelin tiedosto puuttuu tai on vioittunut:\n%0\nYleensä auttaa, kun pelin asentaa uudelleen käynnistimessä.

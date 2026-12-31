@@ -1,0 +1,226 @@
+name: Release
+
+# Builds and checks the four packages. A push to main whose version (CMakeLists.txt) has no tag yet is published as that
+# version's release (RELEASING.md); everything else only builds.
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  JOBS: "3"
+
+jobs:
+  version:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      publish: ${{ steps.v.outputs.publish }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Version, and whether it is out already
+        id: v
+        run: |
+          set -euo pipefail
+          python3 tools/release/release_info.py check
+          version=$(python3 tools/release/release_info.py version)
+          publish=false
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            if git ls-remote --exit-code --tags "https://github.com/$GITHUB_REPOSITORY.git" "refs/tags/v$version" > /dev/null; then
+              echo "v$version is out already: this push only builds"
+            else
+              publish=true
+            fi
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Build and check the AppImage
+        run: |
+          tools/release/build_linux.sh --apt
+          python3 tools/release/check_package.py dist/out/ReRun-Linux-x86_64.AppImage
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ReRun-Linux-x86_64
+          path: dist/out/ReRun-Linux-x86_64.AppImage
+          if-no-files-found: error
+      # With the names of functions and lines, for the traces of faults. Not for the release
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: symbols-Linux
+          path: |
+            build/linux-package/bin/rerun
+            build/linux-package/bin/rerun-launcher
+          if-no-files-found: error
+          retention-days: 90
+
+  windows:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install build tools and verify LLVM/MinGW
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ccache glslc ninja-build libvulkan-dev
+          archive="$RUNNER_TEMP/llvm-mingw.tar.xz"
+          curl -fsSL --retry 3 https://github.com/mstorsjo/llvm-mingw/releases/download/20260616/llvm-mingw-20260616-ucrt-ubuntu-22.04-x86_64.tar.xz -o "$archive"
+          echo "534b92e067b22a6b4441f48ae9240a3341b17825d04d577eab0cf85c44b4deda  $archive" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/llvm-mingw"
+          tar -xf "$archive" -C "$RUNNER_TEMP/llvm-mingw" --strip-components=1
+          echo "RERUN_MINGW_ROOT=$RUNNER_TEMP/llvm-mingw" >> "$GITHUB_ENV"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            build/openssl-src
+            build/windows-openssl
+          key: openssl-windows-${{ hashFiles('tools/release/openssl.sh') }}
+      - name: Build dependencies from checked archives
+        run: |
+          cmake -P cmake/vorbis.cmake
+          mkdir -p build/windows-src
+          curl -fsSL --retry 3 https://codeload.github.com/libsdl-org/SDL/tar.gz/refs/tags/release-2.32.10 -o build/windows-src/release-2.32.10
+          curl -fsSL --retry 3 https://codeload.github.com/madler/zlib/tar.gz/refs/tags/v1.3.1 -o build/windows-src/v1.3.1
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/KhronosGroup/Vulkan-Loader/v1.4.321/loader/vulkan-1.def -o build/windows-src/vulkan-1.def
+          tools/windows/deps.sh
+      - name: Build and check portable ZIP
+        run: |
+          export PATH="$RERUN_MINGW_ROOT/bin:$PATH"
+          cmake --preset windows-cross -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DRERUN_RELEASE_BUILD=ON -DRERUN_WARNINGS_ARE_ERRORS=OFF \
+            -DCMAKE_CXX_FLAGS="-ffile-prefix-map=$PWD/=" -DRERUN_COMMIT="${GITHUB_SHA:0:8}" -DRERUN_BUILD_DATE="$(date -u +%F)"
+          cmake --build --preset windows-cross
+          python3 tools/windows/package.py
+          unzip -tq build/windows-cross/ReRun-Windows-x64-Portable.zip
+          python3 tools/release/check_package.py build/windows-cross/ReRun-Windows-x64-Portable.zip
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ReRun-Windows-x64
+          path: build/windows-cross/ReRun-Windows-x64-Portable.zip
+          if-no-files-found: error
+      # With the names of functions and lines, for the traces of faults. Not for the release
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: symbols-Windows
+          path: |
+            build/windows-cross/bin/rerun.exe
+            build/windows-cross/bin/rerun-launcher.exe
+          if-no-files-found: error
+          retention-days: 90
+
+  android:
+    needs: version
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            build/openssl-src
+            build/android-openssl
+          key: openssl-android-${{ hashFiles('tools/release/openssl.sh') }}
+      - name: Build the ARM64 APK
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ccache glslc ninja-build librsvg2-bin
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" "build-tools;36.0.0" "platforms;android-36"
+          cmake -P cmake/vorbis.cmake
+          mkdir -p build/android-src
+          curl -fsSL --retry 3 https://codeload.github.com/libsdl-org/SDL/tar.gz/refs/tags/release-2.32.10 -o build/android-src/release-2.32.10
+          python3 android/build.py --unsigned
+          unzip -tq build/apk/ReRun-Android-unsigned.apk
+          python3 tools/release/check_package.py build/apk/ReRun-Android-unsigned.apk
+      - name: Sign with the release key
+        if: needs.version.outputs.publish == 'true'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.RERUN_ANDROID_KEYSTORE_BASE64 }}
+          RERUN_ANDROID_ALIAS: ${{ secrets.RERUN_ANDROID_ALIAS }}
+          RERUN_ANDROID_PASSWORD: ${{ secrets.RERUN_ANDROID_PASSWORD }}
+        run: |
+          set -euo pipefail
+          [ -n "$KEYSTORE_BASE64" ] || { echo "::error::The secret RERUN_ANDROID_KEYSTORE_BASE64 is missing: a release needs the release key"; exit 1; }
+          export RERUN_ANDROID_KEYSTORE="$RUNNER_TEMP/release.keystore"
+          trap 'rm -f "$RERUN_ANDROID_KEYSTORE"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RERUN_ANDROID_KEYSTORE"
+          tools/release/sign_android.sh build/apk/ReRun-Android-unsigned.apk
+          python3 tools/release/check_package.py build/apk/ReRun-Android.apk
+          rm build/apk/ReRun-Android-unsigned.apk
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ReRun-Android-arm64
+          path: build/apk/ReRun-Android*.apk
+          if-no-files-found: error
+
+  macos:
+    uses: ./.github/workflows/macos.yml
+    with:
+      release: true
+
+  publish:
+    needs: [version, linux, windows, android]
+    if: needs.version.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          path: work
+          pattern: ReRun-*
+          merge-multiple: true
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: bash tools/release/publish.sh
+
+  # GitHub's Mac machines can take hours to come: the release does not wait for them
+  publish-macos:
+    needs: [version, linux, windows, android, macos, publish]
+    if: needs.version.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          path: work
+          pattern: ReRun-*
+          merge-multiple: true
+      - name: Add the Mac's package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: bash tools/release/publish.sh --with-macos

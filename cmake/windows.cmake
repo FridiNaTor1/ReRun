@@ -1,0 +1,28 @@
+# SDL2main reads the wide command line and gives the program UTF-8, also for the console tool.
+set_target_properties(rerun rerun_launcher PROPERTIES WIN32_EXECUTABLE ON)
+foreach(target rerun rerun_launcher run_arena rerun_install_cli)
+  if(TARGET ${target})
+    if(target STREQUAL "run_arena" OR target STREQUAL "rerun_install_cli")
+      target_compile_options(${target} PRIVATE "$<$<COMPILE_LANGUAGE:CXX>:-include;SDL_main.h>")
+      target_link_libraries(${target} PRIVATE SDL2::SDL2)
+    endif()
+    target_link_libraries(${target} PRIVATE mingw32 SDL2::SDL2main winmm)
+    target_sources(${target} PRIVATE engine/platform/windows/program.rc)
+    set_property(SOURCE engine/platform/windows/program.rc TARGET_DIRECTORY ${target}
+      PROPERTY OBJECT_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/engine/platform/windows/rerun.ico;${CMAKE_CURRENT_SOURCE_DIR}/engine/platform/windows/program.manifest")
+    target_include_directories(${target} PRIVATE engine/platform/windows)
+  endif()
+endforeach()
+# The one program at the top of the package. Its folder is another one because Windows takes ReRun.exe and rerun.exe for the same
+add_executable(rerun_start WIN32 engine/platform/windows/start.cpp engine/platform/windows/program.rc)
+set_target_properties(rerun_start PROPERTIES OUTPUT_NAME ReRun RUNTIME_OUTPUT_DIRECTORY "${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/start")
+target_include_directories(rerun_start PRIVATE engine/platform/windows)
+target_link_options(rerun_start PRIVATE -static)
+if(RERUN_WINDOWS_DEPS)
+  file(MAKE_DIRECTORY "${CMAKE_RUNTIME_OUTPUT_DIRECTORY}")
+  foreach(dll libc++ libunwind)
+    configure_file("$ENV{RERUN_MINGW_ROOT}/x86_64-w64-mingw32/bin/${dll}.dll"
+                   "${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/${dll}.dll" COPYONLY)
+  endforeach()
+  configure_file("${RERUN_WINDOWS_DEPS}/bin/SDL2.dll" "${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/SDL2.dll" COPYONLY)
+endif()

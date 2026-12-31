@@ -1,0 +1,9 @@
+#pragma once
+// Made by launcher/CMakeLists.txt; the number itself stands in the project's CMakeLists.txt
+namespace rerun::launcher {
+inline constexpr char kVersion[] = "@PROJECT_VERSION@", kCommit[] = "@RERUN_COMMIT@", kBuildDate[] = "@RERUN_BUILD_DATE@";
+// Only a published package looks for newer ones
+inline constexpr bool kRelease = @RERUN_RELEASE_VALUE@;
+// Until the first public release there is nothing to look for, and nothing on the net is asked at all (RELEASING.md)
+inline constexpr bool kPublished = @RERUN_PUBLISHED@;
+}  // namespace rerun::launcher

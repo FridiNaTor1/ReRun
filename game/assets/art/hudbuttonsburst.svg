@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <path id="burst" d="M6.39 3.14Q15.99 9.98 17.52 .86Q18 10.23 27.53 6.31Q21.91 15.24 30.43 19.65Q21.79 18.99 25.67 29.09Q16.74 22.26 15.13 31.08Q13.33 21.75 4.98 26.16Q9.59 15.8 .85 13.43Q10.37 13.55 6.39 3.14Z"/>
+  </defs>
+  <use href="#burst" fill="#19bd20"/>
+  <use href="#burst" x="32" fill="#ffee00"/>
+  <use href="#burst" y="32" fill="#0853b5"/>
+  <use href="#burst" x="32" y="32" fill="#e82010"/>
+</svg>

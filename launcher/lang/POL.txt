@@ -1,0 +1,200 @@
+language_name		Polski
+language_tag		pl
+play		GRAJ
+install		ZAINSTALUJ
+game_files		PLIKI GRY
+settings		USTAWIENIA
+about		O PROGRAMIE
+quit		WYJDŹ
+hint_move		Przesuń
+hint_point		Wskaż
+hint_choose		Wybierz
+hint_back		Wstecz
+hint_change		Zmień
+hint_stop		Zatrzymaj
+hint_use_folder		Użyj tego folderu
+hint_pages		Strona
+yes		TAK
+no		NIE
+on		WŁ.
+off		WYŁ.
+ok		OK
+back		WSTECZ
+cancel		ANULUJ
+stop		ZATRZYMAJ
+bar_game		Gra: %0
+bar_no_game		Gra nie jest jeszcze zainstalowana
+starts_at_once		Start za %0. Naciśnij dowolny klawisz, aby tu zostać.
+new_version		NOWOŚĆ: %0
+quit_while_working		Trwa kopiowanie plików.\nPrzerwać i wyjść? Później możesz zacząć od tego miejsca.
+starting		JAZDA!
+start_failed		Nie udało się uruchomić gry.\n%0
+game_broke_off		Gra zamknęła się z powodu błędu (%0).
+no_vulkan		ReRun rysuje za pomocą Vulkana, a żadna karta graficzna w tym komputerze go nie obsługuje.\nZwykle pomaga nowszy sterownik karty graficznej.
+game_missing		W folderze programu startowego brakuje pliku gry. Pobierz ReRun ponownie ze strony projektu.
+not_complete		Najpierw dokończ instalację tej wersji.
+
+files_none		ReRun korzysta z twojej kopii gry.\nWybierz obraz płyty lub folder ze wszystkimi plikami z płyty.
+files_some		Możesz mieć kilka wersji naraz.
+files_recommended		Polecamy wersję na PlayStation 2 lub nowszą. Mają więcej zawartości.
+files_hd_folder		FOLDER PS3
+files_install		ZAINSTALUJ WERSJĘ
+state_ready		Gotowa
+state_plays		Gotowa i wybrana
+state_unfinished		Niepełna
+state_waits		Zainstalowana, zagrasz później
+state_absent		Niezainstalowana
+plays_later		Możesz już zainstalować to wydanie. Do gry będzie potrzebna nowsza wersja ReRun.
+version_xbox-usa		Xbox, USA
+version_xbox-eur		Xbox, Europa
+version_gc-usa		GameCube, USA
+version_gc-eur		GameCube, Europa
+version_ps2-eur		PlayStation 2, Europa
+version_ps3-usa		PlayStation 3, USA
+version_ps3-eur		PlayStation 3, Europa
+content_original		Cała zawartość wersji na Xbox
+content_boss_bash		Arena Łomot bossów
+content_new_weapons		Bułat, Oszczep, Owca TNT, Kamuflaż, Piorun
+content_other_edition		Inni nadal mogą korzystać z dodatków. Aby zagrać razem w sieci, wybierzcie pokój z *.
+version_play		GRAJ W TĘ WERSJĘ
+version_verify		SPRAWDŹ PLIKI
+version_remove		USUŃ
+version_continue		WZNÓW
+version_repair		NAPRAW
+remove_question		Usunąć %0 z urządzenia?\nZapisy gry i ustawienia zostaną zachowane.
+installed_at		Folder: %0
+
+choose_source		GDZIE JEST GRA?
+choose_folder		KTÓRY FOLDER?
+folder_up		Folder wyżej
+folder_empty		Tu nie ma gry
+folder_empty_folders		Brak podfolderów
+folder_closed		Nie można otworzyć folderu
+use_folder		UŻYJ TEGO FOLDERU
+system_chooser		WYBÓR SYSTEMOWY
+place_home		Folder domowy
+place_downloads		Pobrane
+place_computer		Komputer
+place_last		Ostatni folder
+
+looking_for		ZOBACZMY
+found		JEST!
+not_found		HMM...
+looking		Szukanie...
+found_is		%0
+found_room		Potrzeba %0. Wolne miejsce: %1.
+found_to		Cel: %0
+found_there		Ta wersja jest już zainstalowana. Zainstaluj ją ponownie, aby ją naprawić.
+source_unsupported		ReRun nie rozpoznaje tej wersji.\nWybierz obraz płyty (ISO, RVZ, BIN, DPK) lub folder ze wszystkimi plikami z płyty.
+source_incomplete		Brak pliku gry: %0
+source_bad		Uszkodzony plik gry: %0
+source_unreadable		Błąd odczytu. Czy dysk jest nadal podłączony?
+source_other_game		To inna gra albo wersja, której ReRun nie zna.\nDziałają: PlayStation 3 (Europa, USA), PlayStation 2 (Europa), Xbox (Europa, USA), GameCube (Europa, USA).
+source_cut_short		Obraz płyty jest ucięty lub uszkodzony. Skopiuj go ponownie albo zrób nowy z płyty.
+source_packed		Ten plik jest spakowany i ReRun nie może do niego zajrzeć.\nNajpierw go rozpakuj. Potem wybierz plik ISO, BIN lub DPK, który w nim był.
+another		WYBIERZ INNĄ
+
+installing		INSTALOWANIE
+verifying		SPRAWDZANIE
+removing		USUWANIE
+work_part		%0 z %1
+work_checking		Szukanie istniejących plików
+stop_question		Przerwać teraz?\nPliki zostaną na miejscu. Możesz wrócić później.
+done		GOTOWE!
+install_done		Zainstalowano %0.
+verify_done		Wszystkie pliki %0 są w porządku.
+remove_done		Usunięto %0.
+stopped		PRZERWANO
+install_stopped		Instalacja niepełna. Uruchom ją ponownie, aby kontynuować.
+verify_stopped		Przerwano sprawdzanie.
+remove_stopped		Nie usunięto wszystkich plików.
+went_wrong		AUĆ!
+verify_damaged		Brakujące lub uszkodzone pliki: %0.\nDo naprawy potrzebny jest obraz płyty lub folder.
+no_space		Brakuje %0 wolnego miejsca.
+unsafe_folder		W folderze są inne pliki. Wybierz pusty folder w ustawieniach.
+wrong_version		W tym folderze jest inna wersja.
+write_failed		Nie można zapisać pliku %0
+
+set_language		Język
+set_language_help		Wybierz język programu startowego i gry.
+set_base		Wersja główna
+set_auto		Automatycznie
+set_base_help		Xbox i GameCube korzystają z dodatkowych broni z PS3 lub PS2. Wybierz nowszą wersję, aby zagrać tylko w nią.
+set_updates		Szukaj aktualizacji
+set_updates_help		Przy każdym uruchomieniu. Nic nie zainstaluje się bez twojej zgody.
+set_look_now		Sprawdź teraz
+set_look_now_help		Szuka nowej wersji na stronie projektu.
+set_at_once		Od razu uruchom grę
+set_at_once_help		Program chwilę poczeka. Naciśnij wtedy dowolny klawisz, aby tu zostać.
+set_whole_screen		Pełny ekran
+set_whole_screen_help		W trybie okienkowym możesz przesuwać okno. Tryb zmienisz też za pomocą Alt+Enter.
+set_calm		Mniej ruchu
+set_calm_help		Strony i tablice pozostają nieruchome.
+set_folder		Folder gry
+set_folder_help		Tu trafią nowe wersje. Już zainstalowane pozostaną na miejscu.
+set_steam		Dodaj do Steam
+set_steam_help		ReRun wśród twoich gier, w sam raz do gry z kanapy w trybie gry Steam.
+set_desktop		Dodaj do listy programów
+set_desktop_help		Z ikoną jak inne programy.
+is_added		Dodano
+steam_absent		Nie znaleziono Steam
+steam_done		ReRun pojawi się w bibliotece po ponownym uruchomieniu Steam.
+desktop_done		ReRun jest już na liście programów.
+steam_running		Steam działa i cofnąłby zmianę.\nZamknij go całkowicie (Steam, Zakończ) i spróbuj ponownie.
+steam_bad_file		Nie można odczytać listy gier spoza Steam. Nic nie zmieniono.
+steam_cannot_write		Nie można zapisać listy gier spoza Steam.
+desktop_cannot_write		Nie można zapisać skrótu.
+
+update		NOWA WERSJA
+update_looking		Szukanie aktualizacji...
+update_none		Masz najnowszą wersję.
+update_there		Jest już ReRun %0! Masz wersję %1.
+update_now		POBIERZ
+update_later		PÓŹNIEJ
+update_skip		POMIŃ
+update_page		OTWÓRZ STRONĘ
+update_loading		POBIERANIE %0
+update_restart		ReRun zaraz uruchomi się ponownie.
+update_done		Masz już ReRun %0. Miłej zabawy!
+update_failed		Aktualizacja nie powiodła się. Poprzednia wersja jest nadal dostępna.\n%0
+update_no_info		Nie ma jeszcze nowej wersji.
+net_not_yet		ReRun jeszcze się nie ukazał. Do tego czasu nie szuka aktualizacji.
+update_not_package		Ta samodzielnie skompilowana wersja nie aktualizuje się automatycznie.
+update_by_hand		Na Androidzie pobierz nowy plik APK ze strony i zainstaluj go na tej wersji.
+update_no_package		Nowa wersja nie ma pakietu na to urządzenie.
+update_bad_answer		Nieprawidłowa odpowiedź strony projektu.
+update_bad_package		Pakiet nie zgadza się z oczekiwanym.
+update_bad_plan		Nie można odczytać planu aktualizacji.
+update_damaged		Pobrane dane są uszkodzone. Spróbuj ponownie.
+update_cannot_write_folder		Nie można pisać w folderze ReRun: %0
+update_cannot_replace		Nie można zastąpić pliku %0
+update_half		Pliki różnych wersji są wymieszane. Pobierz ReRun ponownie ze strony projektu.
+update_still_open		ReRun jest nadal otwarty.
+net_unreachable		Nie można otworzyć strony. Masz połączenie z internetem?
+net_timeout		Strona nie odpowiada.
+net_interrupted		Połączenie przerwane.
+net_refused		Żądanie odrzucone (%0).
+net_too_large		Odpowiedź jest za duża.
+net_cannot_write		Błąd zapisu. Brak miejsca na dysku?
+net_no_curl		Brak biblioteki do pobierania plików (libcurl).
+net_address		Nieprawidłowy adres.
+cancelled		Przerwano.
+
+about_text		ReRun to darmowy program stworzony przez fanów. Pozwala grać w Cel Damage z plików twojej kopii gry.
+about_owners		Cel Damage, nazwa i logo należą do ich właścicieli, którzy nie są związani z projektem ReRun.
+about_version		Wersja %0
+about_thanks		PODZIĘKOWANIA
+about_page		STRONA WWW
+about_saves		ZAPISY GRY
+about_report		ZAPISZ RAPORT
+broke_off_before		Ostatnio ReRun zamknął się z powodu błędu.
+report_ask		Zapisać raport o błędzie? To ty decydujesz, kto go dostanie.
+report_done		Raport jest zapisany:\n%0\nZawiera dzienniki, ustawienia i ostatnie nagrania z nazwami graczy. Bez plików gry i bez haseł.
+report_share		Udostępnić go teraz?
+thanks_game		twórcy Cel Damage, samochodów, broni, światów i całego tego hałasu.
+thanks_hd		twórcy Cel Damage HD, skąd pochodzą obrazki osiągnięć.
+thanks_buttons		autor rysunków przycisków, klawiszy i kontrolerów, które widzisz na każdym kroku.
+thanks_letters		autorzy krojów pisma w programie startowym.
+thanks_sdl		autor kodu, który otwiera okno, odczytuje sygnały z kontrolerów i odtwarza dźwięk.
+thanks_stb		autor kodu, który zamienia czcionki w obrazy.
+notices		LICENCJE
