@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <path id="number" d="M14.48 15.11L20.63 13.48L15.83 27.23L21.51 26.19L25.02 11.81L31.3 10.51L26.87 25.02L30.18 24.49L28.52 29.26L25.22 29.69L21.39 43.7L18.66 40.88L20.29 30.18L12.22 30.92Z"/>
+    <path id="p" fill-rule="evenodd" d="M30.81 11.17C54.81 6.31 56.49 22.63 34.71 26.86L33.61 40.39L27.04 41.53Z M35.32 15.97L34.79 22.21Q49.11 18.31 35.32 15.97Z"/>
+  </defs>
+  <g stroke="#393840" stroke-width="1.53" stroke-linejoin="round">
+    <use href="#number" fill="#393840" x="1.78" y="1.76"/>
+    <use href="#number" fill="#18d721"/>
+    <g transform="translate(8 -1)">
+      <use href="#p" fill="#393840" x="1.85" y="1.85"/>
+      <use href="#p" fill="#18d721"/>
+      <path fill="#3c3944" stroke="none" d="M30.71 12L33.51 14.81L31.92 15.06L32.22 20.72L30.51 19.61Z M29.39 23.56L33.68 24.12L33.37 29.3Z"/>
+    </g>
+  </g>
+</svg>

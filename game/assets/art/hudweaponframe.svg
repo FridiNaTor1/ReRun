@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 64">
+  <defs>
+    <g id="rail">
+      <path fill="#383840" d="M1 0 L63 0 L63 2.9 L1 2.9Z M1 5.3 L63 5.3 L63 8.5 L1 8.5Z"/>
+      <path fill="none" stroke="#505058" stroke-width="1.6" stroke-linejoin="round" d="M1 1 L8 6 L14 1.8 L21 6.3 L27 2 L34 6 L41 1.9 L47 6.3 L54 1.8 L61 6"/>
+      <path fill="#707180" d="M1 .6 L63 .6 L63 1.8 L1 1.7Z M1 5.8 L63 5.7 L63 6.9 L1 7.2Z"/>
+    </g>
+    <g id="plate">
+      <path fill="#383840" d="M0 0 L15 .1 L17 1.5 L17.1 12.3 L.6 11.9 L-.4 10.5Z"/>
+      <path fill="#505058" d="M.6 .7 L14.9 .7 L16.3 1.8 L16.1 11.7 L1.6 11.3Z"/>
+      <path fill="#807888" d="M.5 .6 L14.1 .8 L14 10.5 L.2 10.3Z"/>
+      <path fill="#a19aa9" d="M.6 .6 L13.8 .8 L2.1 1.2 L.4 9Z"/>
+    </g>
+    <g id="bolt">
+      <ellipse rx="2" ry="1.46" fill="#34323a"/>
+      <ellipse cx="-.45" cy="-.32" rx="1.43" ry="1.03" fill="#55525e"/>
+      <ellipse cx="-.95" cy="-.63" rx=".57" ry=".35" fill="#817c8b"/>
+    </g>
+  </defs>
+  <use href="#rail" transform="translate(13.2 2.8) rotate(.7)"/>
+  <use href="#rail" transform="translate(12.1 51.1) rotate(.7)"/>
+  <use href="#rail" transform="matrix(-.02 .82 -1.37 -.02 17.4 6.2)"/>
+  <use href="#rail" transform="matrix(-.02 .82 -1.37 -.02 85.1 7.2)"/>
+  <use href="#plate" transform="translate(3.2 .85)"/>
+  <use href="#plate" transform="translate(71.2 1.9) rotate(.9)"/>
+  <use href="#plate" transform="translate(1.7 49.5) rotate(1)"/>
+  <use href="#plate" transform="translate(69.6 51) rotate(.8)"/>
+  <use href="#bolt" x="6.2" y="4.8"/><use href="#bolt" x="14.7" y="8.4"/>
+  <use href="#bolt" x="75.1" y="10.4"/><use href="#bolt" x="82.4" y="4.7"/>
+  <use href="#bolt" x="4.4" y="58.2"/><use href="#bolt" x="13.7" y="52.7"/>
+  <use href="#bolt" x="73.5" y="54"/><use href="#bolt" x="81.2" y="59"/>
+  <path fill="#15151e" d="M100.2 8.1 L119.5 8 L121.9 9.9 L122.6 59.2 L102.3 59.1 L100.2 57.9Z"/>
+  <path fill="#505058" d="M101.1 9 L119.3 9.1 L121 10.1 L121.3 58 L102.9 58Z"/>
+  <path fill="#807888" d="M101.3 9 L119 9.1 L119 57.1 L101.5 56.8Z"/>
+  <path fill="#382513" d="M104 11 L117.1 11.1 L117.1 55.7 L104.2 55.6Z"/>
+  <path fill="#785000" d="M105 11.9 L116.4 12.2 L116.7 54.7 L105 54.8Z"/>
+  <path fill="#d9ac36" d="M105 51 L116.7 50.7 L116.7 54.8 L105 54.8Z"/>
+  <path fill="#28201c" d="M107 4 L116 2.2 L115.9 6.2 L111.9 6.7 L111.8 7.7 L114.8 7.6 L114.5 10.7 L111.3 11 L110.9 14.4 L108 14.6Z M107.4 51.2 L115 51.5 L114.9 54.6 L111.2 54.4 L111 55.6 L113.9 55.6 L113.7 58.4 L110.6 58.5 L110.5 59.4 L112.6 59.7 L112.3 62.5 L106.1 62.5Z"/>
+  <path fill="#f8ed12" d="M108 4.7 L115.2 3.1 L115 5.5 L110.9 6.1 L111 8.5 L114 8.4 L113.7 10 L110.7 10.2 L110.3 13.6 L108.8 13.7Z M108.1 52 L114.1 52.2 L114 53.8 L110.6 53.7 L110.2 56.3 L113 56.4 L112.8 57.7 L109.9 57.7 L109.5 60.1 L111.7 60.3 L111.4 61.8 L107 61.7Z"/>
+</svg>

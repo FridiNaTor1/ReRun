@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="234 0 1452 1080">
+<defs><linearGradient id="w" gradientUnits="userSpaceOnUse" x1="1420" y1="70" x2="1620" y2="262"><stop offset="0" stop-color="#4f6872" stop-opacity="0.13"/><stop offset="1" stop-color="#4f6872" stop-opacity="0.27"/></linearGradient></defs>
+<path d="M272 28Q960 4 1648 28L1648 96C1640 62 1610 50 1570 47Q960 24 350 47C310 50 280 62 272 96Z" fill="#4f6872" fill-opacity=".28"/>
+<path d="M1425.2 90Q1424 74 1440 75.1L1496 78.9Q1512 80 1512 96L1512 140Q1512 156 1496 155.2L1446 152.8Q1430 152 1428.8 136Z" fill="url(#w)"/>
+<path d="M1532 98Q1532 82 1547.9 83.7L1590.1 88.3Q1606 90 1607.3 105.9L1610.7 146.1Q1612 162 1596 161L1548 158Q1532 157 1532 141Z" fill="url(#w)"/>
+<path d="M1432 188Q1431 172 1447 172.8L1496 175.2Q1512 176 1512 192L1512 236Q1512 252 1496 251.6L1452 250.4Q1436 250 1435 234Z" fill="url(#w)"/>
+<path d="M1532 193Q1532 177 1548 178L1597 181Q1613 182 1613.6 198L1615.4 242Q1616 258 1600 257L1548 254Q1532 253 1532 237Z" fill="url(#w)"/>
+</svg>

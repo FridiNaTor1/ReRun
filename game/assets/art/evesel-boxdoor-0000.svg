@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path fill="#3f3c44" stroke="#292733" stroke-width="1.4" stroke-linejoin="round" d="M26.26 23.39Q60 26.1 90.34 23.54L102.91 36.41Q98.68 63.34 99.21 106.52L44.27 105.47L31.78 93.41Z"/>
+  <path fill="#666470" stroke="#292733" stroke-width="1.32" stroke-linejoin="round" d="M26.06 23.4Q53.51 26.66 90.61 23.38Q86.36 52.29 86.56 92.13L31.73 93.26Z"/>
+  <path fill="#292730" d="M86.13 91.97L99.23 105.06L98.76 106.87L85.96 93.39Z M91.29 29L101.91 37.19L101.22 38.56L92.71 32.08L92.09 35.88L100.71 42.79L100.49 44.26L91.02 36.56Z M90.47 38.61L100.11 46.49L99.79 48.04L90.19 40.26Z"/>
+  <defs>
+    <path id="opening" d="M32.41 29.93Q57.11 31.31 85 29.82Q81.63 56.24 82.11 88.11L35.96 88.61Z"/>
+    <clipPath id="inside"><use href="#opening"/></clipPath>
+  </defs>
+  <g clip-path="url(#inside)">
+  <path fill="#121216" d="M31 29H86V89H32Z"/>
+  <path fill="#3f3c44" d="M31 29H86L82 41L41.58 42.08L44 88H32Z"/>
+  <path fill="#292631" d="M33.89 30L42.22 42L43.98 87L41.46 42.55Z"/>
+  <path fill="#686671" stroke="#252330" stroke-width="1.31" stroke-linejoin="round" d="M30 22H86V59L72.52 52.67L58.64 60.19L47.11 52.57L31.33 60.8Z"/>
+  <path fill="#686671" stroke="#252330" stroke-width="1.31" stroke-linejoin="round" d="M30 92H86V59L72.52 52.67L58.64 60.19L47.11 52.57L31.33 60.8Z"/>
+  </g>
+  <use href="#opening" fill="none" stroke="#26232e" stroke-width="1.41"/>
+</svg>

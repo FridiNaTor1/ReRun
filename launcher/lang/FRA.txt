@@ -1,0 +1,200 @@
+language_name		Français
+language_tag		fr
+play		JOUER
+install		INSTALLER
+game_files		FICHIERS DU JEU
+settings		PARAMÈTRES
+about		À PROPOS
+quit		QUITTER
+hint_move		Déplacer
+hint_point		Pointer
+hint_choose		Choisir
+hint_back		Retour
+hint_change		Modifier
+hint_stop		Arrêter
+hint_use_folder		Utiliser ce dossier
+hint_pages		Page
+yes		OUI
+no		NON
+on		OUI
+off		NON
+ok		OK
+back		RETOUR
+cancel		ANNULER
+stop		ARRÊTER
+bar_game		Jeu : %0
+bar_no_game		Aucun jeu installé
+starts_at_once		Départ dans %0. Appuie sur une touche pour rester ici.
+new_version		NOUVEAU : %0
+quit_while_working		Copie en cours.\nArrêter et quitter ? Tu pourras reprendre la copie plus tard.
+starting		C'EST PARTI !
+start_failed		Impossible de lancer le jeu.\n%0
+game_broke_off		Une erreur a fermé le jeu (%0).
+no_vulkan		ReRun dessine avec Vulkan, et aucune carte graphique de cet ordinateur ne le prend en charge.\nUn pilote plus récent pour la carte graphique suffit le plus souvent.
+game_missing		Le programme du jeu manque dans le dossier du lanceur. Télécharge de nouveau ReRun sur son site.
+not_complete		Termine d'abord l'installation de cette version.
+
+files_none		ReRun utilise ta propre copie du jeu.\nChoisis une image disque ou un dossier contenant tous les fichiers du disque.
+files_some		Tu peux installer plusieurs versions à la fois.
+files_recommended		Conseil : la version PlayStation 2 et les suivantes ont plus de contenu.
+files_hd_folder		DOSSIER PS3
+files_install		INSTALLER UNE VERSION
+state_ready		Prête
+state_plays		Prête et sélectionnée
+state_unfinished		Incomplète
+state_waits		Installée, jouable plus tard
+state_absent		Non installée
+plays_later		Tu peux déjà installer cette édition. Pour y jouer, il faudra une prochaine version de ReRun.
+version_xbox-usa		Xbox, États-Unis
+version_xbox-eur		Xbox, Europe
+version_gc-usa		GameCube, États-Unis
+version_gc-eur		GameCube, Europe
+version_ps2-eur		PlayStation 2, Europe
+version_ps3-usa		PlayStation 3, États-Unis
+version_ps3-eur		PlayStation 3, Europe
+content_original		Tout le contenu de la version Xbox
+content_boss_bash		L'arène Boss Bash
+content_new_weapons		Cimeterre, Javelot, Mouton explosif, Camouflage, Éclair
+content_other_edition		Les autres peuvent profiter des bonus. Pour jouer ensemble en ligne, choisissez un salon marqué d'un *.
+version_play		JOUER À CELLE-CI
+version_verify		VÉRIFIER
+version_remove		SUPPRIMER
+version_continue		REPRENDRE
+version_repair		RÉPARER
+remove_question		Supprimer %0 de cet appareil ?\nTes sauvegardes et tes paramètres seront conservés.
+installed_at		Dans %0
+
+choose_source		OÙ EST LE JEU ?
+choose_folder		QUEL DOSSIER ?
+folder_up		Dossier parent
+folder_empty		Pas de jeu ici
+folder_empty_folders		Aucun sous-dossier
+folder_closed		Impossible d'ouvrir ce dossier
+use_folder		CHOISIR CE DOSSIER
+system_chooser		VIA LE SYSTÈME
+place_home		Accueil
+place_downloads		Téléchargements
+place_computer		Ordinateur
+place_last		Dernier dossier
+
+looking_for		VOYONS VOIR
+found		TROUVÉ !
+not_found		HUM...
+looking		Recherche en cours...
+found_is		%0
+found_room		Il faut %0. Espace libre : %1.
+found_to		Destination : %0
+found_there		Version déjà installée. Réinstalle-la pour la réparer.
+source_unsupported		ReRun ne reconnaît pas cette version.\nChoisis une image disque (ISO, RVZ, BIN, DPK) ou un dossier contenant tous les fichiers du disque.
+source_incomplete		Fichier du jeu manquant : %0
+source_bad		Fichier du jeu endommagé : %0
+source_unreadable		Lecture impossible. Le disque est toujours là ?
+source_other_game		C'est un autre jeu, ou une version que ReRun ne connaît pas.\nCelles-ci marchent : PlayStation 3 (Europe, USA), PlayStation 2 (Europe), Xbox (Europe, USA), GameCube (Europe, USA).
+source_cut_short		Cette image disque est tronquée ou endommagée. Copie-la à nouveau, ou refais-en une à partir du disque.
+source_packed		Ce fichier est compressé et ReRun ne peut pas voir dedans.\nDécompresse-le d'abord. Choisis ensuite le fichier ISO, BIN ou DPK qu'il contenait.
+another		AUTRE CHOIX
+
+installing		INSTALLATION
+verifying		VÉRIFICATION
+removing		SUPPRESSION
+work_part		%0 sur %1
+work_checking		Recherche de fichiers existants
+stop_question		Arrêter maintenant ?\nLes fichiers restent en place. Tu pourras reprendre plus tard.
+done		TERMINÉ !
+install_done		Installation de %0 terminée.
+verify_done		Tous les fichiers de %0 sont en bon état.
+remove_done		Suppression de %0 terminée.
+stopped		ARRÊT
+install_stopped		Installation incomplète. Relance-la pour reprendre ici.
+verify_stopped		Vérification interrompue.
+remove_stopped		Certains fichiers sont encore là.
+went_wrong		AÏE !
+verify_damaged		Fichiers manquants ou endommagés : %0.\nPour les réparer, indique ton image disque ou ton dossier.
+no_space		Il manque %0 d'espace libre.
+unsafe_folder		Ce dossier contient d'autres fichiers. Choisis un dossier vide dans les paramètres.
+wrong_version		Le dossier contient une autre version.
+write_failed		Impossible d'écrire le fichier %0
+
+set_language		Langue
+set_language_help		Choisis la langue du lanceur et du jeu.
+set_base		Version principale
+set_auto		Automatique
+set_base_help		Xbox et GameCube utilisent les armes supplémentaires de la PS3 ou de la PS2. Choisis une version plus récente pour y jouer seule.
+set_updates		Chercher les mises à jour
+set_updates_help		À chaque démarrage. Rien ne s'installe sans ton accord.
+set_look_now		Chercher maintenant
+set_look_now_help		Cherche une nouvelle version sur le site du projet.
+set_at_once		Lancement direct du jeu
+set_at_once_help		Le lanceur attend un instant. Appuie sur une touche à ce moment-là pour rester ici.
+set_whole_screen		Plein écran
+set_whole_screen_help		En mode fenêtre, tu peux déplacer le lanceur. Alt+Entrée permet aussi de changer de mode.
+set_calm		Réduire les animations
+set_calm_help		Les pages et les panneaux restent fixes.
+set_folder		Dossier du jeu
+set_folder_help		Les prochaines versions iront ici. Les autres ne seront pas déplacées.
+set_steam		Ajouter à Steam
+set_steam_help		Retrouve ReRun dans tes jeux et profite du mode Jeu de Steam depuis ton canapé.
+set_desktop		Ajouter aux applications
+set_desktop_help		Avec une icône comme les autres applications.
+is_added		Ajouté
+steam_absent		Steam introuvable
+steam_done		ReRun apparaîtra dans Steam au prochain démarrage de Steam.
+desktop_done		ReRun figure dans tes applications.
+steam_running		Steam est ouvert et annulerait la modification.\nFerme complètement Steam (Steam, Quitter) et réessaie.
+steam_bad_file		Impossible de lire la liste des jeux non-Steam. Rien n'a changé.
+steam_cannot_write		Impossible d'enregistrer la liste des jeux non-Steam.
+desktop_cannot_write		Impossible d'enregistrer le raccourci.
+
+update		NOUVELLE VERSION
+update_looking		Recherche de mises à jour...
+update_none		Tu as la dernière version.
+update_there		ReRun %0 est là ! Tu as la version %1.
+update_now		TÉLÉCHARGER
+update_later		PLUS TARD
+update_skip		IGNORER
+update_page		VOIR LE SITE
+update_loading		CHARGEMENT %0
+update_restart		ReRun va redémarrer.
+update_done		Bienvenue dans ReRun %0. Amuse-toi bien !
+update_failed		Échec de la mise à jour. L'ancienne version est toujours là.\n%0
+update_no_info		Pas encore de nouvelle version.
+net_not_yet		ReRun n’est pas encore sorti. D’ici là, il ne cherche pas de mises à jour.
+update_not_package		Cette version compilée à la main ne se met pas à jour toute seule.
+update_by_hand		Sur Android, télécharge le nouvel APK sur le site et installe-le par-dessus celui-ci.
+update_no_package		Aucun paquet pour cet appareil dans la nouvelle version.
+update_bad_answer		Réponse invalide du site du projet.
+update_bad_package		Le paquet ne correspond pas.
+update_bad_plan		Plan de mise à jour illisible.
+update_damaged		Téléchargement endommagé. Réessaie.
+update_cannot_write_folder		Impossible d'écrire dans le dossier de ReRun : %0
+update_cannot_replace		Impossible de remplacer le fichier %0
+update_half		Les versions se mélangent. Télécharge de nouveau ReRun sur son site.
+update_still_open		ReRun est encore ouvert.
+net_unreachable		Site inaccessible. La connexion Internet fonctionne ?
+net_timeout		Le site ne répond pas.
+net_interrupted		Connexion interrompue.
+net_refused		Requête refusée (%0).
+net_too_large		Réponse trop volumineuse.
+net_cannot_write		Écriture impossible. Le disque est plein ?
+net_no_curl		La bibliothèque de téléchargement (libcurl) manque sur cet appareil.
+net_address		Adresse invalide.
+cancelled		Arrêt.
+
+about_text		ReRun est un programme gratuit créé par des fans pour jouer à Cel Damage avec les fichiers de ta propre copie.
+about_owners		Cel Damage, son nom et son logo appartiennent à leurs propriétaires respectifs, sans lien avec ReRun.
+about_version		Version %0
+about_thanks		MERCI À
+about_page		SITE WEB
+about_saves		SAUVEGARDES
+about_report		CRÉER UN RAPPORT
+broke_off_before		La dernière fois, une erreur a fermé ReRun.
+report_ask		Enregistrer un rapport ? C'est toi qui décides à qui l'envoyer.
+report_done		Le rapport est enregistré :\n%0\nIl contient les journaux, les paramètres et les derniers enregistrements avec les noms des joueurs. Aucun fichier du jeu, aucun mot de passe.
+report_share		Le partager maintenant ?
+thanks_game		a créé Cel Damage, ses voitures, ses armes, ses mondes et tout ce boucan.
+thanks_hd		a créé Cel Damage HD, d’où viennent les images des succès.
+thanks_buttons		a dessiné les boutons, touches et manettes que tu vois partout.
+thanks_letters		ont dessiné les lettres du lanceur.
+thanks_sdl		a écrit le code qui ouvre la fenêtre, lit les manettes et joue les sons.
+thanks_stb		a écrit le code qui transforme les polices en images.
+notices		LICENCES

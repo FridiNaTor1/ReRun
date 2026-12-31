@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "windows-cross",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/windows-cross",
+      "toolchainFile": "${sourceDir}/cmake/mingw.cmake",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "RelWithDebInfo", "RERUN_BUILD_TESTS": "OFF", "RERUN_REQUIRE_ONLINE": "ON"}
+    },
+    {
+      "name": "linux-release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/linux-release",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "RelWithDebInfo"}
+    },
+    {
+      "name": "linux-debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/linux-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS": "-fsanitize=address,undefined -fno-omit-frame-pointer"
+      }
+    }
+  ],
+  "buildPresets": [
+    {"name": "windows-cross", "configurePreset": "windows-cross", "jobs": 3, "targets": ["rerun", "rerun_install_cli", "rerun_launcher"]},
+    {"name": "linux-release", "configurePreset": "linux-release", "jobs": 4},
+    {"name": "linux-debug", "configurePreset": "linux-debug", "jobs": 4}
+  ],
+  "testPresets": [
+    {"name": "linux-release", "configurePreset": "linux-release", "output": {"outputOnFailure": true}},
+    {"name": "linux-debug", "configurePreset": "linux-debug", "output": {"outputOnFailure": true},
+     "environment": {"VK_LOADER_DISABLE_DYNAMIC_LIBRARY_UNLOADING": "1"}}
+  ]
+}

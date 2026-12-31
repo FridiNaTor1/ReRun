@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		MEEDOEN MET {accept}
+no_controller		GEEN CONTROLLER
+back		TERUG
+select		KIEZEN
+continue		DOORGAAN
+delete		WISSEN
+cancel		ANNULEREN
+overwrite		OVERSCHRIJVEN
+where_to_load		LADEN VANWAAR?
+which_to_load		WELK SPEL?
+load_corrupt		Kan '%s'\nin %s niet lezen.
+load_failed		Laden mislukt.
+where_to_save		WAAR OPSLAAN?
+free_blocks_many		GENOEG RUIMTE
+blocks_needed		NODIG %d
+nickname		HOE HEET JE?
+already_there		'%s' bestaat\nal in %s.
+which_icon		WELK PLAATJE\nWIL JE?
+saving		'%s' opslaan
+created		'%s' opgeslagen
+saving_settings		Opties opslaan
+saving_player		Spel van speler %d opslaan
+save_failed		Opslaan van\n'%s' mislukt.\n{accept} Doorgaan\n{back} Opnieuw
+retry		OPNIEUW
+create_failed		Aanmaken mislukt.
+where_to_delete		WAAR WISSEN?
+which_to_delete		WELK SPEL WISSEN?
+deleted		'%s' gewist
+delete_failed		Wissen van\n'%s' mislukt.
+reconnect		Sluit de controller\nweer aan en\ndruk op {start}.
+continue_prompt		Verder met {accept}
+load_existing		Spel laden
+no_storage		Geen opslagplek
+no_games		Geen spellen
+default_name		SPELER
+icon		Plaatje %d
+hard_disk		Lokale spellen
+press_start		Druk op {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Spelen
+credits		Makers
+key_space		Spatie
+key_back		<<
+key_done		Klaar
+race_locked		Win een potje Knalfestijn\nom Poortenrace te openen.
+flags_locked		Win in vier arena's bij Knalfestijn\nof Poortenrace om Vlaggenjacht\nte openen.
+select_arena		Welke arena?
+play_arena		SPELEN
+yes		Ja
+no		Nee
+accept		AKKOORD
+enable		AAN
+disable		UIT
+toggle		WISSELEN
+weapons_all		ALLES
+weapons_melee		DICHTBIJ
+weapons_range		AFSTAND
+weapons_movement		BEWEGING
+weapons_hazard		GEVAAR
+unlock_mode		Vrijspelen
+adjust_screen		Scherm instellen
+reset_settings		Opties herstellen
+help_unlock		Win wedstrijden\nom meer vrij\nte spelen!
+help_insane		%s!\nSnelle wagens,\nmeedogenloze\ntegenstanders.
+help_difficulty		Hoe snel de auto's\nzijn en hoe de\ncomputer rijdt.
+help_computers		Kies Nee voor\neen potje zonder\ncomputerspelers.
+help_weapons		Kies de wapens\ndie in de arena\nverschijnen.
+help_options		Pas de opties voor\nalle speltypen aan.
+help_progress		Bekijk wat elke\ncoureur al heeft\ngewonnen.
+help_music		Muziekvolume\n%d%%
+help_effects		Effectvolume\n%d%%
+help_voices		Stemvolume\n%d%%
+help_screen		Verplaats of\nvergroot het beeld.
+help_looks		Kies een stijl.\nNu ingesteld\n%s
+help_reset		Herstel de\nstandaardopties.
+help_look		Huidige stijl\n%s
+progress		Voortgang
+progress_where		Waar is je spel opgeslagen?
+progress_which		Welk opgeslagen spel?
+progress_character		Welk personage?
+progress_weapon		Wapen van %0\n%1
+weapon_open		vrijgespeeld
+weapon_locked		op slot
+arena_won		...dit personage heeft hier gewonnen
+arena_not_won		...dit personage heeft hier nog niet gewonnen
+arena_locked		...op slot
+film_play		%s afspelen
+film_finale		De finale van %s
+progress_trouble		Laden van spel mislukt
+of_player		%0 (speler %1)
+pad_gone		Controller losgekoppeld
+pad_again		Sluit de controller weer aan\nen druk op {start}.
+pad_weapon		Vuren
+pad_personal		Eigen wapen
+pad_taunt		Uitdagen
+pad_horn		Toeter
+pad_radar		Radar
+pad_layout		Besturing\nbekijken
+pad_pause		Pauze
+pad_view		Camera wisselen
+pad_reverse		Remmen\nAchteruit
+pad_ahead		Gas geven
+vibration		Trillen
+on		Aan
+off		Uit
+help_vibration_on		Trillen staat aan.
+help_vibration_off		Trillen staat uit.
+loading		%s laden
+loading_demo		Arena laden...
+countdown_go		Start!
+meet_cast		Maak kennis met onze helden...
+preview_flags		Vlaggenjacht!
+preview_race		Poortenrace!
+preview_take		Pak een vlag
+preview_return		Breng hem naar de cirkel
+last_one		Laatste!
+laps_to_win		Ronden voor winst
+flag_points_to_win		Punten voor winst
+laps_event		Wie het eerst %0 ronden rijdt, wint!
+help_laps		Rijd als eerste\n%0 ronden!
+flag_points_event		Breng vlaggen naar de winnaarscirkel.\nMeer vlaggen tegelijk? Extra punten!\nWie het eerst %0 punten haalt, wint!
+help_flag_points		Vlaggen naar de\nwinnaarscirkel!\nHaal %0 punten.
+stunt_smacks		Stuntklappen x2!
+slide_smacks		Driftklappen x2!
+flag_point		1 punt
+flag_points		%0 punten
+missed_gate		Poort gemist
+wrong_way		Verkeerde kant
+follow_arrow		Volg de pijl
+driver		%s!
+quick_save		Snel spel
+trademark		TM
+no_films		Geen films
+help_film		{accept} Film starten\n%s
+help_no_film		Kies een film\nen druk op {accept}.
+wins		%0%1 wint!
+smacks		%d klappen!
+wrap_up		UITSLAG
+weapon_smacks		Klappen per wapen
+smacks_of_weapon		Klappen
+go_on		doorgaan
+exit		stoppen
+replay		nog eens
+won_race		Poortenrace
+won_flags		Vlaggenjacht
+won_film		Film: %s
+# Ours: the original has no such lines
+spy_in		Aanmelden
+spy_create		Account maken
+spy_stay		Aangemeld blijven
+spy_out		Afmelden
+spy_name		Accountnaam
+spy_rule		3 tot 16 letters en cijfers, te beginnen met een letter
+spy_guest		Als gast spelen
+spy_denied		Controleer je naam en wachtwoord.
+spy_taken		Die naam is al in gebruik.
+spy_later		Probeer het later opnieuw.
+spy_version		Een andere spelversie is vereist.
+spy_failed		Verbinding met WarriorSpy mislukt.
+spy_storage		Aanmelding op dit apparaat niet opgeslagen.
+spy_password		Controleer het wachtwoord van het spel.
+spy_profile		Profiel
+spy_sync		Je voortgang kon niet worden gesynchroniseerd.
+spy_capacity		De server kan geen accounts meer aanmaken.
+spy_disabled		Online spelen is op deze server uitgeschakeld.
+spy_suspended		Dit account is geschorst.
+spy_in_use		Dit account is al online.
+spy_changed		De kamer is gewijzigd. Vernieuw de lijst.
+own_page		Account
+own_sees		Wie ziet wat ik speel
+own_friends		Vrienden
+own_everybody		Iedereen
+own_nobody		Niemand
+own_played		Speeltijd   %0 u %1 min
+spy_removed		Je kunt niet in deze kamer blijven.
+spy_timeout		De host reageerde niet op tijd.
+spy_lost		Verbinding met WarriorSpy verbroken.
+spy_edition		Deze kamer vereist dezelfde editie als die van de host.
+spy_content		Je mist spelinhoud. Kies een kamer met *.
+news_restart		De server start over %0 minuten opnieuw op
+news_restart_one		De server start over 1 minuut opnieuw op
+news_restart_now		De server start opnieuw op
+news_newer		Versie %0 is uit! Update wanneer je wilt
+news_update		Versie %0 is uit! Update binnen %1 minuten om online te blijven spelen
+news_update_one		Versie %0 is uit! Update binnen 1 minuut om online te blijven spelen
+news_update_now		Versie %0 is uit! Update om online te spelen
+update_title		Tijd voor een update!
+update_needed		Dit is versie %0. WarriorSpy heeft versie %1 nodig.
+update_how		Sluit het spel af en update het in de launcher.
+spy_restarting		De server start opnieuw op voor een update. Het spel meldt zichzelf weer aan.
+party		Groep
+party_friends		Vrienden
+party_add		Vriend toevoegen
+party_choose		Kiezen
+party_invite		Uitnodigen
+party_uninvite		Uitnodiging intrekken
+party_join		Aan de groep meedoen
+party_decline		Weigeren
+party_accept		Accepteren
+party_befriend		Als vriend toevoegen
+party_unfriend		Vriend verwijderen
+party_withdraw		Verzoek intrekken
+party_block		Blokkeren
+party_leave		Groep verlaten
+party_remove		Uit de groep zetten
+party_follow		De leider volgen
+party_offline		Offline
+party_online		Online
+party_lobby		In een lobby
+party_match		In een wedstrijd
+party_elsewhere		In een groep
+party_together		In jouw groep
+party_invited		Uitgenodigd
+party_declined		Geweigerd
+party_invites_you		Nodigt je uit
+party_asks		Wil vrienden worden
+party_waits		Nog geen antwoord
+party_leads		Leider
+party_stays		Blijft achter
+party_cannot		Kan niet meedoen
+party_invites		%0 nodigt je uit voor een groep
+party_asked		%0 heeft je verzoek ontvangen.
+party_nobody		Er is geen speler die %0 heet.
+party_many		Je vriendenlijst is vol.
+party_full		De groep is vol.
+party_over		Die groep bestaat niet meer.
+party_no		Dat is niet gelukt.
+party_removed		Je bent uit de groep gezet.
+party_places		Er is niet genoeg plek voor de hele groep.
+party_cannot_come		%0 kan niet meedoen aan dit spel.
+party_picks		%0 kiest het spel.
+party_account		Log in met een account\nom met vrienden te spelen.
+party_none		Nodig vrienden uit\nen speel samen.
+party_no_friends		Voeg vrienden toe met\nhun accountnaam.
+online_rooms		Online spelen
+online_create		Spel maken
+online_join		Meedoen
+online_unique		Elke coureur maar één keer
+online_players		Spelers
+online_ready		Klaar
+online_choose		Kies een coureur
+online_waiting		Wachten
+online_watch		Kijken
+online_skip		Overslaan
+online_chat		Chat
+online_send		Versturen
+online_password		Wachtwoord
+online_leave		Verlaten
+online_connecting		Verbinden…
+online_refresh		Vernieuwen
+online_failed		Deelnemen mislukt
+online_original		* Originele Xbox-versie zonder %0
+online_full		Vol
+online_phone		Op telefoons kunnen maximaal %0 spelers meedoen.
+online_content		Inhoud
+content_original		Originele Xbox
+content_all		PS2 en HD
+content_only		Spelers met alleen de Xbox-versie kunnen niet meedoen.
+content_held		%0 heeft alleen de Xbox-versie.
+online_sit		Speler %0: druk op {accept} om hier mee te spelen
+event		Spel
+arena		Arena
+room		Kamer
+help_tournament		Drie arena's achter\nelkaar. Alle punten\ntellen!
+help_players		Hoeveel spelers\nhier passen.
+help_unique		Geen coureur dubbel.\nAlleen tot\n10 spelers.
+help_password		Alleen wie het kent,\nkan meedoen.
+help_room		Spelers, tijd,\ninhoud en\nwachtwoord.
+help_host		Maak je eigen spel.\nAnderen vinden het\nin deze lijst.
+help_no_games		Er is nu geen\nspel open.\nMaak er een!
+help_spy_in		Gebruik het account\ndat je hebt.
+help_spy_create		Nieuw hier? Kies\neen naam en\neen wachtwoord.
+help_spy_stay		Ja: dit apparaat\nmeldt zich voortaan\nzelf aan.
+help_spy_profile		De opgeslagen game\ndie bij je account\nhoort.
+help_spy_guest		Speel zonder account.\nVrienden en voortgang\ndoen niet mee.
+help_own_sees		Wie kan zien wanneer\nje speelt, en wat.
+help_spy_out		Meld je account af\nop dit apparaat.
+needs_later		Voor %0 heb je de PS2-versie of nieuwer nodig.
+needs_overdrive		Kies de Overdrive-regels voor %0.
+team_race		Teampoortenrace
+team_smacks		Teamknalfestijn
+pickup		52 cent
+team_race_event		Het eerste team met %0 ronden wint!\nPer team racet maar één auto.
+help_team_race		Help jullie racer\nals eerste door\n%0 ronden!
+team_smacks_event		Het eerste team met %0 klappen wint!
+help_team_smacks		Het eerste team\nmet %0 klappen\nwint!
+pickup_event		Wie als eerste 52 cent heeft, wint!\nElke klap kost je munten.
+help_pickup		Verzamel als\neerste 52 cent!
+time_limit		Tijdslimiet
+time_minutes		%0 min
+time_line		Tijdslimiet: %0 min
+help_time		Na deze tijd\nwint de beste\nscore.
+help_time_flags		Na deze tijd komt\nniemand terug.\nDe laatste wint, of\nwie alle vlaggen\nheeft.
+time_wise		Een tijdslimiet\nwordt aanbevolen bij\nmeer dan %0 spelers.
+sudden_death		Sudden death!
+sudden_note		Nu komt niemand meer terug!
+still_in		Nog %0
+team		Team
+tournament		Toernooi
+tournament_won		%0 wint het toernooi!
+tournament_tie		Gelijk!
+tournament_decides		%0 beslist
+tournament_open		Iedereen kan winnen!
+discord_join		Kom op onze Discord!
+discord_open		Link openen
+discord_talk		Praat mee
+tournament_next		Volgend level
+tournament_gates		Poorten
+team_wins		Team %0 wint!
+team.1		Oranje
+team.2		Blauw
+team.3		Aambeeld
+team.4		Bom
+team.5		Schedel
+team.6		Cactus
+team.7		Bot
+team.8		Vis
+team.9		Bliksem
+team.10		Kroon
+team.11		Hart
+team.12		Spook
+team.13		Tandwiel
+team.14		Hoefijzer
+team.15		Raket
+team.16		Paddenstoel
+racer		Racer
+boss_bash		Boss Bash
+end_game		Spel afsluiten
+sound_behind		Achtergrondgeluid
+help_sound_behind		Laat het geluid aan\nals je van venster\nwisselt.
+display		Beeld
+help_display		Pas het venster\nen de beelden aan.
+automatic		Auto
+window		Venster
+window_window		In venster
+window_borderless		Randloos
+window_full		Volledig scherm
+help_window		Speel in een\nvenster of op het\nhele scherm.
+monitor		Scherm
+help_monitor		Kies je scherm\nvoor het spel.
+resolution		Resolutie
+help_resolution		Alleen met volledig\nscherm. Auto volgt\nje schermresolutie.
+aspect		Verhouding
+help_aspect		Auto vult het\nvenster. Anders\nkun je zwarte\nbalken krijgen.
+scale		Beeldschaal
+help_scale		Lager is sneller,\nmaar met minder\ndetail.
+samples		Anti-aliasing
+help_samples		Maakt kartels glad.\nLager is sneller.
+vsync		VSync
+help_vsync		Voorkomt scheuren\nin beeld. Zet uit\nvoor een snellere\nreactie.
+rate		Beeldsnelheid
+rate_display		Als scherm
+rate_unlimited		Onbeperkt
+help_rate		Beelden per\nseconde. Dat waren\ner vroeger 30.
+view		Gezichtsveld
+help_view		Hoeveel je van\nde arena ziet.\n100% is zoals\nvroeger.
+score_size		HUD-grootte
+help_score_size		Pas de grootte van\nscore en iconen aan.
+score_width		HUD-breedte
+score_edges		Randen
+help_score_width		Plaats de score en\nhet wapen op een\nbreed scherm.
+two_players		Twee spelers
+players_beside		Naast elkaar
+players_above		Boven elkaar
+help_two_players		Zo delen twee\nspelers een breed\nscherm.
+lighting		Belichting
+lighting_original		Origineel
+help_lighting		Kies het licht\nvan HD of van\nje eigen versie.
+films		Films
+films_television		Televisie
+films_plain		Eenvoudig
+help_films		Bekijk films op\neen oude tv of\nzonder.
+lettering		Letters
+lettering_new		Nieuw
+lettering_original		Origineel
+help_lettering		Kies de nieuwe\nletters of die van\nje eigen versie.
+usual_display		Beeld herstellen
+help_usual_display		Herstel alles op\ndeze pagina.
+# Controls
+controls		Besturing
+help_controls		Stel toetsenbord,\nmuis en controller\nin.
+help_avatar		Kies het plaatje\nnaast je naam.
+keys		Toetsenbord en muis
+help_keys		Wijzig de toetsen\nen muisknoppen.
+pad		Controller
+help_pad		Wijzig de knoppen\nvan je controller.
+buttons		Knopsymbolen
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Toetsenbord
+help_buttons		Auto volgt het\nlaatst gebruikte\napparaat.
+help_buttons_player		Auto toont wat\ndeze speler\nvasthoudt.
+dead_zone		Dode zone
+help_dead_zone		Hoe ver de stick\nbeweegt voor hij\nreageert. Vroeger\nwas dat 20%.
+keyboard		Toetsenbord
+keyboard_shared		Met controller 1
+keyboard_alone		Eigen speler
+help_keyboard		Bij Eigen speler\nis de eerste\ncontroller voor\nspeler 2.
+usual_controls		Besturing herstellen
+help_usual_controls		Herstel alle\nknoppen en opties\nop deze pagina.
+usual_keys		Toetsen herstellen
+usual_pad		Knoppen herstellen
+xbox_pad		Originele Xbox
+help_xbox_pad		De knoppen van de\neerste Xbox-versie.
+help_usual_places		Herstel de\nstandaardindeling.
+steer_left		Linksaf
+steer_right		Rechtsaf
+nose_up		Neus omhoog
+nose_down		Neus omlaag
+help_place		Kies en druk op\nde nieuwe toets.\nGa naar links of\nrechts voor het\nandere vak.
+help_place_pad		Kies en druk op\nde nieuwe knop.\nGa naar links of\nrechts voor het\nandere vak.
+press_key		Druk op een toets\nof muisknop.\n\n%s
+press_button		Druk op een knop\nof trigger, of\nbeweeg een stick.\n\n%s
+swapped		Gewisseld met\n%s
+left_without		Niets meer voor\n%s
+view_controls		Besturing bekijken
+help_view_controls		Bekijk je huidige\nbesturing.
+turn		Sturen
+pitch		Kantelen
+drive		Rijden
+stunt_up		Salto
+stunt_down		Sprong
+stunt_left		Naar links ontwijken
+stunt_right		Naar rechts ontwijken
+boost		Turbo
+name_right_shift		Shift R
+name_right_ctrl		Ctrl R
+name_right_alt		Alt R
+name_left_gui		Meta L
+name_right_gui		Meta R
+name_application		Menu
+name_printscreen		Print
+name_scrolllock		Scroll
+name_pause		Pauze
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Home
+name_misc1		Delen
+name_paddle1		Peddel 1
+name_paddle2		Peddel 2
+name_paddle3		Peddel 3
+name_paddle4		Peddel 4
+
+touch_size		Knopgrootte
+help_touch_size		Grootte van de\nschermknoppen.
+touch_inset		Zijmarge
+help_touch_inset		Schuif de knoppen\nweg van de zijkant.
+touch_lift		Knophoogte
+help_touch_lift		Schuif de knoppen\nomhoog vanaf de\nonderrand.
+touch_opacity		Dekking
+help_touch_opacity		Hoeveel je door\nde knoppen ziet.
+touch_left		Linkshandig
+help_touch_left		Stuur met je\nrechterduim en\nschiet met links.
+name_touchpad		Touchpad
+award_message		Prestatie!
+award_messages_on		Meldingen: aan
+award_messages_off		Meldingen: uit
+award_done		Op %0
+award_open		Nog niet
+award_hidden		Geheim
+award_hidden_text		Je ziet het zodra je het hebt.
+award_not_here		Jouw versie van het spel heeft niet wat hiervoor nodig is.
+award_other_rules		Alleen met de Overdrive-regels.
+rule_set		Regels
+overdrive_rules		Overdrive
+xbox_rules		Originele Xbox
+help_overdrive_rules		Zoals op PS2 en in HD:\nstunts en turbo,\nrondes, en punten voor\ngebrachte vlaggen.
+help_xbox_rules		Het Xbox-spel uit 2001:\ngeen stunts of turbo,\npoorten in plaats van rondes,\n4 vlaggen tegelijk wint.
+# Numbered entries in the order of CelText.txt.
+cel.7		Hier zijn de deelnemers van vandaag!
+cel.9		Mortier
+cel.10		Kromzwaard
+cel.11		Bijl
+cel.12		Honkbalknuppel
+cel.13		Granaat
+cel.14		Bokshandschoenen
+cel.15		Zijkanonnen
+cel.16		Gatlingkanon
+cel.17		Kettingzaag
+cel.18		Clusterbommen
+cel.19		Dynamietkruisboog
+cel.20		Hakselaar
+cel.21		Stofzuiger
+cel.22		Speer
+cel.23		Vriesstraal
+cel.24		Moker
+cel.25		Harpoen
+cel.26		Gevechtshelikopter
+cel.27		TNT-schaap
+cel.28		Hakmessen
+cel.29		Camouflage
+cel.30		Cirkelzaag
+cel.31		Kernmijn
+cel.32		Eigen wapen
+cel.33		Draagbaar gat
+cel.34		Raketmotor
+cel.35		Zoekraket
+cel.36		Krimpstraal
+cel.37		Tommygun
+cel.38		Veer
+cel.39		Bliksem
+cel.40		Laser
+cel.41		Alles
+cel.42		Dichtbij
+cel.43		Afstand
+cel.44		Beweging
+cel.45		Gevaar
+cel.46		Knalfestijn
+cel.47		Poortenrace
+cel.48		Vlaggenjacht
+cel.49		De eerste met %0 klappen wint!
+cel.50		Wie als eerste %0 poorten pakt, wint!
+cel.51		Breng als eerste vier vlaggen\nnaar de winnaarscirkel!
+cel.52		De eerste met\n%0 klappen wint!
+cel.53		Pak als eerste\n%0 poorten!
+cel.54		Breng als eerste\nvier vlaggen naar\nde winnaarscirkel!
+cel.55		Groentje
+cel.56		Tekenfilmheld
+cel.57		Totaal getikt
+cel.58		Nooit
+cel.59		Traag
+cel.60		Normaal
+cel.61		Snel
+cel.62		Arena: %0\n(%1)
+cel.63		Wapen: %0
+cel.64		Personage en auto:\n%0
+cel.65		Gefeliciteerd!
+cel.66		Dit heb je vrijgespeeld!
+cel.67		Beginnen
+cel.68		Introfilms
+cel.69		Laden...
+cel.70		Spel starten
+cel.71		Meedoen
+cel.72		Snel spel
+cel.73		Maken/laden
+cel.74		Speler
+cel.75		Moeilijkheid
+cel.76		Doorgaan
+cel.77		Wachten op %0...
+cel.78		Pas de grootte aan\ntot je beide Violets\nkunt zien.\nSchaal %.2f
+cel.79		Verplaats het beeld\ntot je beide Violets\nkunt zien.\nx=%d, y=%d
+cel.80		Dit speltype zit nog op slot.
+cel.81		Kies een speltype
+cel.82		Deze arena zit nog op slot.
+cel.83		Voer je naam in
+cel.84		Kies een opgeslagen spel
+cel.85		Kies een bijnaam of\nverzin er zelf een.
+cel.86		Bijnamen
+cel.87		Nieuwe naam
+cel.88		Kies een plaatje\nvoor je spel.
+cel.89		Geen spellen
+cel.90		Opslag
+cel.91		OK
+cel.92		Maken
+cel.93		Nieuw spel
+cel.94		Wissen
+cel.95		Spel wissen
+cel.96		'%0' voorgoed\nwissen?
+cel.97		aan
+cel.98		uit
+cel.99		Alles aan
+cel.100		Alles uit
+cel.101		Dichtbij aan
+cel.102		Dichtbij uit
+cel.103		Afstand aan
+cel.104		Afstand uit
+cel.105		Beweging aan
+cel.106		Beweging uit
+cel.107		op slot
+cel.108		Doorgaan
+cel.109		Herstarten
+cel.110		Herstarten?
+cel.111		Opties
+cel.112		Spelopties
+cel.113		Standaardwaarden
+cel.114		Zo speel je niets\nvrij. Zet Vrijspelen\nop Ja om nieuwe\ndingen te winnen.
+cel.115		Beeld schalen
+cel.116		Beeld verplaatsen
+cel.117		Stoppen
+cel.118		Stoppen?
+cel.119		PAUZE
+cel.120		Ja
+cel.121		Nee
+cel.122		Radar tonen
+cel.123		Tekst tonen
+cel.124		Stemmen aan
+cel.125		Klappen tonen
+cel.126		Vlaggen erbij
+cel.127		Muziek
+cel.128		Effecten
+cel.129		Stemmen
+cel.130		Wapens
+cel.131		Hoofdmenu
+cel.132		Computerauto's
+cel.133		Poorten voor winst
+cel.134		Klappen voor winst
+cel.135		Het Wollige Westen
+cel.136		Doodsvallei
+cel.137		Tafelbergterreur
+cel.138		Moerasmeppers
+cel.139		Tempel van Boem
+cel.140		Sukkel en de vulkaan
+cel.141		Monsterbal
+cel.142		Kasteel van de graaf
+cel.143		Boheemse framboos
+cel.144		Kletskous 5
+cel.145		Maangestoord
+cel.146		Vallende sterren
+cel.147		Woestijn
+cel.148		Oerwoud
+cel.149		Transsylvanië
+cel.150		Heelal
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Vuilbek
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Graaf Earl
+cel.160		Brein Brian
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Vuilbek
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		Vanavond om 8
+cel.172		In de schijnwerpers
+cel.173		Een flinke kluif
+cel.174		Je bent ontslagen!
+cel.175		555-DOMX
+cel.176		Kip zonder kop
+cel.177		Zogar aan de lijn!
+cel.178		M.E.A.T.
+cel.179		Grote stiefbroer
+cel.180		Bliksemkok
+cel.181		Trix' boomhut
+cel.182		Graven met jou
+cel.183		Gewoon Bruce
+cel.184		Beeldstijlen
+cel.185		Stijl: %0
+cel.186		Plastic
+cel.187		Potloodschets
+cel.188		Zwart-wit-tv
+cel.189		Krijtbord
+cel.190		Strip (standaard)
+cel.191		Voortgang
+language		Taal
+help_language		Kies de taal van\nde menu's.
+language_system		Systeem
+language_name		Nederlands
+# Stunts and achievements
+tip.598		Tip: %0
+tip.600		Stunten loont! Met %0 kun je ontwijken, salto's maken en springen.
+tip.601		Raak je iemand tijdens een stunt of drift? Dubbele punten!
+tip.602		Vul je turbometer met salto's en levensenergie. Gebruik %0 voor turbo.
+tip.603		Bij het ontwijken krijg je minder schade.
+tip.604		Spring over valluiken en hobbels die je de lucht in slingeren.
+tip.605		Combineer Violets mortier met een salto voor een raketsprong en dubbele punten!
+tip.606		Rijd hard, trap op de rem en stuur scherp in om te driften.
+tip.607		Tip van de prof! Maak een salto zodra je een heuveltje op rijdt en je vliegt de wolken in!
+tip.613		Combineer turbo en salto's om geheime plekken te bereiken of je vijanden af te schudden.
+tip.614		Gebruik %0 om je in de lucht te draaien.
+tip.623		Dynamiet op je auto? Ontwijk vlak voor de knal om de ergste schade te voorkomen.
+tip.624		Iemand geraakt met de dynamietkruisboog? Ontwijk om dubbel te scoren!
+tip.628		Kasteel van de graaf? Spring over de slotgracht. Dat gaat sneller dan via de brug!
+tip.635		Je turbometer staat rechtsonder in beeld.
+action.right_stick		Rechterstick
+action.forward_stunt		Voorwaartse stunt
+action.stunt		Stunt
+action.do_stunts		Stunt erop los!
+action.powerslide		Drift
+achievements		Prestaties
+help_achievements		Bekijk je\nprestaties.
+achievement.0.name		Tekenfilmster
+achievement.0.detail		Win in elke arena bij elk speltype
+achievement.1.name		Nieuw talent
+achievement.1.detail		Win in een arena naar keuze
+achievement.2.name		Mepkampioen
+achievement.2.detail		Win in elke arena bij Knalfestijn
+achievement.3.name		Snelheidsduivel
+achievement.3.detail		Win in elke arena bij Poortenrace
+achievement.4.name		Verzamelaar
+achievement.4.detail		Win in elke arena bij Vlaggenjacht
+achievement.5.name		Slotstuk
+achievement.5.detail		Win 12 verschillende wedstrijden met hetzelfde personage
+achievement.6.name		De baas
+achievement.6.detail		Word eerste in elke woestijnarena bij Knalfestijn, Poortenrace en Vlaggenjacht
+achievement.7.name		Dwarsligger
+achievement.7.detail		Rem en drift bij Knalfestijn en raak zo een tegenstander voor dubbele klappen
+achievement.8.name		Over de kop
+achievement.8.detail		Verdien 10 turbo's in één wedstrijd met voorwaartse salto's
+achievement.9.name		Net mis
+achievement.9.detail		Ontwijk 10 keer opzij in één wedstrijd
+achievement.10.name		Stoomwals
+achievement.10.detail		Plet bij één Poortenrace 3 verschillende tegenstanders door zijwaarts tegen ze aan te duiken
+achievement.11.name		Geen favorieten
+achievement.11.detail		Win Knalfestijn en scoor met minstens 10 verschillende wapens
+achievement.12.name		Purist
+achievement.12.detail		Win Knalfestijn met alleen het lievelingswapen van je personage
+achievement.13.name		Nitro
+achievement.13.detail		Win een Poortenrace waarin je 20 keer de turbo hebt gebruikt
+achievement.14.name		Hamsteraar
+achievement.14.detail		Win Vlaggenjacht en lever minstens twee keer 3 of meer vlaggen tegelijk in
+achievement.15.name		Slimme coyote
+achievement.15.detail		Schiet in Doodsvallei met je basiswapen op de schietschijf om het gewicht van 100 ton op een rivaal te laten vallen
+no_vulkan		ReRun tekent met Vulkan, en geen grafische kaart in deze computer ondersteunt dat.\nMeestal helpt een nieuwer stuurprogramma voor de grafische kaart.
+stopped		ReRun moest stoppen:\n%0
+stopped_files		Een bestand van het spel ontbreekt of is beschadigd:\n%0\nMeestal helpt het om het spel opnieuw te installeren in de launcher.

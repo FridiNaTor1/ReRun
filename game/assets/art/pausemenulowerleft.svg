@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 64">
+  <defs>
+    <g id="bolt">
+      <ellipse rx="2.65" ry="2.5" fill="#383840"/>
+      <ellipse cx="-.31" cy="-.14" rx="1.6" ry="1.42" fill="#827989"/>
+      <ellipse cx="-.73" cy="-.8" rx=".67" ry=".42" fill="#aea7b4"/>
+    </g>
+  </defs>
+  <path fill="#57555d" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M1.12 -1H28.41L28.18 52.04L1.72 51Z"/>
+  <path fill="#807989" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M1.29 -1H9.22L9.72 43.41L1.66 41.91Z M20.36 -1H28.41L28.29 42.11L20.74 42.62Z"/>
+  <path fill="#3d3a44" d="M1.41 3.21L9.51 4.12V5.27L1.52 4.41Z M20.34 20.76L28.49 20.31L28.47 21.62L20.45 22.14Z"/>
+  <use href="#bolt" x="5.93" y="8.86"/>
+  <use href="#bolt" x="24.37" y="16.21"/>
+  <use href="#bolt" x="5.21" y="24.21"/>
+  <path fill="#56535c" stroke="#393841" stroke-width="1.2" d="M16 33.86H33V61.97H16Z"/>
+  <path fill="#807988" d="M26 34.57H33V40H26Z M26 55H33V60.77H26Z"/>
+  <g transform="translate(0 32)">
+  <g id="cap">
+  <path fill="#54515c" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M.47 9.66L10.11 .61L22.74 1.16L31.42 11.58L31.53 23.22L22.31 31.56L10.34 31.51L.62 21.81Z"/>
+  <path fill="#807989" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M.51 9.31L9.88 .66L22.54 .85L28.74 9.38L28.64 20.03L20.93 27.13L9.62 26.54L.61 18.57Z"/>
+  <path fill="#58535f" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M7.03 10.42L11.02 6.32L17.84 6.16L21.96 10.47L21.41 16.18L17.65 20.11L10.92 19.75L6.62 15.89Z"/>
+  <path fill="#807989" d="M8.03 11.41L11.34 8.01L17.34 8.03L20.97 11.26L20.58 15.82L17.29 19.06L11.35 18.76L7.84 15.52Z"/>
+  </g>
+  </g>
+</svg>

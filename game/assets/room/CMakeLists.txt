@@ -1,0 +1,11 @@
+# The television and the room around it (view/television.cpp). Each drawing's viewBox is in points of its place there.
+set(room "")
+foreach(name aerial armchair cactus clock lamp lamplight picture1 picture2 rug sideboard skirting tv-case tv-frame tv-glass tv-knob1 tv-knob2 tv-speaker tv-wood wall window)
+  set(file "${CMAKE_CURRENT_SOURCE_DIR}/${name}.svg")
+  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${file}")
+  file(READ "${file}" svg)
+  string(REPLACE "\n" "\n)svg\"\nR\"svg(" svg "${svg}")
+  string(APPEND room "    {\"${name}\", R\"svg(${svg})svg\"},\n")
+endforeach()
+file(CONFIGURE OUTPUT "${CMAKE_CURRENT_BINARY_DIR}/room.inc" CONTENT "@room@" @ONLY)
+target_include_directories(rerun_view PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")

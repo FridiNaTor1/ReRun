@@ -1,0 +1,43 @@
+// Made by launcher/CMakeLists.txt from the files in launcher/assets and launcher/lang
+#include "assets.h"
+
+#if defined(__APPLE__)
+#define SECTION ".const_data\n"
+#define PREFIX "_"
+#define BACK ".text\n"
+#elif defined(_WIN32)
+#define SECTION ".section .rdata,\"dr\"\n"
+#define PREFIX ""
+#define BACK ".text\n"
+#else
+#define SECTION ".pushsection .rodata\n"
+#define PREFIX ""
+#define BACK ".popsection\n"
+#endif
+#define ASSET(name, file) \
+    __asm__(SECTION ".balign 16\n.globl " PREFIX #name "\n" PREFIX #name ":\n.incbin \"" file "\"\n.globl " PREFIX #name "_end\n" PREFIX #name "_end:\n.byte 0\n" BACK); \
+    extern "C" const uint8_t name[], name##_end[];
+
+@asset_code@
+namespace rerun::ui {
+namespace {
+struct Asset {
+    std::string_view name;
+    const uint8_t *begin, *end;
+};
+const Asset kAssets[] = {
+@asset_list@};
+}  // namespace
+
+std::span<const uint8_t> asset(std::string_view name) {
+    for (const Asset& a : kAssets)
+        if (a.name == name) return {a.begin, a.end};
+    return {};
+}
+std::vector<std::string_view> assetNames() {
+    std::vector<std::string_view> out;
+    for (const Asset& a : kAssets) out.push_back(a.name);
+    return out;
+}
+
+}  // namespace rerun::ui

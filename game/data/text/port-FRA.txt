@@ -1,0 +1,738 @@
+# UTF-8. Key, source, text. Separate with tabs. Use \n for line breaks.
+# Keep {accept}, {back}, {start} and {again} for the button pictures.
+# Source addresses refer to Xbox USA. Only the key is used for translation.
+join_prompt		{accept} POUR JOUER
+no_controller		PAS DE MANETTE
+back		RET.
+select		CHOIX
+continue		Contin.
+delete		Suppr.
+cancel		ANNUL.
+overwrite		Ecrasemt
+where_to_load		Choix périph. de chargement
+which_to_load		A CHARGER
+load_corrupt		Lecture impossible\nde '%s' dans %s.
+load_failed		Échec du\nchargement.
+where_to_save		OÙ SAUVEGARDER ?
+free_blocks_many		ESPACE SUFFISANT
+blocks_needed		ESPACE REQUIS %d
+nickname		CHOISIR UN SURNOM OU\nUN NOUVEAU NOM :
+already_there		'%s' existe déjà\ndans %s.
+which_icon		CHOISISSEZ UN ICONE :
+saving		Sauvegarde de '%s'
+created		'%s' sauvegardé
+saving_settings		Sauvegarde des options
+saving_player		Sauvegarde du joueur %d
+save_failed		Échec de la sauvegarde\nde '%s'.\n{accept} Continuer\n{back} Réessayer
+retry		RÉESSAYER
+create_failed		Création de la\nsauvegarde impossible.
+where_to_delete		OÙ SUPPRIMER ?
+which_to_delete		Choix partie à supprimer:
+deleted		'%s' supprimé
+delete_failed		Suppression de '%s'\nimpossible.
+reconnect		Rebranchez la\nmanette et\nappuyez sur {start}.
+continue_prompt		{accept} pour continuer
+load_existing		CHARG.FICHIER
+no_storage		Aucun emplacement
+no_games		Pas jeux
+default_name		JOUEUR
+icon		Image %d
+hard_disk		Sauvegardes locales
+press_start		Appuyez sur {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		JOUER
+credits		CREDITS
+key_space		Espace
+key_back		<<
+key_done		Fin
+race_locked		Gagnez une arène en Combat\npour débloquer la Course.
+flags_locked		Gagnez quatre arènes en Combat ou\nen Course pour débloquer Rally drapeau.
+select_arena		Choix Arène
+play_arena		JOUER
+yes		OUI
+no		NON
+accept		CONFIR
+enable		ACTIV.
+disable		DESACT.
+toggle		PASSER
+weapons_all		TOUT
+weapons_melee		MELEE
+weapons_range		DIST.
+weapons_movement		MOUV-\nMENT
+weapons_hazard		PIEGE
+unlock_mode		Mode Déblocage
+adjust_screen		Centrer écran
+reset_settings		REINITIALISER REGLAGES
+help_unlock		Gagnez pour\ndébloquer des\nnouveautés !
+help_insane		Vous avez sélectionné\nle mode\n%0.\nLes voitures sont\ntrès rapides et\nles IA agressives.
+help_difficulty		Le niv. de difficulté\ninflue sur la vitesse\net l'IA ennemies.
+help_computers		Réglez IA sur Non\npour jouer contre des\njoueurs seulement.
+help_weapons		Pour choisir les armes\ndisponibles durant la\npartie.
+help_options		Options pour\ntous les modes.
+help_progress		Consultez les\nvictoires de\nchaque pilote.
+help_music		Régler volume\nmusique. Volume\nactuel: %0%%
+help_effects		Régler effets\nsonores. Volume\nactuel: %0%%
+help_voices		Régler volume voix.\nVolume actuel: %0%%
+help_screen		Réglez la taille\net la position\nde l'image.
+help_looks		Choisissez un style.\nStyle actuel\n%s
+help_reset		Sélectionner\npour réinitialiser\ntoutes les options.
+help_look		Style actuel\n%s
+progress		Voir progres.
+progress_where		Choix périph. de chargement
+progress_which		Choix sauvegarde à afficher
+progress_character		Choix du perso. à afficher
+progress_weapon		Arme de %0 (%1)
+weapon_open		débloquée
+weapon_locked		bloqué
+arena_won		...gagnées avec ce perso.
+arena_not_won		...pas encore obtenu avec ce perso
+arena_locked		...bloqué
+film_play		Voir %s
+film_finale		Fin de %0
+progress_trouble		Erreur au chargement
+of_player		%0 - %1P
+pad_gone		Plus de manette
+pad_again		Rebranchez la manette\net appuyez sur {start}.
+pad_weapon		Tirer
+pad_personal		Arme spéciale
+pad_taunt		Provc
+pad_horn		Klax
+pad_radar		Radar
+pad_layout		Config.\nmanette
+pad_pause		Pause
+pad_view		Changer de vue
+pad_reverse		Tête à\nqueue
+pad_ahead		Accélérer
+vibration		Vibration
+on		OK
+off		NON
+help_vibration_on		Vibrations activées.
+help_vibration_off		Vibrations\ndésactivées.
+loading		Charg. de %0
+loading_demo		Chargement de l'arène...
+countdown_go		Go!
+meet_cast		Nos courageux héros
+preview_flags		Rallye drapeaux!
+preview_race		Portes
+preview_take		Récupère un drapeau
+preview_return		Amène-le au cercle
+last_one		Fin!
+laps_to_win		Nombre de tours
+flag_points_to_win		Points pour gagner
+laps_event		Soyez le premier à effectuer\n%0 tours pour gagner.
+help_laps		Effectuez\n%0 tours\nen premier.
+flag_points_event		Amenez les drapeaux au cercle.\nPlus tu en rapportes à la fois, plus tu marques !\nLe premier à %0 points gagne !
+help_flag_points		Ramenez les drapeaux\nau cercle. Marquez\n%0 points pour gagner.
+stunt_smacks		Cascade X2!
+slide_smacks		Dérapage X2!
+flag_point		1 point
+flag_points		%0 points
+missed_gate		Porte manquée
+wrong_way		Mauvaise direction
+follow_arrow		Suis la flèche
+driver		%s !
+quick_save		Partie rapide
+trademark		TM
+no_films		Aucun film
+help_film		{accept} Voir le film\n%s
+help_no_film		Choisissez un film\net appuyez sur {accept}.
+wins		%0%1 a gagné!
+smacks		%0 crash!
+wrap_up		FERMER
+weapon_smacks		Tir réussi
+smacks_of_weapon		Crash
+go_on		Contin.
+exit		sortir
+replay		ralenti
+won_race		Course
+won_flags		Rally drapeau
+won_film		Film: %0
+# Ours: the original has no such lines
+spy_in		Se connecter
+spy_create		Créer un compte
+spy_stay		Rester connecté
+spy_out		Se déconnecter
+spy_name		Nom du compte
+spy_rule		3 à 16 lettres et chiffres, en commençant par une lettre
+spy_guest		Jouer en invité
+spy_denied		Vérifie ton nom et ton mot de passe.
+spy_taken		Ce nom est pris.
+spy_later		Réessaie plus tard.
+spy_version		Une autre version du jeu est requise.
+spy_failed		Connexion à WarriorSpy impossible.
+spy_storage		Connexion non enregistrée sur cet appareil.
+spy_password		Vérifie le mot de passe de la partie.
+spy_profile		Profil
+spy_sync		Synchronisation de la progression impossible.
+spy_capacity		Le serveur ne peut plus créer de comptes.
+spy_disabled		Le jeu en ligne est désactivé sur ce serveur.
+spy_suspended		Ce compte est suspendu.
+spy_in_use		Ce compte est déjà connecté.
+spy_changed		Le salon a changé. Actualise la liste.
+own_page		Compte
+own_sees		Qui voit mes parties
+own_friends		Mes amis
+own_everybody		Tout le monde
+own_nobody		Personne
+own_played		Temps de jeu   %0 h %1 min
+spy_removed		Tu ne peux pas rester dans ce salon.
+spy_timeout		L’hôte n’a pas répondu à temps.
+spy_lost		Connexion à WarriorSpy perdue.
+spy_edition		Ce salon exige la même édition que celle de l’hôte.
+spy_content		Il te manque du contenu. Choisis un salon avec *.
+news_restart		Le serveur redémarre dans %0 minutes
+news_restart_one		Le serveur redémarre dans 1 minute
+news_restart_now		Le serveur redémarre
+news_newer		La version %0 est sortie ! Mets à jour quand tu veux
+news_update		La version %0 est sortie ! Mets à jour d’ici %1 minutes pour continuer à jouer en ligne
+news_update_one		La version %0 est sortie ! Mets à jour d’ici 1 minute pour continuer à jouer en ligne
+news_update_now		La version %0 est sortie ! Mets à jour pour jouer en ligne
+update_title		Mise à jour !
+update_needed		Ceci est la version %0. WarriorSpy demande la version %1.
+update_how		Quitte le jeu et mets-le à jour dans le lanceur.
+spy_restarting		Le serveur redémarre pour une mise à jour. Le jeu se reconnecte tout seul.
+party		Groupe
+party_friends		Amis
+party_add		Ajouter un ami
+party_choose		Choisir
+party_invite		Inviter
+party_uninvite		Annuler l’invitation
+party_join		Rejoindre le groupe
+party_decline		Refuser
+party_accept		Accepter
+party_befriend		Ajouter aux amis
+party_unfriend		Retirer des amis
+party_withdraw		Annuler la demande
+party_block		Bloquer
+party_leave		Quitter le groupe
+party_remove		Exclure du groupe
+party_follow		Suivre le chef
+party_offline		Hors ligne
+party_online		En ligne
+party_lobby		Dans un salon
+party_match		En match
+party_elsewhere		Dans un groupe
+party_together		Dans ton groupe
+party_invited		Invité
+party_declined		Refusé
+party_invites_you		T’invite
+party_asks		Veut être ton ami
+party_waits		Pas encore de réponse
+party_leads		Chef
+party_stays		Reste en arrière
+party_cannot		Ne peut pas venir
+party_invites		%0 t’invite dans un groupe
+party_asked		%0 a reçu ta demande d’ami.
+party_nobody		Aucun joueur ne s’appelle %0.
+party_many		Ta liste d’amis est pleine.
+party_full		Le groupe est complet.
+party_over		Ce groupe n’existe plus.
+party_no		Ça n’a pas marché.
+party_removed		Tu as été exclu du groupe.
+party_places		Il n’y a pas assez de places pour tout le groupe.
+party_cannot_come		%0 ne peut pas rejoindre cette partie.
+party_picks		%0 choisit la partie.
+party_account		Connecte-toi avec un compte\npour jouer entre amis.
+party_none		Invite des amis\net jouez ensemble.
+party_no_friends		Ajoute des amis\navec leur nom de compte.
+online_rooms		Parties en ligne
+online_create		Créer une partie
+online_join		Rejoindre
+online_unique		Pilotes différents
+online_players		Joueurs
+online_ready		Prêt
+online_choose		Choisir un pilote
+online_waiting		En attente
+online_watch		Regarder
+online_skip		Passer
+online_chat		Discussion
+online_send		Envoyer
+online_password		Mot de passe
+online_leave		Quitter
+online_connecting		Connexion…
+online_refresh		Actualiser
+online_failed		Connexion impossible
+online_original		* Jeu Xbox original sans %0
+online_full		Complet
+online_phone		Sur téléphone, la limite est de %0 joueurs.
+online_content		Contenu
+content_original		Xbox d'origine
+content_all		PS2 et HD
+content_only		Ceux qui n'ont que la version Xbox ne peuvent pas jouer.
+content_held		%0 n'a que la version Xbox.
+online_sit		Joueur %0 : appuie sur {accept} pour jouer ici
+event		Épreuve
+arena		Arène
+room		Salon
+help_tournament		Trois arènes de\nsuite. Tous les\npoints comptent !
+help_players		Nombre de places\ndans ce salon.
+help_unique		Jamais deux fois\nle même pilote.\n10 joueurs maximum.
+help_password		Il faut le connaître\npour rejoindre.
+help_room		Joueurs, temps,\ncontenu et\nmot de passe.
+help_host		Crée ta partie.\nLes autres la verront\ndans cette liste.
+help_no_games		Aucune partie\nouverte pour\nl'instant. Crée-en une !
+help_spy_in		Utilise le compte\nque tu as déjà.
+help_spy_create		Tu débutes ? Choisis\nun nom et un\nmot de passe.
+help_spy_stay		Oui : cet appareil\nse connecte tout seul\ndésormais.
+help_spy_profile		La sauvegarde liée\nà ton compte.
+help_spy_guest		Joue sans compte,\nsans amis ni\nprogression.
+help_own_sees		Qui peut voir quand\ntu joues, et à quoi.
+help_spy_out		Déconnecte ton compte\nsur cet appareil.
+needs_later		%0 nécessite la version PS2 ou une version plus récente.
+needs_overdrive		Choisis les règles Overdrive pour %0.
+team_race		Portes en équipe
+team_smacks		Cabossage en équipe
+pickup		52 cents
+team_race_event		La première équipe à finir\n%0 tours gagne ! Une seule\nvoiture par équipe court.
+help_team_race		Aidez votre pilote\nà finir %0 tours\nen premier !
+team_smacks_event		La première équipe à %0 crashs gagne !
+help_team_smacks		La première équipe\nà %0 crashs gagne !
+pickup_event		Le premier à ramasser 52 cents gagne !\nChaque coup vous coûte des pièces.
+help_pickup		Ramassez 52 cents\nen premier !
+time_limit		Limite de temps
+time_minutes		%0 min
+time_line		Limite de temps : %0 min
+help_time		Après ce temps,\nle meilleur score\ngagne.
+help_time_flags		Après ce temps,\npersonne ne revient.\nLe dernier gagne, ou\ncelui qui a tous\nles drapeaux.
+time_wise		Une limite de temps\nest conseillée à\nplus de %0 joueurs.
+sudden_death		Mort subite !
+sudden_note		Plus personne ne revient !
+still_in		Encore %0
+team		Équipe
+tournament		Tournoi
+tournament_won		%0 gagne le tournoi !
+tournament_tie		Égalité !
+tournament_decides		%0 décide
+tournament_open		Tout le monde peut gagner !
+discord_join		Rejoins notre Discord !
+discord_open		Ouvrir le lien
+discord_talk		Viens discuter avec nous
+tournament_next		Niveau suivant
+tournament_gates		Portes
+team_wins		L'équipe %0 gagne !
+team.1		Orange
+team.2		Bleu
+team.3		Enclumes
+team.4		Bombes
+team.5		Crânes
+team.6		Cactus
+team.7		Os
+team.8		Poissons
+team.9		Éclairs
+team.10		Couronnes
+team.11		Cœurs
+team.12		Fantômes
+team.13		Engrenages
+team.14		Fers à cheval
+team.15		Fusées
+team.16		Champignons
+racer		Pilote
+boss_bash		Boss Bash
+end_game		Quitter le jeu
+sound_behind		Son en arrière-plan
+help_sound_behind		Garder le son en\nchangeant de\nfenêtre.
+display		Affichage
+help_display		Réglez la fenêtre\net les graphismes.
+automatic		Auto
+window		Fenêtre
+window_window		Fenêtré
+window_borderless		Sans bordure
+window_full		Plein écran
+help_window		Jouez en fenêtre\nou en plein écran.
+monitor		Écran
+help_monitor		Choisissez l'écran\nde jeu.
+resolution		Résolution
+help_resolution		En plein écran,\nAuto utilise la\nrésolution de\nl'écran.
+aspect		Format
+help_aspect		Auto remplit la\nfenêtre. Sinon,\ndes bandes noires\npeuvent apparaître.
+scale		Échelle de rendu
+help_scale		Baissez l'échelle\npour gagner en\nvitesse au prix\ndes détails.
+samples		Anticrénelage
+help_samples		Lisse les contours.\nDiminuez pour plus\nde fluidité.
+vsync		Synchro verticale
+help_vsync		Évite les déchirures\nde l'image. Désactivez\npour plus de\nréactivité.
+rate		Images par seconde
+rate_display		Comme l'écran
+rate_unlimited		Sans limite
+help_rate		Images par seconde.\nLe jeu d'origine\nen affichait 30.
+view		Champ de vision
+help_view		Part de l'arène\nvisible à l'écran.\n100% comme à\nl'origine.
+score_size		Taille de l'interface
+help_score_size		Taille du score,\nde l'arme et des\nportraits.
+score_width		Largeur de l'interface
+score_edges		Bords
+help_score_width		Placez le score\net l'arme sur un\nécran large.
+two_players		Deux joueurs
+players_beside		Côte à côte
+players_above		L'un sur l'autre
+help_two_players		Partage d'un écran\nlarge entre deux\njoueurs.
+lighting		Éclairage
+lighting_original		D’origine
+help_lighting		Éclairage HD ou\ncelui de votre\nversion.
+films		Films
+films_television		Télévision
+films_plain		Simple
+help_films		Films dans une\nvieille télé ou\nsans elle.
+lettering		Lettrage
+lettering_new		Nouveau
+lettering_original		D’origine
+help_lettering		Nouveau lettrage\nou celui de votre\nversion.
+usual_display		Réinitialiser l'affichage
+help_usual_display		Rétablissez les\nréglages d'affichage\npar défaut.
+# Controls
+controls		Commandes
+help_controls		Réglez clavier,\nsouris et manette.
+help_avatar		Choisissez l'image\nà côté de votre\nnom.
+keys		Clavier et souris
+help_keys		Modifiez les\ntouches du clavier\net de la souris.
+pad		Manette
+help_pad		Modifiez les\ntouches de la\nmanette.
+buttons		Icônes des touches
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Clavier
+help_buttons		Auto suit le\ndernier appareil\nutilisé.
+help_buttons_player		Auto montre la\nmanette de ce\njoueur.
+dead_zone		Zone morte
+help_dead_zone		Course du stick\navant réaction.\nRéglage initial\nde 20%.
+keyboard		Clavier
+keyboard_shared		Avec manette 1
+keyboard_alone		Joueur à part
+help_keyboard		Joueur à part :\nla manette 1 va\nau joueur 2.
+usual_controls		Commandes par défaut
+help_usual_controls		Rétablissez les\ncommandes et\nréglages de\ncette page.
+usual_keys		Touches par défaut
+usual_pad		Manette par défaut
+xbox_pad		Xbox d'origine
+help_xbox_pad		Les boutons de la\npremière version Xbox.
+help_usual_places		Rétablissez les\ntouches d'origine.
+steer_left		Tourner à gauche
+steer_right		Tourner à droite
+nose_up		Lever le nez
+nose_down		Baisser le nez
+help_place		Validez, puis\nappuyez sur la\ntouche. Changez\nde case à gauche\nou à droite.
+help_place_pad		Validez, puis\nappuyez sur la\ntouche. Changez\nde case à gauche\nou à droite.
+press_key		Appuyez sur une\ntouche du clavier\nou de la souris.\n\n%s
+press_button		Appuyez sur une\ntouche, une\ngâchette ou\nbougez un stick.\n\n%s
+swapped		Échange avec\n%s
+left_without		Aucune touche\npour %s
+view_controls		Voir les commandes
+help_view_controls		Affichez les\ncommandes\nactuelles.
+turn		Tourner
+pitch		Inclinaison
+drive		Conduire
+stunt_up		Saut périlleux
+stunt_down		Saut
+stunt_left		Esquiver à gauche
+stunt_right		Esquiver à droite
+boost		Bonus
+name_right_shift		Maj D
+name_right_ctrl		Ctrl D
+name_right_alt		Alt Gr
+name_left_gui		Méta G
+name_right_gui		Méta D
+name_application		Menu
+name_printscreen		Impr
+name_scrolllock		Défil
+name_pause		Pause
+name_numlock		Verr Num
+name_keypad_enter		Num Entr
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Accueil
+name_misc1		Partage
+name_paddle1		Palette 1
+name_paddle2		Palette 2
+name_paddle3		Palette 3
+name_paddle4		Palette 4
+
+touch_size		Taille des touches
+help_touch_size		Taille des touches\ntactiles.
+touch_inset		Marge latérale
+help_touch_inset		Éloigne les touches\ndes bords de l’écran.
+touch_lift		Hauteur des touches
+help_touch_lift		Remonte les touches\ndepuis le bas\nde l’écran.
+touch_opacity		Opacité
+help_touch_opacity		Ce que tu vois à\ntravers les touches.
+touch_left		Gaucher
+help_touch_left		Dirige avec le\npouce droit et tire\navec le gauche.
+name_touchpad		Pavé tactile
+award_message		Succès !
+award_messages_on		Messages : oui
+award_messages_off		Messages : non
+award_done		Le %0
+award_open		Pas encore
+award_hidden		Secret
+award_hidden_text		Tu le verras quand tu l’auras débloqué.
+award_not_here		Ta version du jeu n'a pas ce qu'il faut pour cela.
+award_other_rules		Seulement avec les règles Overdrive.
+rule_set		Règles
+overdrive_rules		Overdrive
+xbox_rules		Xbox d'origine
+help_overdrive_rules		Comme sur PS2 et en HD :\nacrobaties et turbos,\ntours, et des points pour\nles drapeaux rapportés.
+help_xbox_rules		Le jeu Xbox de 2001 :\nni acrobaties ni turbos,\ndes portes au lieu de tours,\n4 drapeaux à la fois gagnent.
+# Numbered entries in the order of CelText.txt.
+cel.7		Nos courageux héros
+cel.9		Mortier
+cel.10		Cimeterre
+cel.11		Hache
+cel.12		Batte de baseball
+cel.13		Grenade
+cel.14		Gants de boxe
+cel.15		Canons latéraux
+cel.16		Mitrailleuse
+cel.17		Tronçonneuse
+cel.18		Grenade à fragmentation
+cel.19		Arbalète explosive
+cel.20		Rabot
+cel.21		Aspirateur
+cel.22		Javelot
+cel.23		Rayon de glace
+cel.24		Massue
+cel.25		Harpon
+cel.26		Hélicoptère
+cel.27		Mouton explosif
+cel.28		Couperet
+cel.29		Camouflage
+cel.30		Scie circulaire
+cel.31		Mine nucléaire
+cel.32		Arme spéciale
+cel.33		Trou portable
+cel.34		Fusée
+cel.35		Missile à tête chercheuse
+cel.36		Rayon rétrécissant
+cel.37		Mitraillette
+cel.38		Bond
+cel.39		Éclair
+cel.40		Laser
+cel.41		Toutes
+cel.42		Mêlée
+cel.43		Longue portée
+cel.44		Mouvement
+cel.45		Pièges
+cel.46		Combat
+cel.47		Course
+cel.48		Rally drapeau
+cel.49		Provoquez vite %0 crashs.
+cel.50		Passez %0 portes en premier !
+cel.51		Rapportez quatre drapeaux au\ncercle des vainqueurs avant les autres !
+cel.52		Provoquez vite %0\ncrashs pour gagner.
+cel.53		Passez %0 portes\nen premier !
+cel.54		Rapportez quatre\ndrapeaux au cercle\ndes vainqueurs\navant les autres !
+cel.55		Toon débutant
+cel.56		Toon pro
+cel.57		Toon déchaîné
+cel.58		JAMAIS
+cel.59		LENT
+cel.60		NORMAL
+cel.61		VITE
+cel.62		Arène: %0\n(%1)
+cel.63		Arme: %0
+cel.64		Perso et voiture:\n%0
+cel.65		Félicitations!
+cel.66		Vous avez débloqué:
+cel.67		Démarrer
+cel.68		FILMS
+cel.69		Charg.
+cel.70		Lancer le jeu
+cel.71		REJ.
+cel.72		JOUEZ!
+cel.73		CRÉER/CHARGER
+cel.74		Joueur
+cel.75		Difficulté
+cel.76		Continuer
+cel.77		ATTENTE DE %0
+cel.78		Réglez la taille\npour voir les\ndeux Violet.\nÉchelle %.2f
+cel.79		Déplacez l'écran\npour voir les\ndeux Violet.\nx=%d, y=%d
+cel.80		Vous n'avez pas débloqué ce mode
+cel.81		TYPE DE JEU
+cel.82		Vous n'avez pas débloqué ce niveau
+cel.83		SAISIR NOM
+cel.84		CHOIX SAUVEGARDE
+cel.85		CHOISIR UN SURNOM OU\nUN NOUVEAU NOM :
+cel.86		SURNOMS
+cel.87		NV. NOM
+cel.88		CHOISISSEZ UN ICONE :
+cel.89		PAS  JEUX
+cel.90		MAGASIN
+cel.91		OK
+cel.92		CRÉER
+cel.93		CRÉER NOUV
+cel.94		SUPPR.
+cel.95		SUPPR. EXISTANT
+cel.96		SUPPRIMER\nDEFINITIV.\n'%0'?
+cel.97		ACTIVE
+cel.98		DESACTIVE
+cel.99		ACTIV TOUT
+cel.100		Désact tout
+cel.101		Activ. mêlée
+cel.102		Désact. mêlée
+cel.103		Activ. dist.
+cel.104		Désac. dist.
+cel.105		Activ. mouv.
+cel.106		Désactiv. mouv.
+cel.107		bloqué
+cel.108		Contin.
+cel.109		Recom.
+cel.110		Recom. ?
+cel.111		Options
+cel.112		Réglages épr.
+cel.113		PAR DEFAUT
+cel.114		Vous ne pouvez\npas débloquer.\nRéglez le mode\nDéblocage\nsur Oui.
+cel.115		TAILLE ECRAN
+cel.116		CENTR ECRAN
+cel.117		Quitter
+cel.118		Quitter ?
+cel.119		PAUSE
+cel.120		OUI
+cel.121		NON
+cel.122		VOIR RADAR
+cel.123		VR TEXTE
+cel.124		ECOUT. VOIX
+cel.125		VOIR CRASH
+cel.126		AJ. DRAP.
+cel.127		MUSIQ
+cel.128		ES
+cel.129		VOIX
+cel.130		ARMES
+cel.131		MENU PRIN
+cel.132		IA
+cel.133		Portes à franchir
+cel.134		# DE CRASHS
+cel.135		Misères d'ouest
+cel.136		Vallée Morte
+cel.137		Plateau dingo
+cel.138		Marais épais
+cel.139		Le temple boum
+cel.140		Volcan
+cel.141		Monstre Moch
+cel.142		Chez le Comte
+cel.143		Bohemian Raspberry
+cel.144		Babbling 5
+cel.145		Lunatis
+cel.146		Etoile filante
+cel.147		Désert
+cel.148		Jungle
+cel.149		Transylvanie
+cel.150		Espace
+cel.151		Violet
+cel.152		Bruno P.T.T.
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Fowl Mouth
+cel.156		Flemming
+cel.157		Angus Ouf
+cel.158		K. Rambo
+cel.159		Count Earl
+cel.160		Brian the Brain
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Fowl Mouth
+cel.166		Flemming
+cel.167		Angus
+cel.168		K. Rambo
+cel.169		Earl
+cel.170		Brian
+cel.171		Ce soir...
+cel.172		Coup de projo
+cel.173		A taille humaine
+cel.174		PV
+cel.175		555-DOMX
+cel.176		Dans les plumes!
+cel.177		L'appel de Zogar
+cel.178		VIANDE
+cel.179		Bottes 7 lieues
+cel.180		Eclair du chef
+cel.181		La cabane
+cel.182		Ca creuse!
+cel.183		Bruce et hop
+cel.184		Rendus
+cel.185		Rendu: %0
+cel.186		PLASTIC
+cel.187		CRAYONNE
+cel.188		TV NOIR & BLANC
+cel.189		CRAIE
+cel.190		Dessin animé
+cel.191		VOIR PROGRES.
+language		LANGUE
+help_language		Définir la langue pour\nles menus
+language_system		SYSTÈME
+language_name		Français
+# Stunts and achievements
+tip.598		Astuce : %0
+tip.600		Les crashs sont importants! Utilisez le %0 pour Esquiver, faire des Sauts périlleux ou Sauter.
+tip.601		Infligez des dégâts aux adversaires pendant un Crash ou un Dérapage pour obtenir le double de points!
+tip.602		Faire des sauts périlleux et récupérer de la Santé permet de développer votre Compteur de bonus. Utilisez %0 pour accélérer.
+tip.603		Vous subissez peu de dégâts lorsque vous Esquivez.
+tip.604		Sautez par-dessus les trappes et les bosses qui risquent de vous envoyer valser.
+tip.605		Pour réussir les sauts en fusée et obtenir le double de points, combinez le Mortier de Violet avec un Saut périlleux!
+tip.606		Lorsque vous conduisez vite, freinez à mort et braquez pour effectuer un dérapage.
+tip.607		Astuce de pro : faites un saut périlleux au pied d'une bosse pour décoller comme une fusée!
+tip.613		Pour vous propulser dans les zones secrètes ou vous éloigner de vos ennemis, combinez bonus et sauts périlleux.
+tip.614		Utilisez le %0 pour vous orienter dans les airs.
+tip.623		De la dynamite collée à votre voiture? Esquivez juste avant qu'elle n'explose pour éviter de subir la majorité des dégâts.
+tip.624		Après avoir touché vos adversaires avec l'Arbalète explosive, esquivez pour doubler vos points!
+tip.628		Vous êtes au niveau Chez le Comte? Utilisez l'option Sauter pour pouvoir franchir le fossé plus rapidement qu'en empruntant le pont.
+tip.635		Votre Compteur de bonus se situe en bas à droite du HUD.
+action.right_stick		joystick droit
+action.forward_stunt		Crash en avant
+action.stunt		Crash
+action.do_stunts		Crasher!
+action.powerslide		Dérapage
+achievements		Succès
+help_achievements		Consultez vos succès.
+achievement.0.name		Star du cartoon
+achievement.0.detail		Gagnez tous les niveaux en jouant dans tous les modes
+achievement.1.name		Nouveau joueur
+achievement.1.detail		Gagnez un niveau au choix
+achievement.2.name		Combattant
+achievement.2.detail		Gagnez tous les niveaux dans le mode Combat
+achievement.3.name		Bolide
+achievement.3.detail		Gagnez tous les niveaux dans le mode Course
+achievement.4.name		Collectionneur
+achievement.4.detail		Gagnez tous les niveaux dans le mode Rally drapeau
+achievement.5.name		Final
+achievement.5.detail		Gagnez 12 matchs différents avec un seul personnage
+achievement.6.name		Soyez le boss
+achievement.6.detail		Arrivez en tête dans chaque niveau de l'environnement Désert dans les modes Combat, Course et Rally drapeau
+achievement.7.name		Dérapage
+achievement.7.detail		Obtenez le double de coups en infligeant des dégâts à un adversaire dans le mode Combat tout en dérapant avec les freins
+achievement.8.name		Dingo
+achievement.8.detail		Obtenez 10 bonus en une partie en effectuant des sauts périlleux avant
+achievement.9.name		Trompeur
+achievement.9.detail		Effectuez 10 esquives latérales en une partie
+achievement.10.name		Rouleau compresseur
+achievement.10.detail		Aplatissez 3 adversaires différents en une seule Course en leur fonçant dessus pendant une esquive
+achievement.11.name		Aucun favori
+achievement.11.detail		Gagnez en mode Combat en marquant des points avec au moins 10 armes différentes
+achievement.12.name		Puriste
+achievement.12.detail		Gagnez le mode Combat tout en ne faisant usage que de l'arme favorite de votre personnage provenant des bonus "!"
+achievement.13.name		Nitro
+achievement.13.detail		Gagnez le mode Course après l'utilisation de 20 bonus
+achievement.14.name		Conservateur
+achievement.14.detail		Gagnez en mode Rally drapeau en rapportant au moins deux fois 3 drapeaux ou plus à la fois
+achievement.15.name		Coyote rusé
+achievement.15.detail		Au niveau Vallée Morte, lâchez le poids de 100 tonnes sur un adversaire en tirant sur la cible à proximité avec votre Attaque de base
+no_vulkan		ReRun dessine avec Vulkan, et aucune carte graphique de cet ordinateur ne le prend en charge.\nUn pilote plus récent pour la carte graphique suffit le plus souvent.
+stopped		ReRun a dû s'arrêter :\n%0
+stopped_files		Un fichier du jeu manque ou est endommagé :\n%0\nLe plus souvent, il suffit de réinstaller le jeu dans le lanceur.

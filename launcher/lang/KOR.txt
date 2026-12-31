@@ -1,0 +1,200 @@
+language_name		한국어
+language_tag		ko
+play		게임 시작
+install		설치
+game_files		게임 파일
+settings		설정
+about		프로그램 정보
+quit		종료
+hint_move		이동
+hint_point		가리키기
+hint_choose		선택
+hint_back		뒤로
+hint_change		변경
+hint_stop		중지
+hint_use_folder		이 폴더 사용
+hint_pages		페이지
+yes		예
+no		아니요
+on		켜기
+off		끄기
+ok		확인
+back		뒤로
+cancel		취소
+stop		중지
+bar_game		게임: %0
+bar_no_game		아직 설치한 게임이 없습니다
+starts_at_once		시작까지 %0. 여기 남으려면 아무 키나 누르세요.
+new_version		새 버전: %0
+quit_while_working		아직 파일을 복사하고 있습니다.\n중지하고 종료할까요? 나중에 이어서 할 수 있습니다.
+starting		출발!
+start_failed		게임을 시작할 수 없습니다.\n%0
+game_broke_off		오류로 게임이 종료되었습니다(%0).
+no_vulkan		ReRun에는 Vulkan이 필요하지만, 이 컴퓨터의 그래픽 장치가 지원하지 않습니다.\n대부분 그래픽 드라이버를 새로 설치하면 해결할 수 있습니다.
+game_missing		런처 폴더에 게임 실행 파일이 없습니다. 프로젝트 사이트에서 ReRun을 다시 받으세요.
+not_complete		먼저 이 버전의 설치를 완료하세요.
+
+files_none		ReRun은 직접 소유한 게임을 사용합니다.\n디스크 이미지나 디스크의 모든 파일이 들어 있는 폴더를 선택하세요.
+files_some		여러 버전을 함께 설치할 수 있습니다.
+files_recommended		추가 콘텐츠가 있는 PlayStation 2 버전 이상을 추천합니다.
+files_hd_folder		PS3 폴더
+files_install		버전 설치
+state_ready		준비 완료
+state_plays		준비 완료 및 선택됨
+state_unfinished		설치 미완료
+state_waits		설치됨, 추후 지원 예정
+state_absent		설치 안 됨
+plays_later		지금 설치할 수 있지만 플레이하려면 이후에 나올 ReRun 버전이 필요합니다.
+version_xbox-usa		Xbox, 미국
+version_xbox-eur		Xbox, 유럽
+version_gc-usa		GameCube, 미국
+version_gc-eur		GameCube, 유럽
+version_ps2-eur		PlayStation 2, 유럽
+version_ps3-usa		PlayStation 3, 미국
+version_ps3-eur		PlayStation 3, 유럽
+content_original		Xbox 버전의 모든 콘텐츠
+content_boss_bash		보스 난투 경기장
+content_new_weapons		언월도, 투창, TNT 양, 투명 망토, 번개
+content_other_edition		다른 사람은 추가 콘텐츠도 즐길 수 있습니다. 함께 플레이하려면 온라인에서 * 표시가 있는 대기실을 선택하세요.
+version_play		이 버전으로 시작
+version_verify		파일 검사
+version_remove		삭제
+version_continue		계속
+version_repair		복구
+remove_question		이 기기에서 %0 버전을 삭제할까요?\n저장 데이터와 설정은 남습니다.
+installed_at		위치: %0
+
+choose_source		게임은 어디에 있나요?
+choose_folder		어느 폴더인가요?
+folder_up		상위 폴더
+folder_empty		여기에는 게임이 없습니다
+folder_empty_folders		하위 폴더가 없습니다
+folder_closed		폴더를 열 수 없습니다
+use_folder		이 폴더 사용
+system_chooser		시스템에서 선택
+place_home		홈
+place_downloads		다운로드
+place_computer		컴퓨터
+place_last		최근 위치
+
+looking_for		어디 보자
+found		찾았다!
+not_found		음...
+looking		찾는 중...
+found_is		%0
+found_room		필요한 공간: %0, 남은 공간: %1
+found_to		설치 위치: %0
+found_there		이미 설치된 버전입니다. 다시 설치하면 복구됩니다.
+source_unsupported		ReRun에서 인식할 수 없는 버전입니다.\n디스크 이미지(ISO, RVZ, BIN, DPK)나 디스크의 모든 파일이 들어 있는 폴더를 선택하세요.
+source_incomplete		누락된 게임 파일: %0
+source_bad		손상된 게임 파일: %0
+source_unreadable		읽을 수 없습니다. 디스크가 연결되어 있나요?
+source_other_game		다른 게임이거나 ReRun이 지원하지 않는 버전입니다.\n지원: PlayStation 3(유럽, 미국), PlayStation 2(유럽), Xbox(유럽, 미국), GameCube(유럽, 미국)
+source_cut_short		디스크 이미지가 잘렸거나 손상되었습니다. 다시 복사하거나 디스크에서 새로 만드세요.
+source_packed		압축된 파일이라 ReRun이 안을 읽을 수 없습니다.\n먼저 압축을 푼 다음 안에 있던 ISO, BIN, DPK를 선택하세요.
+another		다른 항목 선택
+
+installing		설치 중
+verifying		검사 중
+removing		삭제 중
+work_part		%1 중 %0
+work_checking		기존 파일 확인 중
+stop_question		지금 중지할까요?\n파일은 남습니다. 나중에 이어서 할 수 있습니다.
+done		완료!
+install_done		%0 설치 완료.
+verify_done		%0 파일이 모두 정상입니다.
+remove_done		%0 삭제 완료.
+stopped		중지됨
+install_stopped		설치가 끝나지 않았습니다. 다시 설치하면 여기서 이어집니다.
+verify_stopped		검사를 중지했습니다.
+remove_stopped		삭제되지 않은 파일이 있습니다.
+went_wrong		앗!
+verify_damaged		누락되거나 손상된 파일: %0.\n복구하려면 디스크 이미지나 원본 폴더가 필요합니다.
+no_space		공간이 %0 더 필요합니다.
+unsafe_folder		폴더에 다른 파일이 있습니다. 설정에서 빈 폴더를 선택하세요.
+wrong_version		폴더에 다른 버전이 있습니다.
+write_failed		파일을 쓸 수 없습니다: %0
+
+set_language		언어
+set_language_help		런처와 게임의 언어를 선택합니다.
+set_base		기본 버전
+set_auto		자동
+set_base_help		Xbox와 GameCube 버전은 PS3 또는 PS2의 추가 무기를 사용합니다. 새 버전만 플레이하려면 해당 버전을 선택하세요.
+set_updates		업데이트 확인
+set_updates_help		시작할 때마다 확인합니다. 허락 없이 설치하지 않습니다.
+set_look_now		지금 확인
+set_look_now_help		프로젝트 사이트에서 새 버전을 찾습니다.
+set_at_once		바로 게임 시작
+set_at_once_help		게임 시작 전에 잠시 기다립니다. 그때 아무 키나 누르면 런처에 남습니다.
+set_whole_screen		전체 화면
+set_whole_screen_help		창 모드에서는 런처를 옮길 수 있습니다. Alt+Enter로도 전환할 수 있습니다.
+set_calm		움직임 줄이기
+set_calm_help		페이지와 표지판이 움직이지 않습니다.
+set_folder		게임 폴더
+set_folder_help		새 버전을 여기에 설치합니다. 이미 설치된 버전은 옮기지 않습니다.
+set_steam		Steam에 추가
+set_steam_help		Steam 라이브러리에 ReRun을 추가해 소파에서 게임 모드로 즐기세요.
+set_desktop		앱 목록에 추가
+set_desktop_help		다른 앱처럼 아이콘이 생깁니다.
+is_added		추가됨
+steam_absent		Steam을 찾을 수 없음
+steam_done		다음에 Steam을 시작하면 ReRun이 표시됩니다.
+desktop_done		앱 목록에 ReRun을 추가했습니다.
+steam_running		Steam이 실행 중이라 변경 사항이 취소됩니다.\nSteam 메뉴에서 완전히 종료한 뒤 다시 시도하세요.
+steam_bad_file		Steam의 외부 게임 목록을 읽을 수 없습니다. 변경 사항은 없습니다.
+steam_cannot_write		Steam의 외부 게임 목록을 저장할 수 없습니다.
+desktop_cannot_write		바로 가기를 저장할 수 없습니다.
+
+update		새 버전
+update_looking		업데이트 확인 중...
+update_none		최신 버전입니다.
+update_there		ReRun %0 출시! 현재 버전은 %1입니다.
+update_now		받기
+update_later		나중에
+update_skip		건너뛰기
+update_page		사이트 열기
+update_loading		%0 받는 중
+update_restart		잠시 후 ReRun이 다시 시작됩니다.
+update_done		ReRun %0 업데이트 완료. 신나게 달려 보세요!
+update_failed		업데이트하지 못했습니다. 이전 버전은 그대로 있습니다.\n%0
+update_no_info		아직 새 버전이 없습니다.
+net_not_yet		ReRun은 아직 정식 출시 전입니다. 출시 전까지는 업데이트를 확인하지 않습니다.
+update_not_package		직접 빌드한 버전은 자동으로 업데이트되지 않습니다.
+update_by_hand		Android에서는 사이트에서 새 APK를 받아 덮어서 설치하세요.
+update_no_package		새 버전에 이 기기용 패키지가 없습니다.
+update_bad_answer		프로젝트 사이트의 응답이 올바르지 않습니다.
+update_bad_package		패키지가 일치하지 않습니다.
+update_bad_plan		업데이트 계획을 읽을 수 없습니다.
+update_damaged		받은 파일이 손상되었습니다. 다시 시도하세요.
+update_cannot_write_folder		ReRun 폴더에 쓸 수 없습니다: %0
+update_cannot_replace		파일을 교체할 수 없습니다: %0
+update_half		새 파일과 이전 파일이 섞여 있습니다. 사이트에서 ReRun을 다시 받으세요.
+update_still_open		ReRun이 아직 실행 중입니다.
+net_unreachable		사이트에 연결할 수 없습니다. 인터넷에 연결되어 있나요?
+net_timeout		사이트가 응답하지 않습니다.
+net_interrupted		연결이 끊겼습니다.
+net_refused		요청이 거부되었습니다(%0).
+net_too_large		응답이 너무 큽니다.
+net_cannot_write		쓸 수 없습니다. 디스크가 가득 찼나요?
+net_no_curl		다운로드용 라이브러리(libcurl)가 없습니다.
+net_address		올바르지 않은 주소입니다.
+cancelled		중지했습니다.
+
+about_text		ReRun은 직접 소유한 게임 파일로 Cel Damage를 즐길 수 있도록 팬들이 만든 무료 프로그램입니다.
+about_owners		Cel Damage의 이름과 로고를 포함한 권리는 각 소유자에게 있으며 소유자는 ReRun과 관계가 없습니다.
+about_version		버전 %0
+about_thanks		감사한 분들
+about_page		웹사이트
+about_saves		저장 데이터
+about_report		보고서 저장
+broke_off_before		지난번에 오류로 ReRun이 종료되었습니다.
+report_ask		오류 보고서를 저장할까요? 누구에게 보낼지는 직접 정할 수 있습니다.
+report_done		보고서를 저장했습니다:\n%0\n로그, 설정, 플레이어 이름이 있는 최근 경기 기록이 들어 있습니다. 게임 파일과 비밀번호는 없습니다.
+report_share		지금 공유할까요?
+thanks_game		Cel Damage의 자동차와 무기, 세계 그리고 그 떠들썩한 소리를 만들었습니다.
+thanks_hd		도전 과제 이미지의 출처인 Cel Damage HD를 만들었습니다.
+thanks_buttons		곳곳에 보이는 버튼과 키, 컨트롤러를 그렸습니다.
+thanks_letters		실행 프로그램에 쓰인 글자를 디자인했습니다.
+thanks_sdl		창을 열고 컨트롤러 입력을 읽고 소리를 재생하는 코드를 작성했습니다.
+thanks_stb		글꼴을 이미지로 바꾸는 코드를 작성했습니다.
+notices		라이선스

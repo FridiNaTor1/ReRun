@@ -1,0 +1,738 @@
+# UTF-8. Key, source, text. Separate with tabs. Use \n for line breaks.
+# Keep {accept}, {back}, {start} and {again} for the button pictures.
+# Source addresses refer to Xbox USA. Only the key is used for translation.
+join_prompt		PREMI {accept} E GIOCA
+no_controller		NESSUN CONTROLLER
+back		INDIETRO
+select		SCEGLI
+continue		Continua
+delete		Elimina
+cancel		ANNULLA
+overwrite		Scrivi
+where_to_load		Scegli il supporto per caricare
+which_to_load		CARICARE:
+load_corrupt		Impossibile leggere\n'%s' in %s.
+load_failed		Caricamento\nnon riuscito.
+where_to_save		DOVE SALVARE?
+free_blocks_many		SPAZIO SUFFICIENTE
+blocks_needed		SPAZIO RICHIESTO %d
+nickname		SCEGLI NOME O\nINSERISCINE UNO:
+already_there		'%s' esiste già\nin %s.
+which_icon		SCEGLI ICONA \nPER LA PARTITA
+saving		Salvataggio di '%s'
+created		'%s' salvato
+saving_settings		Salvataggio opzioni
+saving_player		Salvataggio del giocatore %d
+save_failed		Salvataggio di\n'%s' fallito.\n{accept} Continua\n{back} Riprova
+retry		RIPROVA
+create_failed		Impossibile creare\nil salvataggio.
+where_to_delete		DA DOVE ELIMINARE?
+which_to_delete		Scegli file da cancellare:
+deleted		'%s' eliminato
+delete_failed		Impossibile eliminare\n'%s'.
+reconnect		Ricollega il\ncontroller e\npremi {start}.
+continue_prompt		Premi {accept} e prosegui
+load_existing		CARICA GIOCO
+no_storage		Nessuna destinazione
+no_games		Niente
+default_name		GIOCATORE
+icon		Immagine %d
+hard_disk		Salvataggi locali
+press_start		Premi {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		GIOCA
+credits		CREDITI
+key_space		Spazio
+key_back		<<
+key_done		Fine
+race_locked		Vinci in un'arena in Colpi\nper sbloccare Staffetta.
+flags_locked		Vinci in quattro arene in Colpi\no Staffetta per sbloccare Rally.
+select_arena		Scegli Arena
+play_arena		GIOCA
+yes		SI
+no		NO
+accept		OK
+enable		ATTIVA
+disable		DISATT.
+toggle		CAMBIA
+weapons_all		TUTTI
+weapons_melee		CORPO
+weapons_range		LANCIO
+weapons_movement		MO-\nBILI
+weapons_hazard		TRAP-\nPOLA
+unlock_mode		Modalità Sblocco
+adjust_screen		Imp. schermo
+reset_settings		RIPRISTINA PREDEFINITE
+help_unlock		Vinci le partite\nper sbloccare\nnuove sorprese!
+help_insane		Modalità\n%0. Le\nmacchine sono molto\nveloci e l'AI molto\naggressiva.
+help_difficulty		La difficoltà\ndetermina la velocità\ndei veicoli e l'AI.
+help_computers		Scegli No per l'AI se\ngiochi solo con umani.
+help_weapons		Scegli questa opzione\nper modificare le\narmi.
+help_options		Opzioni per\ntutti gli eventi.
+help_progress		Guarda le vittorie\ndi ogni pilota.
+help_music		Regola musica.\nVolume: %0%%
+help_effects		Regola volume effetti\naudio. Volume: %0%%
+help_voices		Regola volume voce.\nVolume: %0%%
+help_screen		Regola dimensioni\ne posizione\ndell'immagine.
+help_looks		Scegli uno stile.\nStile attuale\n%s
+help_reset		Torna ai valori\npredefiniti\nper le opzioni\ndel gioco.
+help_look		Stile attuale\n%s
+progress		Vedi progr.
+progress_where		Scegli il supporto per caricare
+progress_which		Scegli gioco da vedere
+progress_character		Scegli person. da vedere
+progress_weapon		Arma di %0 (%1)
+weapon_open		sbloccata
+weapon_locked		bloccato
+arena_won		...vinte con questo person.
+arena_not_won		...non vinte con questo personaggio
+arena_locked		...bloccati
+film_play		Guarda %s
+film_finale		Finale di %0
+progress_trouble		Errore caricamento
+of_player		%0 - %1P
+pad_gone		Controller scollegato
+pad_again		Ricollega il controller\ne premi {start}.
+pad_weapon		Spara
+pad_personal		Arma personale
+pad_taunt		Sfida
+pad_horn		Clacson
+pad_radar		Radar
+pad_layout		Conf.\nComandi
+pad_pause		Pausa
+pad_view		Cambia visuale
+pad_reverse		Freno\nRetro
+pad_ahead		Accelera
+vibration		Vibraz.
+on		ON
+off		OFF
+help_vibration_on		Vibrazione attiva.
+help_vibration_off		Vibrazione disattivata.
+loading		Carico %0..
+loading_demo		Caricamento arena...
+countdown_go		Via
+meet_cast		Ed ecco gli eroi...
+preview_flags		Rally!
+preview_race		Staffetta!
+preview_take		Prendi la bandiera
+preview_return		Portala nel cerchio
+last_one		Finale!
+laps_to_win		N. giri
+flag_points_to_win		Punti per vincere
+laps_event		Per vincere, completa per primo\n%0 giri.
+help_laps		Per vincere,\ncompleta per\nprimo %0 giri.
+flag_points_event		Porta le bandiere nel cerchio.\nPiù ne porti insieme, più punti guadagni!\nVince il primo che totalizza %0 punti!
+help_flag_points		Porta le bandiere\nnel cerchio. Totalizza\n%0 punti per vincere.
+stunt_smacks		Acrobatico X2!
+slide_smacks		Sgommata X2!
+flag_point		1 punto
+flag_points		%0 punti
+missed_gate		Porta mancata
+wrong_way		Direzione sbagliata
+follow_arrow		Segui la freccia
+driver		%s!
+quick_save		Partita veloce
+trademark		TM
+no_films		Nessun film
+help_film		{accept} Vedi film\n%s
+help_no_film		Scegli un film\ne premi {accept}.
+wins		%0%1 vince
+smacks		%0 Colpi!
+wrap_up		PRENDI
+weapon_smacks		Colpi arma
+smacks_of_weapon		Colpi
+go_on		Continua
+exit		esci
+replay		gioca
+won_race		Staffetta
+won_flags		Rally
+won_film		Film %0
+# Ours: the original has no such lines
+spy_in		Accedi
+spy_create		Crea account
+spy_stay		Resta connesso
+spy_out		Esci dall’account
+spy_name		Nome account
+spy_rule		Da 3 a 16 lettere e cifre, la prima è una lettera
+spy_guest		Gioca come ospite
+spy_denied		Controlla nome e password.
+spy_taken		Nome già in uso.
+spy_later		Riprova più tardi.
+spy_version		Serve una versione diversa del gioco.
+spy_failed		Connessione a WarriorSpy non riuscita.
+spy_storage		Impossibile salvare l’accesso sul dispositivo.
+spy_password		Controlla la password della partita.
+spy_profile		Profilo
+spy_sync		Impossibile sincronizzare i progressi.
+spy_capacity		Il server non accetta altri account.
+spy_disabled		Il gioco online è disattivato su questo server.
+spy_suspended		Questo account è sospeso.
+spy_in_use		Questo account è già online.
+spy_changed		La stanza è cambiata. Aggiorna l’elenco.
+own_page		Account
+own_sees		Chi vede a cosa gioco
+own_friends		Amici
+own_everybody		Tutti
+own_nobody		Nessuno
+own_played		Tempo di gioco   %0 h %1 min
+spy_removed		Non puoi restare in questa stanza.
+spy_timeout		L’host non ha risposto in tempo.
+spy_lost		Connessione a WarriorSpy persa.
+spy_edition		Questa stanza richiede la stessa edizione dell’host.
+spy_content		Ti mancano dei contenuti. Scegli una stanza con *.
+news_restart		Il server si riavvia tra %0 minuti
+news_restart_one		Il server si riavvia tra 1 minuto
+news_restart_now		Il server si sta riavviando
+news_newer		È uscita la versione %0! Aggiorna quando vuoi
+news_update		È uscita la versione %0! Aggiorna entro %1 minuti per continuare a giocare online
+news_update_one		È uscita la versione %0! Aggiorna entro 1 minuto per continuare a giocare online
+news_update_now		È uscita la versione %0! Aggiorna per giocare online
+update_title		È ora di aggiornare!
+update_needed		Questa è la versione %0. WarriorSpy richiede la versione %1.
+update_how		Esci dal gioco e aggiornalo nel launcher.
+spy_restarting		Il server si riavvia per un aggiornamento. Il gioco accede di nuovo da solo.
+party		Gruppo
+party_friends		Amici
+party_add		Aggiungi un amico
+party_choose		Scegli
+party_invite		Invita
+party_uninvite		Annulla l’invito
+party_join		Entra nel gruppo
+party_decline		Rifiuta
+party_accept		Accetta
+party_befriend		Aggiungi agli amici
+party_unfriend		Rimuovi dagli amici
+party_withdraw		Annulla la richiesta
+party_block		Blocca
+party_leave		Lascia il gruppo
+party_remove		Escludi dal gruppo
+party_follow		Segui il capogruppo
+party_offline		Non in linea
+party_online		In linea
+party_lobby		In una stanza
+party_match		In partita
+party_elsewhere		In un gruppo
+party_together		Nel tuo gruppo
+party_invited		Invitato
+party_declined		Rifiutato
+party_invites_you		Ti invita
+party_asks		Vuole esserti amico
+party_waits		Nessuna risposta
+party_leads		Capogruppo
+party_stays		Resta indietro
+party_cannot		Non può entrare
+party_invites		%0 ti invita in un gruppo
+party_asked		%0 ha ricevuto la tua richiesta.
+party_nobody		Nessun giocatore si chiama %0.
+party_many		La tua lista di amici è piena.
+party_full		Il gruppo è al completo.
+party_over		Quel gruppo non esiste più.
+party_no		Non ha funzionato.
+party_removed		Sei stato escluso dal gruppo.
+party_places		Non ci sono abbastanza posti per tutto il gruppo.
+party_cannot_come		%0 non può entrare in questa partita.
+party_picks		%0 sceglie la partita.
+party_account		Accedi con un account\nper giocare con gli amici.
+party_none		Invita degli amici\ne giocate insieme.
+party_no_friends		Aggiungi amici con\nil nome del loro account.
+online_rooms		Partite online
+online_create		Crea partita
+online_join		Entra
+online_unique		Piloti diversi
+online_players		Giocatori
+online_ready		Pronto
+online_choose		Scegli un pilota
+online_waiting		In attesa
+online_watch		Guarda
+online_skip		Salta
+online_chat		Chat
+online_send		Invia
+online_password		Password
+online_leave		Esci
+online_connecting		Connessione…
+online_refresh		Aggiorna
+online_failed		Accesso non riuscito
+online_original		* Contenuti Xbox originali senza %0
+online_full		Al completo
+online_phone		Su telefono sono ammessi al massimo %0 giocatori.
+online_content		Contenuti
+content_original		Xbox originale
+content_all		PS2 e HD
+content_only		Chi ha solo la versione Xbox non può entrare.
+content_held		%0 ha solo la versione Xbox.
+online_sit		Giocatore %0: premi {accept} per giocare qui
+event		Evento
+arena		Arena
+room		Stanza
+help_tournament		Tre arene di fila.\nTutti i punti\ncontano!
+help_players		Quanti giocatori\npossono entrare.
+help_unique		Nessun pilota doppio.\nSolo fino a\n10 giocatori.
+help_password		Entra solo chi\nla conosce.
+help_room		Giocatori, tempo,\ncontenuti e\npassword.
+help_host		Crea la tua partita.\nGli altri la trovano\nin questo elenco.
+help_no_games		Al momento non ci\nsono partite aperte.\nCreane una!
+help_spy_in		Usa l'account\nche hai già.
+help_spy_create		Prima volta? Scegli\nun nome e\nuna password.
+help_spy_stay		Sì: d'ora in poi\nquesto dispositivo\naccede da solo.
+help_spy_profile		Il salvataggio legato\nal tuo account.
+help_spy_guest		Gioca senza account,\nsenza amici né\nprogressi.
+help_own_sees		Chi può vedere quando\ngiochi e a cosa.
+help_spy_out		Esci dall'account su\nquesto dispositivo.
+needs_later		Per %0 serve la versione PS2 o successiva.
+needs_overdrive		Per %0 scegli le regole Overdrive.
+team_race		Staffetta a squadre
+team_smacks		Colpi a squadre
+pickup		52 centesimi
+team_race_event		Vince la prima squadra che fa %0 giri!\nCorre una sola auto per squadra.
+help_team_race		Aiutate il pilota\na finire %0 giri\nper primo!
+team_smacks_event		Vince la prima squadra con %0 colpi!
+help_team_smacks		Vince la prima\nsquadra con\n%0 colpi!
+pickup_event		Vince chi raccoglie prima 52 centesimi!\nOgni colpo ti costa monete.
+help_pickup		Raccogli per primo\n52 centesimi!
+time_limit		Limite di tempo
+time_minutes		%0 min
+time_line		Limite di tempo: %0 min
+help_time		Dopo questo tempo\nvince il punteggio\nmigliore.
+help_time_flags		Dopo questo tempo\nnessuno ritorna.\nVince l'ultimo, o\nchi ha tutte\nle bandiere.
+time_wise		Un limite di tempo\nè consigliato con\npiù di %0 giocatori.
+sudden_death		Morte improvvisa!
+sudden_note		Ora nessuno ritorna!
+still_in		Ancora %0
+team		Squadra
+tournament		Torneo
+tournament_won		%0 vince il torneo!
+tournament_tie		Parità!
+tournament_decides		Decide %0
+tournament_open		Tutti possono vincere!
+discord_join		Vieni sul nostro Discord!
+discord_open		Apri il link
+discord_talk		Partecipa alla conversazione
+tournament_next		Prossimo livello
+tournament_gates		Porte
+team_wins		Vince la squadra %0!
+team.1		Arancio
+team.2		Blu
+team.3		Incudini
+team.4		Bombe
+team.5		Teschi
+team.6		Cactus
+team.7		Ossa
+team.8		Pesci
+team.9		Fulmini
+team.10		Corone
+team.11		Cuori
+team.12		Fantasmi
+team.13		Ingranaggi
+team.14		Ferri di cavallo
+team.15		Razzi
+team.16		Funghi
+racer		Pilota
+boss_bash		Scontro Boss
+end_game		Esci dal gioco
+sound_behind		Audio in sottofondo
+help_sound_behind		Mantieni l'audio\nquando cambi\nfinestra.
+display		Schermo
+help_display		Regola finestra\ne grafica.
+automatic		Auto
+window		Finestra
+window_window		In finestra
+window_borderless		Senza bordi
+window_full		Schermo intero
+help_window		Gioca in finestra\no a schermo\nintero.
+monitor		Monitor
+help_monitor		Scegli lo schermo\ndi gioco.
+resolution		Risoluzione
+help_resolution		Solo a schermo\nintero. Auto usa\nla risoluzione\ndel monitor.
+aspect		Formato
+help_aspect		Auto riempie la\nfinestra. Gli altri\nformati possono\naggiungere bande.
+scale		Scala di rendering
+help_scale		Riduci la scala\nper più fluidità\ne meno dettagli.
+samples		Antialiasing
+help_samples		Smussa i bordi.\nValori più bassi\nper più fluidità.
+vsync		Sincronia verticale
+help_vsync		Evita lo strappo\ndell'immagine.\nDisattiva per una\nrisposta più rapida.
+rate		Fotogrammi al secondo
+rate_display		Come il monitor
+rate_unlimited		Senza limiti
+help_rate		Fotogrammi al\nsecondo. Erano 30\nnel gioco originale.
+view		Campo visivo
+help_view		Quanta arena vedi.\nAl 100% è come\nnell'originale.
+score_size		Dimensioni interfaccia
+help_score_size		Dimensioni di punti,\narma e ritratti.
+score_width		Larghezza interfaccia
+score_edges		Bordi
+help_score_width		Posizione di punti\ne arma sugli\nschermi larghi.
+two_players		Due giocatori
+players_beside		Affiancati
+players_above		Uno sopra l'altro
+help_two_players		Come due giocatori\ndividono uno\nschermo largo.
+lighting		Illuminazione
+lighting_original		Originale
+help_lighting		Usa la luce HD\no quella della\ntua versione.
+films		Filmati
+films_television		Televisore
+films_plain		Semplice
+help_films		Filmati in una\nvecchia TV o\nsenza.
+lettering		Caratteri
+lettering_new		Nuovi
+lettering_original		Originali
+help_lettering		Usa i caratteri\nnuovi o quelli\ndella tua versione.
+usual_display		Ripristina schermo
+help_usual_display		Ripristina i valori\npredefiniti dello\nschermo.
+# Controls
+controls		Comandi
+help_controls		Configura tasti,\nmouse e controller.
+help_avatar		Scegli l'immagine\naccanto al tuo\nnome.
+keys		Tastiera e mouse
+help_keys		Cambia i tasti\ndi tastiera e\nmouse.
+pad		Controller
+help_pad		Cambia i tasti\ndel controller.
+buttons		Icone dei tasti
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Tastiera
+help_buttons		Auto segue\nl'ultimo dispositivo\nusato.
+help_buttons_player		Auto mostra il\ncontroller di questo\ngiocatore.
+dead_zone		Zona morta
+help_dead_zone		Quanto si muove\nla levetta prima\ndi reagire. Valore\noriginale 20%.
+keyboard		Tastiera
+keyboard_shared		Con controller 1
+keyboard_alone		Giocatore a parte
+help_keyboard		Giocatore a parte:\nil controller 1 va\nal giocatore 2.
+usual_controls		Ripristina comandi
+help_usual_controls		Ripristina tutti i\ncomandi e le\nopzioni di questa\npagina.
+usual_keys		Ripristina tasti
+usual_pad		Ripristina controller
+xbox_pad		Xbox originale
+help_xbox_pad		I pulsanti della\nprima versione Xbox.
+help_usual_places		Ripristina i tasti\noriginali.
+steer_left		Sterza a sinistra
+steer_right		Sterza a destra
+nose_up		Muso in su
+nose_down		Muso in giù
+help_place		Scegli e premi\nil nuovo tasto.\nSpostati a destra\no a sinistra per\ncambiare casella.
+help_place_pad		Scegli e premi\nil nuovo tasto.\nSpostati a destra\no a sinistra per\ncambiare casella.
+press_key		Premi un tasto\ndella tastiera o\ndel mouse.\n\n%s
+press_button		Premi un tasto,\nun grilletto o\nmuovi la levetta.\n\n%s
+swapped		Scambiato con\n%s
+left_without		Nessun tasto per\n%s
+view_controls		Vedi comandi
+help_view_controls		Mostra i comandi\nattuali.
+turn		Sterza
+pitch		Inclinazione
+drive		Guida
+stunt_up		Capriola
+stunt_down		Salto
+stunt_left		Sterza a sinistra
+stunt_right		Sterza a destra
+boost		Propulsione
+name_right_shift		Maiusc D
+name_right_ctrl		Ctrl D
+name_right_alt		Alt Gr
+name_left_gui		Meta S
+name_right_gui		Meta D
+name_application		Menu
+name_printscreen		Stamp
+name_scrolllock		Scorr
+name_pause		Pausa
+name_numlock		Bloc Num
+name_keypad_enter		Num Invio
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Home
+name_misc1		Condividi
+name_paddle1		Leva 1
+name_paddle2		Leva 2
+name_paddle3		Leva 3
+name_paddle4		Leva 4
+
+touch_size		Dimensione tasti
+help_touch_size		Dimensione dei\ntasti sullo schermo.
+touch_inset		Margine laterale
+help_touch_inset		Allontana i tasti\ndai bordi laterali.
+touch_lift		Altezza tasti
+help_touch_lift		Alza i tasti dal\nbordo inferiore.
+touch_opacity		Opacità
+help_touch_opacity		Quanto vedi\nattraverso i tasti.
+touch_left		Mancino
+help_touch_left		Sterza col pollice\ndestro e spara col\nsinistro.
+name_touchpad		Touchpad
+award_message		Obiettivo!
+award_messages_on		Messaggi: sì
+award_messages_off		Messaggi: no
+award_done		Il %0
+award_open		Non ancora
+award_hidden		Segreto
+award_hidden_text		Lo vedrai quando lo sbloccherai.
+award_not_here		La tua versione del gioco non ha ciò che serve.
+award_other_rules		Solo con le regole Overdrive.
+rule_set		Regole
+overdrive_rules		Overdrive
+xbox_rules		Xbox originale
+help_overdrive_rules		Come su PS2 e in HD:\nacrobazie e turbo,\ngiri, e punti per le\nbandiere consegnate.
+help_xbox_rules		Il gioco Xbox del 2001:\nniente acrobazie o turbo,\nporte invece di giri, si vince\ncon 4 bandiere insieme.
+# Numbered entries in the order of CelText.txt.
+cel.7		Ed ecco gli eroi...
+cel.9		Mortaio
+cel.10		Scimitarra
+cel.11		Ascia
+cel.12		Mazza da baseball
+cel.13		Granata
+cel.14		Guantoni da boxe
+cel.15		Cannoni da murata
+cel.16		Fucile a ripetizione
+cel.17		Sega a motore
+cel.18		Bomba a grappolo
+cel.19		Balestra a dinamite
+cel.20		Taglialegna
+cel.21		Aspiratore
+cel.22		Giavellotto
+cel.23		Raggio congelante
+cel.24		Mazza
+cel.25		Arpione
+cel.26		Elicottero Gunship
+cel.27		Pecore TNT
+cel.28		Mannaie
+cel.29		Invisibilità
+cel.30		Sega circolare
+cel.31		Mina nucleare
+cel.32		Arma personale
+cel.33		Buco portatile
+cel.34		Propulsore a razzo
+cel.35		Missile teleguidato
+cel.36		Raggio riduttore
+cel.37		Tommy Gun
+cel.38		Molla
+cel.39		Fulmine
+cel.40		Laser
+cel.41		Tutto
+cel.42		Corpo a corpo
+cel.43		Distanza
+cel.44		Movimento
+cel.45		Trappole
+cel.46		Colpi
+cel.47		Staffetta
+cel.48		Rally
+cel.49		Completa per primo %0 colpi.
+cel.50		Vince chi supera per primo %0 porte!
+cel.51		Porta per primo quattro bandiere\nnel cerchio dei vincitori!
+cel.52		Vince chi finisce\nprima %0 attacchi
+cel.53		Vince chi supera\nper primo %0 porte!
+cel.54		Porta per primo\nquattro bandiere\nnel cerchio\ndei vincitori!
+cel.55		Toon alle prime armi
+cel.56		Toon esperto
+cel.57		Toon scatenato
+cel.58		MAI
+cel.59		LENTO
+cel.60		MEDIO
+cel.61		VELOCE
+cel.62		Arena: %0\n(%1)
+cel.63		Arma: %0
+cel.64		Personaggio e veicolo:\n%0
+cel.65		Congratulazioni!
+cel.66		Hai sbloccato:
+cel.67		Inizia
+cel.68		FILM
+cel.69		Carica...
+cel.70		Inizia a giocare
+cel.71		VAI!
+cel.72		GIOCA
+cel.73		CREA/CARICA
+cel.74		Giocatore
+cel.75		Difficoltà
+cel.76		Continua
+cel.77		ATTENDO %0...
+cel.78		Regola le dimensioni\nper vedere entrambe\nle Violet.\nScala %.2f
+cel.79		Sposta l'immagine\nper vedere entrambe\nle Violet.\nx=%d, y=%d
+cel.80		Non hai ancora sbloccato questo gioco
+cel.81		SCEGLI CORSA
+cel.82		Non hai ancora sbloccato il livello
+cel.83		METTI NOME
+cel.84		SELEZIONA GIOCO
+cel.85		SCEGLI NOME O\nINSERISCINE UNO:
+cel.86		NOMI
+cel.87		NUOVO
+cel.88		SCEGLI ICONA \nPER LA PARTITA
+cel.89		NESSUNA
+cel.90		SALVAT.
+cel.91		OK
+cel.92		CREA
+cel.93		CREA NUOVO
+cel.94		CANC
+cel.95		CANCELLA
+cel.96		CANCELLARE \nPER SEMPRE\n'%0'?
+cel.97		ATTIVO
+cel.98		INATTIVO
+cel.99		ATT. TUTTO
+cel.100		Dis. tutto
+cel.101		Att. Corpo
+cel.102		Dis. Corpo
+cel.103		Att. Lancio
+cel.104		Dis. Lancio
+cel.105		Att. Mobili
+cel.106		Dis. Mobili
+cel.107		bloccato
+cel.108		Continua
+cel.109		Riavvia
+cel.110		Riavvia?
+cel.111		Opzioni
+cel.112		Impost. Eventi
+cel.113		PREDEFINITE
+cel.114		Non puoi sbloccare\nnulla in questo modo.\nScegli l'opzione Sì di\nModalità Sblocco per\nconsentire lo sblocco.
+cel.115		RID. SCHERMO
+cel.116		MUOVI SCH.
+cel.117		Esci
+cel.118		ESCI?
+cel.119		PAUSA
+cel.120		SI
+cel.121		NO
+cel.122		VEDI RADAR
+cel.123		TESTO
+cel.124		SUONA VOCI
+cel.125		VEDI COLPI
+cel.126		BANDIERE
+cel.127		MUS.
+cel.128		F/X
+cel.129		VOCI
+cel.130		ARMI
+cel.131		MENU
+cel.132		AI
+cel.133		Porte per vincere
+cel.134		N. ATTACCHI
+cel.135		Selvaggio West
+cel.136		Valle Morta
+cel.137		Mesa Folle
+cel.138		La palude
+cel.139		Tempio di Boom
+cel.140		Shmoe e il Vulcano
+cel.141		Il mostro
+cel.142		Il castello
+cel.143		Lamponi boemi
+cel.144		Babbling 5
+cel.145		Lunarcy
+cel.146		Stelle cadenti
+cel.147		Sole!
+cel.148		Giungla
+cel.149		Transilvania
+cel.150		Spazio
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Sboccato
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Conte Earl
+cel.160		Brian Mente
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Sboccato
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		8, stasera
+cel.172		Serata celebrità
+cel.173		Servizio completo
+cel.174		In rosa
+cel.175		555-DOMX
+cel.176		Fregato
+cel.177		Zogar chiama!
+cel.178		CARNE
+cel.179		Fratellastrone
+cel.180		Cuoco Fulmine
+cel.181		La casa di Trix
+cel.182		Scavando
+cel.183		Bruce
+cel.184		Modalità Render
+cel.185		Render: %0
+cel.186		PLAST.
+cel.187		MATITA
+cel.188		TV IN B&N
+cel.189		LAVAGNA
+cel.190		Cartone (predefinito)
+cel.191		PROGRESSI
+language		LINGUA
+help_language		Imposta la lingua per i\nMenu
+language_system		SISTEMA
+language_name		Italiano
+# Stunts and achievements
+tip.598		Consiglio: %0
+tip.600		Le acrobazie sono importanti! Usa %0 per Sterzate, Capriole e Salti.
+tip.601		Danneggia gli avversari durante un'acrobazia o una sbandata per aggiudicarti doppi punti!
+tip.602		Capriole e Punti di Salute riempiono il tuo Propulsometro. Usa %0 per inserire il turbo.
+tip.603		In Sterzata, sei ultraresistente ai danni.
+tip.604		Usa Salta per superare botole o dossi che potrebbero farti volare via.
+tip.605		Combina il Mortaio di Violet con una Capriola per eseguire salti a propulsione e vincere doppi punti!
+tip.606		Durante una corsa veloce, frena e sterza bruscamente per eseguire una sbandata.
+tip.607		Mossa Pro: esegui una Capriola non appena incontri una cunetta: prenderai il volo!
+tip.613		Combina Propulsioni e Capriole per proiettarti su nelle aree segrete o lontano dai tuoi nemici.
+tip.614		Usa %0 per controllare la tua traiettoria in volo.
+tip.623		Hai della dinamite in macchina? Sterza poco prima che esploda per evitare gran parte dei danni.
+tip.624		Dopo aver etichettato qualcuno con la Balestra a dinamite, esegui qualche Sterzata per raddoppiare i tuoi colpi!
+tip.628		Stai giocando al castello? Usa Salta per attraversare il fossato più in fretta che usando il ponte.
+tip.635		Il tuo Propulsometro si trova nell'angolo in basso a destra dell'HUD.
+action.right_stick		levetta destra
+action.forward_stunt		Acrobazia in avanti
+action.stunt		Acrobazia
+action.do_stunts		Esegui acrobazie!
+action.powerslide		Sbandata
+achievements		Obiettivi
+help_achievements		Vedi i tuoi obiettivi.
+achievement.0.name		Cartone animato star
+achievement.0.detail		Vinci tutti i livelli in tutte le modalità
+achievement.1.name		Nuovo talento
+achievement.1.detail		Vinci un livello qualsiasi
+achievement.2.name		Sberla
+achievement.2.detail		Vinci tutti i livelli in modalità Colpi
+achievement.3.name		Bolide
+achievement.3.detail		Vinci tutti i livelli in modalità Staffetta
+achievement.4.name		Collezionista
+achievement.4.detail		Vinci tutti i livelli in modalità Rally
+achievement.5.name		Gran finale
+achievement.5.detail		Vinci 12 partite diverse con un unico personaggio
+achievement.6.name		Diventa il Boss
+achievement.6.detail		Conquista la prima posizione in ogni livello di Sole! in modalità Colpi, Staffetta e Rally
+achievement.7.name		Deriva
+achievement.7.detail		Vinci doppi colpi danneggiando un avversario in modalità Colpi durante una sbandata in frenata
+achievement.8.name		Salto mortale
+achievement.8.detail		Vinci 10 propulsioni in una partita eseguendo capriole in avanti
+achievement.9.name		Sterzata
+achievement.9.detail		Esegui 10 sterzate laterali in una partita
+achievement.10.name		Rullo compressore
+achievement.10.detail		Schiaccia 3 avversari diversi con le sterzate laterali in una sola gara di Staffetta
+achievement.11.name		Nessuna preferenza
+achievement.11.detail		Vinci in modalità Colpi segnando punti con almeno 10 armi diverse
+achievement.12.name		Purista
+achievement.12.detail		Vinci in modalità Colpi solo con l'arma preferita del tuo personaggio ottenuta dai power-up "!"
+achievement.13.name		Nitro
+achievement.13.detail		Vinci in modalità Staffetta dopo aver usato 20 volte le propulsioni
+achievement.14.name		Predatore
+achievement.14.detail		Vinci in modalità Rally aggiudicandoti 3 o più bandiere alla volta per almeno due volte
+achievement.15.name		Vilcoyote
+achievement.15.detail		Nella Valle Morta, scarica le 100 tonnellate di peso su un avversario colpendo l'obiettivo più vicino con il tuo Attacco base
+no_vulkan		ReRun disegna con Vulkan e nessuna scheda grafica di questo computer lo supporta.\nDi solito basta un driver più recente per la scheda grafica.
+stopped		ReRun ha dovuto fermarsi:\n%0
+stopped_files		Un file del gioco manca o è danneggiato:\n%0\nDi solito basta reinstallare il gioco dal launcher.

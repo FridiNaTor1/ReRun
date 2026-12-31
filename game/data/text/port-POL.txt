@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} DOŁĄCZ
+no_controller		BRAK KONTROLERA
+back		WRÓĆ
+select		WYBIERZ
+continue		DALEJ
+delete		USUŃ
+cancel		ANULUJ
+overwrite		NADPISZ
+where_to_load		SKĄD WCZYTAĆ?
+which_to_load		KTÓRĄ GRĘ?
+load_corrupt		Błąd odczytu\n'%s' w %s.
+load_failed		Nie udało się\nwczytać gry.
+where_to_save		GDZIE ZAPISAĆ?
+free_blocks_many		DOŚĆ MIEJSCA
+blocks_needed		POTRZEBA %d
+nickname		JAK SIĘ NAZYWASZ?
+already_there		Nazwa '%s'\njuż istnieje\nw %s.
+which_icon		WYBIERZ OBRAZEK\nDLA SWOJEJ GRY
+saving		Zapisywanie '%s'
+created		Zapisano '%s'
+saving_settings		Zapisywanie ustawień
+saving_player		Zapis gry gracza %d
+save_failed		Błąd zapisu\n'%s'.\n{accept} Dalej\n{back} Spróbuj ponownie
+retry		PONÓW
+create_failed		Nie udało się\nutworzyć zapisu.
+where_to_delete		SKĄD USUNĄĆ?
+which_to_delete		KTÓRĄ GRĘ USUNĄĆ?
+deleted		Usunięto '%s'
+delete_failed		Nie udało się\nusunąć '%s'.
+reconnect		Podłącz kontroler\ni naciśnij {start}.
+continue_prompt		{accept} Graj dalej
+load_existing		Wczytaj grę
+no_storage		Brak miejsca na zapis
+no_games		Brak gier
+default_name		GRACZ
+icon		Obrazek %d
+hard_disk		Zapisy lokalne
+press_start		Naciśnij {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Graj
+credits		Twórcy
+key_space		Spacja
+key_back		<<
+key_done		Gotowe
+race_locked		Wygraj na dowolnej arenie w trybie\nŁomot, by odblokować Rajd bramek.
+flags_locked		Wygraj na czterech arenach\nw trybie Łomot lub Rajd bramek,\nby odblokować Polowanie na flagi.
+select_arena		Która arena?
+play_arena		GRAJ
+yes		Tak
+no		Nie
+accept		ZATWIERDŹ
+enable		WŁĄCZ
+disable		WYŁĄCZ
+toggle		PRZEŁĄCZ
+weapons_all		WSZYSTKO
+weapons_melee		WRĘCZ
+weapons_range		DYSTANS
+weapons_movement		RUCH
+weapons_hazard		PUŁAPKI
+unlock_mode		Odblokowywanie
+adjust_screen		Dostosuj ekran
+reset_settings		Przywróć ustawienia
+help_unlock		Wygrywaj mecze\ni zgarniaj nowe\ngadżety!
+help_insane		%s!\nSzybkie auta,\nrywale bez litości.
+help_difficulty		Prędkość aut\ni umiejętności\nkomputera.
+help_computers		Wybierz Nie,\nby grać bez\nkomputera.
+help_weapons		Wybierz broń,\nktóra pojawi się\nna arenie.
+help_options		Zmień ustawienia\nwszystkich trybów.
+help_progress		Zobacz wygrane\nkażdego kierowcy.
+help_music		Głośność muzyki\n%d%%
+help_effects		Głośność efektów\n%d%%
+help_voices		Głośność głosów\n%d%%
+help_screen		Przesuń obraz lub\nzmień jego rozmiar.
+help_looks		Wybierz styl.\nTeraz\n%s
+help_reset		Przywróć\nustawienia\ndomyślne.
+help_look		Bieżący styl\n%s
+progress		Pokaż postępy
+progress_where		Gdzie jest zapis gry?
+progress_which		Który zapis gry?
+progress_character		Która postać?
+progress_weapon		%0: broń %1
+weapon_open		odblokowana
+weapon_locked		zablokowana
+arena_won		...postać już tu wygrała
+arena_not_won		...postać jeszcze tu nie wygrała
+arena_locked		...zablokowana
+film_play		Odtwórz %s
+film_finale		Finał: %s
+progress_trouble		Nie udało się wczytać gry
+of_player		%0 (gracz %1)
+pad_gone		Odłączono kontroler
+pad_again		Podłącz ponownie kontroler\ni naciśnij {start}.
+pad_weapon		Strzał
+pad_personal		Broń osobista
+pad_taunt		Drwina
+pad_horn		Klakson
+pad_radar		Radar
+pad_layout		Pokaż\nsterowanie
+pad_pause		Pauza
+pad_view		Zmień widok
+pad_reverse		Hamulec\nWsteczny
+pad_ahead		Gaz
+vibration		Wibracje
+on		Tak
+off		Nie
+help_vibration_on		Wibracje włączone.
+help_vibration_off		Wibracje wyłączone.
+loading		Wczytywanie: %s
+loading_demo		Wczytywanie areny...
+countdown_go		Start!
+meet_cast		Poznaj naszych bohaterów...
+preview_flags		Polowanie na flagi!
+preview_race		Rajd bramek!
+preview_take		Zdobądź flagę
+preview_return		Zawieź ją do kręgu
+last_one		Finał!
+laps_to_win		Liczba okrążeń
+flag_points_to_win		Punkty do wygranej
+laps_event		Bądź pierwszy na mecie!\nLiczba okrążeń: %0
+help_laps		Do mety!\nLiczba okrążeń: %0
+flag_points_event		Przywieź flagi do kręgu zwycięzców.\nWięcej flag naraz to więcej punktów!\nKto pierwszy zdobędzie tyle punktów, wygrywa: %0
+help_flag_points		Flagi do kręgu!\nPunkty do\nwygranej: %0
+stunt_smacks		Trafienia w akrobacji x2!
+slide_smacks		Trafienia w poślizgu x2!
+flag_point		1 punkt
+flag_points		Pkt: %0
+missed_gate		Pominięta bramka
+wrong_way		Zły kierunek
+follow_arrow		Jedź za strzałką
+driver		%s!
+quick_save		Szybka gra
+trademark		TM
+no_films		Brak filmów
+help_film		{accept} Odtwórz film\n%s
+help_no_film		Wybierz film\ni naciśnij {accept}.
+wins		Wygrywa %0%1!
+smacks		Ciosy: %d!
+wrap_up		WYNIKI
+weapon_smacks		Ciosy z broni
+smacks_of_weapon		Ciosy
+go_on		dalej
+exit		wyjdź
+replay		zagraj ponownie
+won_race		Rajd bramek
+won_flags		Polowanie na flagi
+won_film		Film: %s
+# Ours: the original has no such lines
+spy_in		Zaloguj się
+spy_create		Utwórz konto
+spy_stay		Nie wylogowuj mnie
+spy_out		Wyloguj się
+spy_name		Nazwa konta
+spy_rule		Od 3 do 16 liter i cyfr, najpierw litera
+spy_guest		Graj jako gość
+spy_denied		Sprawdź nazwę i hasło.
+spy_taken		Ta nazwa jest zajęta.
+spy_later		Spróbuj ponownie później.
+spy_version		Wymagana jest inna wersja gry.
+spy_failed		Brak połączenia z WarriorSpy.
+spy_storage		Nie udało się zapisać logowania na urządzeniu.
+spy_password		Sprawdź hasło pokoju.
+spy_profile		Profil
+spy_sync		Nie udało się zsynchronizować postępów.
+spy_capacity		Serwer nie przyjmuje kolejnych kont.
+spy_disabled		Gra online jest wyłączona na tym serwerze.
+spy_suspended		To konto jest zawieszone.
+spy_in_use		To konto jest już zalogowane.
+spy_changed		Pokój się zmienił. Odśwież listę.
+own_page		Konto
+own_sees		Kto widzi, w co gram
+own_friends		Znajomi
+own_everybody		Wszyscy
+own_nobody		Nikt
+own_played		Czas gry   %0 godz. %1 min
+spy_removed		Nie możesz zostać w tym pokoju.
+spy_timeout		Gospodarz nie odpowiedział na czas.
+spy_lost		Utracono połączenie z WarriorSpy.
+spy_edition		Ten pokój wymaga tej samej edycji co u gospodarza.
+spy_content		Brakuje ci zawartości gry. Wybierz pokój z *.
+news_restart		Serwer uruchomi się ponownie za %0 min
+news_restart_one		Serwer uruchomi się ponownie za 1 min
+news_restart_now		Serwer uruchamia się ponownie
+news_newer		Jest już wersja %0! Zaktualizuj, kiedy chcesz
+news_update		Jest już wersja %0! Zaktualizuj w ciągu %1 min, aby dalej grać online
+news_update_one		Jest już wersja %0! Zaktualizuj w ciągu 1 min, aby dalej grać online
+news_update_now		Jest już wersja %0! Zaktualizuj, aby grać online
+update_title		Czas na aktualizację!
+update_needed		To jest wersja %0. WarriorSpy wymaga wersji %1.
+update_how		Wyjdź z gry i zaktualizuj ją w launcherze.
+spy_restarting		Serwer uruchamia się ponownie z powodu aktualizacji. Gra sama zaloguje się znowu.
+party		Grupa
+party_friends		Znajomi
+party_add		Dodaj znajomego
+party_choose		Wybierz
+party_invite		Zaproś
+party_uninvite		Cofnij zaproszenie
+party_join		Dołącz do grupy
+party_decline		Odrzuć
+party_accept		Przyjmij
+party_befriend		Dodaj do znajomych
+party_unfriend		Usuń ze znajomych
+party_withdraw		Cofnij prośbę
+party_block		Zablokuj
+party_leave		Opuść grupę
+party_remove		Usuń z grupy
+party_follow		Dołącz do lidera
+party_offline		Offline
+party_online		Online
+party_lobby		W pokoju
+party_match		W meczu
+party_elsewhere		W grupie
+party_together		W twojej grupie
+party_invited		Zaproszono
+party_declined		Odmowa
+party_invites_you		Zaprasza cię
+party_asks		Chce cię dodać
+party_waits		Brak odpowiedzi
+party_leads		Lider
+party_stays		Zostaje
+party_cannot		Nie może dołączyć
+party_invites		%0 zaprasza cię do grupy
+party_asked		%0 ma już twoją prośbę.
+party_nobody		Nie ma gracza o nazwie %0.
+party_many		Twoja lista znajomych jest pełna.
+party_full		Grupa jest pełna.
+party_over		Tej grupy już nie ma.
+party_no		To się nie udało.
+party_removed		Usunięto cię z grupy.
+party_places		Za mało miejsc dla całej grupy.
+party_cannot_come		%0 nie może dołączyć do tej gry.
+party_picks		%0 wybiera grę.
+party_account		Zaloguj się na konto,\nby grać ze znajomymi.
+party_none		Zaproś znajomych\ni grajcie razem.
+party_no_friends		Dodaj znajomych\nwedług nazwy konta.
+online_rooms		Gry online
+online_create		Utwórz grę
+online_join		Dołącz
+online_unique		Bez powtarzania kierowców
+online_players		Gracze
+online_ready		Gotowy
+online_choose		Wybierz kierowcę
+online_waiting		Oczekiwanie
+online_watch		Obserwuj
+online_skip		Pomiń
+online_chat		Czat
+online_send		Wyślij
+online_password		Hasło
+online_leave		Opuść
+online_connecting		Łączenie…
+online_refresh		Odśwież
+online_failed		Nie udało się dołączyć
+online_original		* Oryginalna wersja Xbox bez %0
+online_full		Brak miejsc
+online_phone		Na telefonie może grać do %0 graczy.
+online_content		Zawartość
+content_original		Oryginalny Xbox
+content_all		PS2 i HD
+content_only		Gracze mający tylko wersję Xbox nie mogą dołączyć.
+content_held		%0 ma tylko wersję Xbox.
+online_sit		Gracz %0: naciśnij {accept}, aby grać tutaj
+event		Tryb
+arena		Arena
+room		Pokój
+help_tournament		Trzy areny z rzędu.\nLiczą się wszystkie\npunkty!
+help_players		Ilu graczy zmieści\nsię w pokoju.
+help_unique		Żaden kierowca nie\npowtarza się. Tylko\ndo 10 graczy.
+help_password		Dołączy tylko ten,\nkto je zna.
+help_room		Gracze, czas,\nzawartość\ni hasło.
+help_host		Utwórz własną grę.\nInni znajdą ją\nna tej liście.
+help_no_games		Teraz nie ma\notwartych gier.\nUtwórz własną!
+help_spy_in		Użyj konta,\nktóre już masz.
+help_spy_create		Pierwszy raz? Wybierz\nnazwę i hasło.
+help_spy_stay		Tak: od teraz\nto urządzenie loguje\nsię samo.
+help_spy_profile		Zapis gry powiązany\nz twoim kontem.
+help_spy_guest		Graj bez konta,\nbez znajomych\ni postępów.
+help_own_sees		Kto widzi, kiedy\ni w co grasz.
+help_spy_out		Wyloguj się\nna tym urządzeniu.
+needs_later		%0 wymaga wersji na PS2 lub nowszej.
+needs_overdrive		Wybierz zasady Overdrive, aby użyć %0.
+team_race		Drużynowy rajd bramek
+team_smacks		Drużynowy łomot
+pickup		52 centy
+team_race_event		Wygrywa pierwsza drużyna na mecie!\nLiczba okrążeń: %0\nŚciga się jedno auto z drużyny.
+help_team_race		Pomóż kierowcy\ndrużyny wygrać!\nLiczba okrążeń: %0
+team_smacks_event		Wygrywa pierwsza drużyna z kompletem!\nLiczba ciosów: %0
+help_team_smacks		Wygrajcie drużynowo!\nLiczba ciosów: %0
+pickup_event		Wygrywa, kto pierwszy zbierze 52 centy!\nKażdy cios kosztuje cię monety.
+help_pickup		Zbierz pierwszy\n52 centy!
+time_limit		Limit czasu
+time_minutes		%0 min
+time_line		Limit czasu: %0 min
+help_time		Po tym czasie\nwygrywa najlepszy\nwynik.
+help_time_flags		Po tym czasie nikt\nnie wraca. Wygrywa\nostatni albo ten,\nkto ma wszystkie\nflagi.
+time_wise		Przy ponad %0\ngraczach zaleca się\nlimit czasu.
+sudden_death		Nagła śmierć!
+sudden_note		Teraz nikt już nie wraca!
+still_in		Zostało: %0
+team		Drużyna
+tournament		Turniej
+tournament_won		%0 wygrywa turniej!
+tournament_tie		Remis!
+tournament_decides		Rozstrzyga %0
+tournament_open		Każdy może wygrać!
+discord_join		Wpadnij na nasz Discord!
+discord_open		Otwórz link
+discord_talk		Dołącz do rozmowy
+tournament_next		Następny poziom
+tournament_gates		Bramki
+team_wins		Wygrywa drużyna: %0!
+team.1		Pomarańczowi
+team.2		Niebiescy
+team.3		Kowadła
+team.4		Bomby
+team.5		Czaszki
+team.6		Kaktusy
+team.7		Kości
+team.8		Ryby
+team.9		Pioruny
+team.10		Korony
+team.11		Serca
+team.12		Duchy
+team.13		Zębatki
+team.14		Podkowy
+team.15		Rakiety
+team.16		Grzyby
+racer		Ścigacz
+boss_bash		Boss Bash
+end_game		Zakończ grę
+sound_behind		Dźwięk w tle
+help_sound_behind		Odtwarzaj dźwięk\npo zmianie okna.
+display		Obraz
+help_display		Dostosuj okno\ni grafikę.
+automatic		Auto
+window		Okno
+window_window		W oknie
+window_borderless		Bez ramek
+window_full		Pełny ekran
+help_window		Graj w oknie\nlub na pełnym\nekranie.
+monitor		Monitor
+help_monitor		Wybierz ekran\ndo gry.
+resolution		Rozdzielczość
+help_resolution		Tylko pełny ekran.\nAuto dopasuje\nrozdzielczość\ndo ekranu.
+aspect		Proporcje
+help_aspect		Auto wypełni okno.\nInne proporcje\nmogą dodać\nczarne pasy.
+scale		Skala obrazu
+help_scale		Zmniejsz, by gra\ndziałała szybciej\nkosztem detali.
+samples		Wygładzanie
+help_samples		Wygładza brzegi.\nNiższa wartość\nprzyspiesza grę.
+vsync		Synchronizacja pionowa
+help_vsync		Zapobiega rwaniu\nobrazu. Wyłącz,\nby skrócić czas\nreakcji.
+rate		Liczba klatek
+rate_display		Jak na ekranie
+rate_unlimited		Bez limitu
+help_rate		Klatki na sekundę.\nW oryginale 30.
+view		Pole widzenia
+help_view		Ile areny widzisz.\n100% tak jak\nw oryginale.
+score_size		Rozmiar panelu
+help_score_size		Dostosuj wielkość\npunktacji oraz ikon\nbroni i kierowcy.
+score_width		Szerokość panelu
+score_edges		Krawędzie
+help_score_width		Rozmieść punkty\ni broń na szerokim\nekranie.
+two_players		Dwóch graczy
+players_beside		Obok siebie
+players_above		Jeden nad drugim
+help_two_players		Podział szerokiego\nekranu między\ndwóch graczy.
+lighting		Oświetlenie
+lighting_original		Oryginalne
+help_lighting		Wybierz światło\nz HD lub swojej\nwersji gry.
+films		Filmy
+films_television		Telewizor
+films_plain		Bez ramki
+help_films		Oglądaj filmy\nw starym telewizorze\nalbo bez niego.
+lettering		Litery
+lettering_new		Nowe
+lettering_original		Oryginalne
+help_lettering		Wybierz nowe litery\nlub te ze swojej\nwersji gry.
+usual_display		Przywróć obraz
+help_usual_display		Przywróć domyślne\nwartości na tej\nstronie.
+# Controls
+controls		Sterowanie
+help_controls		Ustaw klawiaturę,\nmysz i kontroler.
+help_avatar		Wybierz obrazek\nobok swojego\nimienia.
+keys		Klawiatura i mysz
+help_keys		Zmień klawisze\ni przyciski myszy.
+pad		Kontroler
+help_pad		Zmień przyciski\nkontrolera.
+buttons		Ikony przycisków
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Klawiatura
+help_buttons		Auto pokazuje\nostatnio używane\nurządzenie.
+help_buttons_player		Auto pokazuje pad\ntego gracza.
+dead_zone		Martwa strefa
+help_dead_zone		Jak daleko ruszasz\ndrążkiem, zanim\nzareaguje. Dawniej\nbyło to 20%.
+keyboard		Klawiatura
+keyboard_shared		Z kontrolerem 1
+keyboard_alone		Osobny gracz
+help_keyboard		Osobny gracz:\npierwszy kontroler\nprzypada wtedy\ngraczowi 2.
+usual_controls		Reset sterowania
+help_usual_controls		Przywróć domyślne\nsterowanie i opcje\nna tej stronie.
+usual_keys		Reset klawiszy
+usual_pad		Reset przycisków
+xbox_pad		Oryginalny Xbox
+help_xbox_pad		Przyciski z pierwszej\nwersji na Xboxa.
+help_usual_places		Przywróć układ\ndomyślny.
+steer_left		Skręt w lewo
+steer_right		Skręt w prawo
+nose_up		Przód w górę
+nose_down		Przód w dół
+help_place		Wybierz i naciśnij\nnowy klawisz.\nPrzejdź w lewo\nlub prawo, by\nzmienić pole.
+help_place_pad		Wybierz i naciśnij\nnowy przycisk.\nPrzejdź w lewo\nlub prawo, by\nzmienić pole.
+press_key		Naciśnij klawisz\nlub przycisk myszy.\n\n%s
+press_button		Naciśnij przycisk\nlub spust albo\nwychyl drążek.\n\n%s
+swapped		Zamiana z\n%s
+left_without		Brak przypisania\ndla %s
+view_controls		Pokaż sterowanie
+help_view_controls		Zobacz bieżący\nukład przycisków.
+turn		Skręt
+pitch		Nachylenie
+drive		Jazda
+stunt_up		Salto
+stunt_down		Skok
+stunt_left		Unik w lewo
+stunt_right		Unik w prawo
+boost		Turbo
+name_right_shift		Shift P
+name_right_ctrl		Ctrl P
+name_right_alt		Alt Gr
+name_left_gui		Meta L
+name_right_gui		Meta P
+name_application		Menu
+name_printscreen		PrtSc
+name_scrolllock		Scroll
+name_pause		Pauza
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Ekran główny
+name_misc1		Udostępnij
+name_paddle1		Łopatka 1
+name_paddle2		Łopatka 2
+name_paddle3		Łopatka 3
+name_paddle4		Łopatka 4
+
+touch_size		Rozmiar przycisków
+help_touch_size		Wielkość przycisków\ndotykowych.
+touch_inset		Odstęp od boków
+help_touch_inset		Odsuń przyciski\nod boków ekranu.
+touch_lift		Wysokość przycisków
+help_touch_lift		Podnieś przyciski\nnad dolną krawędź.
+touch_opacity		Krycie
+help_touch_opacity		Ile widać przez\nprzyciski.
+touch_left		Dla leworęcznych
+help_touch_left		Kieruj prawym\nkciukiem, a strzelaj\nlewym.
+name_touchpad		Panel dotykowy
+award_message		Osiągnięcie!
+award_messages_on		Komunikaty: wł.
+award_messages_off		Komunikaty: wył.
+award_done		Zdobyte %0
+award_open		Jeszcze nie
+award_hidden		Tajne
+award_hidden_text		Zobaczysz, gdy je odblokujesz.
+award_not_here		Twoja wersja gry nie ma tego, co jest potrzebne.
+award_other_rules		Tylko z zasadami Overdrive.
+rule_set		Zasady
+overdrive_rules		Overdrive
+xbox_rules		Oryginalny Xbox
+help_overdrive_rules		Jak na PS2 i w HD:\nakrobacje i turbo,\nokrążenia i punkty za\ndostarczone flagi.
+help_xbox_rules		Gra z Xboksa z 2001 roku:\nbez akrobacji i turbo,\nbramki zamiast okrążeń,\n4 flagi naraz wygrywają.
+# Numbered entries in the order of CelText.txt.
+cel.7		Oto dzisiejsi zawodnicy!
+cel.9		Moździerz
+cel.10		Bułat
+cel.11		Topór
+cel.12		Kij bejsbolowy
+cel.13		Granat
+cel.14		Rękawice bokserskie
+cel.15		Działa burtowe
+cel.16		Karabin Gatlinga
+cel.17		Piła łańcuchowa
+cel.18		Bomby kasetowe
+cel.19		Kusza z dynamitem
+cel.20		Rębak
+cel.21		Odkurzacz
+cel.22		Oszczep
+cel.23		Promień mrozu
+cel.24		Młot
+cel.25		Harpun
+cel.26		Śmigłowiec bojowy
+cel.27		Owca z TNT
+cel.28		Tasaki
+cel.29		Kamuflaż
+cel.30		Piła tarczowa
+cel.31		Mina atomowa
+cel.32		Broń osobista
+cel.33		Przenośna dziura
+cel.34		Dopalacz rakietowy
+cel.35		Pocisk samonaprowadzający
+cel.36		Promień kurczący
+cel.37		Thompson
+cel.38		Sprężyna
+cel.39		Błyskawica
+cel.40		Laser
+cel.41		Wszystko
+cel.42		Wręcz
+cel.43		Dystans
+cel.44		Ruch
+cel.45		Pułapki
+cel.46		Łomot
+cel.47		Rajd bramek
+cel.48		Polowanie na flagi
+cel.49		Wygraj! Liczba ciosów: %0
+cel.50		Wygraj! Liczba bramek: %0
+cel.51		Dostarcz cztery flagi do kręgu\nzwycięzców przed rywalami!
+cel.52		Wygraj! Liczba\nciosów: %0
+cel.53		Liczba bramek\ndo wygranej: %0
+cel.54		Przywieź cztery\nflagi do kręgu\njako pierwszy!
+cel.55		Żółtodziób
+cel.56		As kreskówki
+cel.57		Kompletny świr
+cel.58		Nigdy
+cel.59		Wolno
+cel.60		Normalnie
+cel.61		Szybko
+cel.62		Arena: %0\n(%1)
+cel.63		Broń: %0
+cel.64		Postać i pojazd:\n%0
+cel.65		Gratulacje!
+cel.66		Oto twoje zdobycze!
+cel.67		Start
+cel.68		Filmy wstępne
+cel.69		Wczytywanie...
+cel.70		Zacznij grę
+cel.71		Dołącz
+cel.72		Szybka gra
+cel.73		Utwórz/wczytaj
+cel.74		Gracz
+cel.75		Poziom trudności
+cel.76		Dalej
+cel.77		Czekamy na: %0...
+cel.78		Zmień rozmiar,\naż zobaczysz\nobie Violet.\nSkala %.2f
+cel.79		Przesuń obraz,\naż zobaczysz\nobie Violet.\nx=%d, y=%d
+cel.80		Ten tryb jest jeszcze zablokowany.
+cel.81		Wybierz tryb
+cel.82		Ta arena jest jeszcze zablokowana.
+cel.83		Wpisz imię
+cel.84		Wybierz zapis gry
+cel.85		Wybierz ksywkę\nlub wpisz nową.
+cel.86		Ksywki
+cel.87		Nowe imię
+cel.88		Wybierz obrazek\ndo zapisu gry.
+cel.89		Brak gier
+cel.90		Pamięć
+cel.91		OK
+cel.92		Utwórz
+cel.93		Utwórz nowy
+cel.94		Usuń
+cel.95		Usuń zapis
+cel.96		Usunąć '%0'\nna zawsze?
+cel.97		wł.
+cel.98		wył.
+cel.99		Włącz wszystko
+cel.100		Wyłącz wszystko
+cel.101		Włącz broń białą
+cel.102		Wyłącz broń białą
+cel.103		Włącz broń dystansową
+cel.104		Wyłącz broń dystansową
+cel.105		Włącz ruch
+cel.106		Wyłącz ruch
+cel.107		blokada
+cel.108		Wznów
+cel.109		Zacznij od nowa
+cel.110		Zacząć od nowa?
+cel.111		Opcje
+cel.112		Ustawienia trybu
+cel.113		Przywróć domyślne
+cel.114		Te opcje blokują\nnagrody. Ustaw\nOdblokowywanie\nna Tak, by zdobyć\nnowe rzeczy.
+cel.115		Skaluj obraz
+cel.116		Przesuń obraz
+cel.117		Zakończ
+cel.118		Zakończyć?
+cel.119		PAUZA
+cel.120		Tak
+cel.121		Nie
+cel.122		Pokaż radar
+cel.123		Pokaż tekst
+cel.124		Odtwarzaj głosy
+cel.125		Pokaż ciosy
+cel.126		Dodaj flagi
+cel.127		Muzyka
+cel.128		Efekty
+cel.129		Głosy
+cel.130		Broń
+cel.131		Menu główne
+cel.132		Auta komputera
+cel.133		Bramki do wygranej
+cel.134		Ciosy do wygranej
+cel.135		Dziki owczy zachód
+cel.136		Dolina Śmierci
+cel.137		Szał na płaskowyżu
+cel.138		Bagienne bęcki
+cel.139		Świątynia Wybuchu
+cel.140		Gamoń i wulkan
+cel.141		Bal potworów
+cel.142		Zamek hrabiego
+cel.143		Czeska malina
+cel.144		Paplanina 5
+cel.145		Księżycowy świr
+cel.146		Spadające gwiazdy
+cel.147		Pustynia
+cel.148		Dżungla
+cel.149		Transylwania
+cel.150		Kosmos
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Plugawy Dziób
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Hrabia Earl
+cel.160		Mózg Brian
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Plugawy Dziób
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		Dziś o ósmej
+cel.172		W blasku fleszy
+cel.173		Męska porcja
+cel.174		Wylotka
+cel.175		555-DOMX
+cel.176		Ale jaja!
+cel.177		Dzwoni Zogar!
+cel.178		M.E.A.T.
+cel.179		Wielki przyrodni brat
+cel.180		Błyskawiczny kucharz
+cel.181		Domek Trix
+cel.182		Kop ze mną
+cel.183		Po prostu Bruce
+cel.184		Style obrazu
+cel.185		Styl: %0
+cel.186		Plastik
+cel.187		Szkic ołówkiem
+cel.188		Czarno-biała TV
+cel.189		Tablica
+cel.190		Kreskówka (domyślnie)
+cel.191		Pokaż postępy
+language		Język
+help_language		Wybierz język\nmenu.
+language_system		System
+language_name		Polski
+# Stunts and achievements
+tip.598		Wskazówka: %0
+tip.600		Akrobacje to podstawa! Użyj %0, by robić uniki, salta i skoki.
+tip.601		Traf rywala podczas akrobacji lub poślizgu, by zdobyć podwójne punkty!
+tip.602		Rób salta i zbieraj zdrowie, by napełnić pasek turbo. Użyj %0, by włączyć turbo.
+tip.603		Podczas uniku otrzymujesz mniej obrażeń.
+tip.604		Przeskakuj zapadnie i wyboje, bo inaczej wystrzelą cię w powietrze.
+tip.605		Połącz moździerz Violet z saltem, by wykonać rakietowy skok i zgarnąć podwójne punkty!
+tip.606		Przy dużej prędkości ostro zahamuj i skręć, by wpaść w poślizg.
+tip.607		Rada mistrza! Zrób salto na samym początku podjazdu, a polecisz pod niebo!
+tip.613		Łącz turbo z saltami, by dostać się do tajnych miejsc lub zgubić rywali.
+tip.614		Użyj %0 do sterowania autem w powietrzu.
+tip.623		Dynamit na aucie? Zrób unik tuż przed wybuchem, a oberwiesz o wiele mniej.
+tip.624		Trafiasz kogoś z kuszy z dynamitem? Zrób unik, by podwoić liczbę ciosów!
+tip.628		Na arenie Zamek hrabiego szybciej przeskoczysz fosę, niż przejedziesz przez most.
+tip.635		Pasek turbo jest w prawym dolnym rogu ekranu.
+action.right_stick		Prawy drążek
+action.forward_stunt		Akrobacja w przód
+action.stunt		Akrobacja
+action.do_stunts		Czas na akrobacje!
+action.powerslide		Poślizg
+achievements		Osiągnięcia
+help_achievements		Zobacz swoje\nosiągnięcia.
+achievement.0.name		Gwiazda kreskówki
+achievement.0.detail		Wygraj na wszystkich arenach we wszystkich trybach
+achievement.1.name		Nowy talent
+achievement.1.detail		Wygraj na dowolnej arenie
+achievement.2.name		Pięściarz
+achievement.2.detail		Wygraj na wszystkich arenach w trybie Łomot
+achievement.3.name		Demon prędkości
+achievement.3.detail		Wygraj na wszystkich arenach w trybie Rajd bramek
+achievement.4.name		Zbieracz
+achievement.4.detail		Wygraj na wszystkich arenach w trybie Polowanie na flagi
+achievement.5.name		Finał
+achievement.5.detail		Wygraj 12 różnych meczów jedną postacią
+achievement.6.name		Tu rządzę!
+achievement.6.detail		Zajmij pierwsze miejsce na każdej pustynnej arenie w trybach Łomot, Rajd bramek i Polowanie na flagi
+achievement.7.name		Bokiem
+achievement.7.detail		W trybie Łomot zahamuj i wpadnij w poślizg, po czym traf rywala w poślizgu, by zdobyć podwójne ciosy
+achievement.8.name		Fikołki
+achievement.8.detail		Zdobądź 10 doładowań turbo w jednym meczu, robiąc salta w przód
+achievement.9.name		Nie trafisz!
+achievement.9.detail		Zrób 10 uników w bok w jednym meczu
+achievement.10.name		Walec
+achievement.10.detail		Rozpłaszcz 3 różnych rywali, wpadając na nich podczas uników w jednym wyścigu w trybie Rajd bramek
+achievement.11.name		Bez faworytów
+achievement.11.detail		Wygraj w trybie Łomot, zdobywając punkty co najmniej 10 różnymi rodzajami broni
+achievement.12.name		Purysta
+achievement.12.detail		Wygraj w trybie Łomot, używając tylko ulubionej broni swojej postaci
+achievement.13.name		Nitro
+achievement.13.detail		Wygraj w trybie Rajd bramek po użyciu turbo 20 razy
+achievement.14.name		Chomik
+achievement.14.detail		Wygraj w trybie Polowanie na flagi, dostarczając co najmniej dwa razy po 3 flagi lub więcej
+achievement.15.name		Sprytny kojot
+achievement.15.detail		W Dolinie Śmierci strzel z broni podstawowej do tarczy, by zrzucić na rywala ciężar o masie 100 ton
+no_vulkan		ReRun rysuje za pomocą Vulkana, a żadna karta graficzna w tym komputerze go nie obsługuje.\nZwykle pomaga nowszy sterownik karty graficznej.
+stopped		ReRun musiał się zamknąć:\n%0
+stopped_files		Brakuje pliku gry albo jest uszkodzony:\n%0\nZwykle pomaga ponowne zainstalowanie gry w programie startowym.

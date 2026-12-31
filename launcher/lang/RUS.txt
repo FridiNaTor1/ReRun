@@ -1,0 +1,200 @@
+language_name		Русский
+language_tag		ru
+play		ИГРАТЬ
+install		УСТАНОВИТЬ
+game_files		ФАЙЛЫ ИГРЫ
+settings		НАСТРОЙКИ
+about		О ПРОГРАММЕ
+quit		ВЫХОД
+hint_move		Двигаться
+hint_point		Указать
+hint_choose		Выбрать
+hint_back		Назад
+hint_change		Изменить
+hint_stop		Стоп
+hint_use_folder		Выбрать папку
+hint_pages		Страница
+yes		ДА
+no		НЕТ
+on		ВКЛ.
+off		ВЫКЛ.
+ok		ОК
+back		НАЗАД
+cancel		ОТМЕНА
+stop		СТОП
+bar_game		Игра: %0
+bar_no_game		Игра ещё не установлена
+starts_at_once		До старта: %0. Нажми любую клавишу, чтобы остаться здесь.
+new_version		НОВИНКА: %0
+quit_while_working		Копирование ещё идёт.\nОстановить и выйти? Потом можно продолжить с этого места.
+starting		ПОЕХАЛИ!
+start_failed		Не удалось запустить игру.\n%0
+game_broke_off		Игра закрылась из-за ошибки (%0).
+no_vulkan		ReRun рисует с помощью Vulkan, а ни одна видеокарта этого компьютера его не поддерживает.\nОбычно помогает более новый драйвер видеокарты.
+game_missing		В папке запуска нет программы игры. Скачай ReRun заново с сайта проекта.
+not_complete		Сначала заверши установку этой версии.
+
+files_none		ReRun использует твою копию игры.\nВыбери образ диска или папку со всеми файлами с диска.
+files_some		Можно установить несколько версий сразу.
+files_recommended		Советуем версию для PlayStation 2 или новее. В них больше контента.
+files_hd_folder		ПАПКА PS3
+files_install		УСТАНОВИТЬ ВЕРСИЮ
+state_ready		Готова
+state_plays		Готова и выбрана
+state_unfinished		Не завершено
+state_waits		Установлена, игра доступна позже
+state_absent		Не установлена
+plays_later		Эту версию игры уже можно установить. Для запуска понадобится более новая версия ReRun.
+version_xbox-usa		Xbox, США
+version_xbox-eur		Xbox, Европа
+version_gc-usa		GameCube, США
+version_gc-eur		GameCube, Европа
+version_ps2-eur		PlayStation 2, Европа
+version_ps3-usa		PlayStation 3, США
+version_ps3-eur		PlayStation 3, Европа
+content_original		Всё из версии для Xbox
+content_boss_bash		Арена «Битва боссов»
+content_new_weapons		Ятаган, Копьё, Овца с тротилом, Невидимость, Молния
+content_other_edition		Другие могут играть и с дополнениями. Чтобы сыграть вместе по сети, выберите комнату со звёздочкой (*).
+version_play		ИГРАТЬ В ЭТУ
+version_verify		ПРОВЕРИТЬ
+version_remove		УДАЛИТЬ
+version_continue		ПРОДОЛЖИТЬ
+version_repair		ИСПРАВИТЬ
+remove_question		Удалить %0 с устройства?\nСохранения и настройки останутся.
+installed_at		Папка: %0
+
+choose_source		ГДЕ ИГРА?
+choose_folder		КАКАЯ ПАПКА?
+folder_up		На уровень выше
+folder_empty		Здесь игры нет
+folder_empty_folders		Вложенных папок нет
+folder_closed		Не удалось открыть папку
+use_folder		ВЫБРАТЬ ПАПКУ
+system_chooser		СИСТЕМНОЕ ОКНО
+place_home		Домашняя папка
+place_downloads		Загрузки
+place_computer		Компьютер
+place_last		Последняя папка
+
+looking_for		ПОСМОТРИМ
+found		НАШЛАСЬ!
+not_found		ХМ...
+looking		Ищем...
+found_is		%0
+found_room		Нужно %0. Свободно: %1.
+found_to		Место установки: %0
+found_there		Версия уже установлена. Повторная установка исправит ошибки.
+source_unsupported		ReRun не узнаёт эту версию.\nВыбери образ диска (ISO, RVZ, BIN, DPK) или папку со всеми файлами с диска.
+source_incomplete		Нет файла игры: %0
+source_bad		Повреждён файл игры: %0
+source_unreadable		Ошибка чтения. Диск ещё подключён?
+source_other_game		Это другая игра или версия, которую ReRun не знает.\nПодходят: PlayStation 3 (Европа, США), PlayStation 2 (Европа), Xbox (Европа, США), GameCube (Европа, США).
+source_cut_short		Образ диска обрезан или повреждён. Скопируй его ещё раз или сделай новый с диска.
+source_packed		Этот файл упакован, и ReRun не может заглянуть внутрь.\nСначала распакуй его. Потом выбери ISO, BIN или DPK, который был внутри.
+another		ВЫБРАТЬ ДРУГОЕ
+
+installing		УСТАНОВКА
+verifying		ПРОВЕРКА
+removing		УДАЛЕНИЕ
+work_part		%0 из %1
+work_checking		Ищем уже установленные файлы
+stop_question		Остановить сейчас?\nФайлы останутся. Можно продолжить позже.
+done		ГОТОВО!
+install_done		Установка %0 завершена.
+verify_done		Все файлы %0 в порядке.
+remove_done		Версия %0 удалена.
+stopped		ОСТАНОВЛЕНО
+install_stopped		Установка не завершена. Запусти её снова, чтобы продолжить.
+verify_stopped		Проверка остановлена.
+remove_stopped		Удалены не все файлы.
+went_wrong		ОЙ!
+verify_damaged		Отсутствуют или повреждены файлы: %0.\nДля восстановления нужен образ диска или папка с игрой.
+no_space		Не хватает %0 свободного места.
+unsafe_folder		В папке есть другие файлы. Выбери пустую папку в настройках.
+wrong_version		В этой папке другая версия.
+write_failed		Не удалось записать файл %0
+
+set_language		Язык
+set_language_help		Выбери язык программы запуска и игры.
+set_base		Основная версия
+set_auto		Автоматически
+set_base_help		Xbox и GameCube используют дополнительное оружие из версий для PS3 или PS2. Можно выбрать одну из них и играть только в неё.
+set_updates		Искать обновления
+set_updates_help		При каждом запуске. Без твоего согласия ничего не установится.
+set_look_now		Проверить сейчас
+set_look_now_help		Проверяет, есть ли новая версия на сайте проекта.
+set_at_once		Сразу запускать игру
+set_at_once_help		До старта есть пара секунд. Нажми любую клавишу, чтобы остаться здесь.
+set_whole_screen		На весь экран
+set_whole_screen_help		В оконном режиме окно можно перемещать. Сменить режим можно и через Alt+Enter.
+set_calm		Меньше движения
+set_calm_help		Страницы и таблички не двигаются.
+set_folder		Папка игры
+set_folder_help		Здесь будут новые версии. Уже установленные останутся на месте.
+set_steam		Добавить в Steam
+set_steam_help		ReRun в твоей библиотеке. Играй с дивана в игровом режиме Steam.
+set_desktop		Добавить в список программ
+set_desktop_help		Со значком, как у других программ.
+is_added		Добавлено
+steam_absent		Steam не найден
+steam_done		ReRun появится в библиотеке при следующем запуске Steam.
+desktop_done		ReRun теперь в списке программ.
+steam_running		Steam запущен и отменит изменение.\nПолностью закрой Steam (Steam, Выход) и попробуй снова.
+steam_bad_file		Не удалось прочитать список сторонних игр Steam. Ничего не изменилось.
+steam_cannot_write		Не удалось сохранить список сторонних игр Steam.
+desktop_cannot_write		Не удалось создать ярлык.
+
+update		НОВАЯ ВЕРСИЯ
+update_looking		Ищем обновления...
+update_none		У тебя последняя версия.
+update_there		Вышел ReRun %0! У тебя версия %1.
+update_now		СКАЧАТЬ
+update_later		ПОЗЖЕ
+update_skip		ПРОПУСТИТЬ
+update_page		НА САЙТ
+update_loading		ЗАГРУЗКА %0
+update_restart		ReRun скоро перезапустится.
+update_done		Теперь у тебя ReRun %0. Удачи на арене!
+update_failed		Обновление не удалось. Старая версия на месте.\n%0
+update_no_info		Новой версии пока нет.
+net_not_yet		ReRun ещё не вышел. До выхода программа не ищет обновления.
+update_not_package		Эта сборка сделана вручную и сама не обновляется.
+update_by_hand		На Android скачай новый APK с сайта и установи его поверх этой версии.
+update_no_package		В новой версии нет пакета для этого устройства.
+update_bad_answer		Сайт проекта прислал неверный ответ.
+update_bad_package		Получен неверный пакет.
+update_bad_plan		Не удалось прочитать план обновления.
+update_damaged		Загруженные файлы повреждены. Попробуй ещё раз.
+update_cannot_write_folder		Нет доступа для записи в папку ReRun: %0
+update_cannot_replace		Не удалось заменить файл %0
+update_half		Файлы разных версий перемешались. Скачай ReRun заново с сайта проекта.
+update_still_open		ReRun ещё открыт.
+net_unreachable		Сайт недоступен. Есть подключение к интернету?
+net_timeout		Сайт не отвечает.
+net_interrupted		Соединение прервано.
+net_refused		Запрос отклонён (%0).
+net_too_large		Слишком большой ответ.
+net_cannot_write		Ошибка записи. Диск заполнен?
+net_no_curl		В системе нет библиотеки для загрузки файлов (libcurl).
+net_address		Неверный адрес.
+cancelled		Остановлено.
+
+about_text		ReRun — бесплатная программа от поклонников Cel Damage. Для игры нужны файлы из твоей копии.
+about_owners		Права на Cel Damage, название и логотип принадлежат их владельцам, которые не связаны с ReRun.
+about_version		Версия %0
+about_thanks		БЛАГОДАРНОСТИ
+about_page		САЙТ
+about_saves		СОХРАНЕНИЯ
+about_report		СОХРАНИТЬ ОТЧЁТ
+broke_off_before		В прошлый раз ReRun закрылся из-за ошибки.
+report_ask		Сохранить отчёт об ошибке? Кому его отправить, решаешь ты.
+report_done		Отчёт сохранён:\n%0\nВ нём журналы, настройки и последние записи матчей с именами игроков. Файлов игры и паролей в нём нет.
+report_share		Поделиться им сейчас?
+thanks_game		создали Cel Damage, все эти машины, оружие, миры и весь этот грохот.
+thanks_hd		создали Cel Damage HD, откуда взяты картинки достижений.
+thanks_buttons		нарисовал кнопки, клавиши и геймпады, которые ты видишь повсюду.
+thanks_letters		нарисовали буквы для программы запуска.
+thanks_sdl		написал код, который открывает окно, считывает нажатия на геймпаде и воспроизводит звук.
+thanks_stb		написал код, который превращает шрифты в картинки.
+notices		ЛИЦЕНЗИИ

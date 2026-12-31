@@ -1,0 +1,5 @@
+add_library(rerun_install STATIC source.cpp ps2.cpp gamecube.cpp install.cpp ${PROJECT_SOURCE_DIR}/third_party/zstd/zstddeclib.c)
+set_source_files_properties(${PROJECT_SOURCE_DIR}/third_party/zstd/zstddeclib.c PROPERTIES COMPILE_OPTIONS "$<IF:$<BOOL:${MSVC}>,/w,-w>")
+target_include_directories(rerun_install SYSTEM PRIVATE ${PROJECT_SOURCE_DIR}/third_party/zstd)
+target_include_directories(rerun_install PUBLIC ${PROJECT_SOURCE_DIR})
+target_link_libraries(rerun_install PRIVATE rerun_engine)

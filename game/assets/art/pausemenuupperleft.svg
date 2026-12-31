@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 256">
+  <defs>
+    <g id="bolt">
+      <ellipse rx="2.65" ry="2.5" fill="#383840"/>
+      <ellipse cx="-.31" cy="-.14" rx="1.6" ry="1.42" fill="#827989"/>
+      <ellipse cx="-.73" cy="-.8" rx=".67" ry=".42" fill="#aea7b4"/>
+    </g>
+  </defs>
+  <path fill="#57555d" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M1.27 8.33L28.62 7.03L28.22 257L2.16 257Z"/>
+  <path fill="#807989" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M1.72 10.51L9.61 10.72L9.41 111.33L10.02 257L1.83 257Z M20.36 21.57L28.41 19.26L28.26 257L20.33 257Z"/>
+  <path fill="#3b3842" d="M1 50.77L10 51.44L10 52.53L1 51.98Z M1 117L10 116.31L10 117.69L1 118.41Z M1 211L10 209.09L10 210.45L1 212.19Z M20 123L29 124L29 125.34L20 124.26Z M20 216L29 217.84L29 219.1L20 217.14Z"/>
+  <use href="#bolt" x="5.56" y="37.68"/>
+  <use href="#bolt" x="24.39" y="41.28"/>
+  <use href="#bolt" x="5.64" y="111.68"/>
+  <use href="#bolt" x="24.23" y="120.09"/>
+  <use href="#bolt" x="5.9" y="127.48"/>
+  <use href="#bolt" x="24.56" y="145.16"/>
+  <use href="#bolt" x="5.87" y="211.6"/>
+  <use href="#bolt" x="24.32" y="201.07"/>
+  <g id="cap">
+  <path fill="#54515c" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M.47 9.66L10.11 .61L22.74 1.16L31.42 11.58L31.53 23.22L22.31 31.56L10.34 31.51L.62 21.81Z"/>
+  <path fill="#807989" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M.51 9.31L9.88 .66L22.54 .85L28.74 9.38L28.64 20.03L20.93 27.13L9.62 26.54L.61 18.57Z"/>
+  <path fill="#58535f" stroke="#393840" stroke-width="1.2" stroke-linejoin="round" d="M7.03 10.42L11.02 6.32L17.84 6.16L21.96 10.47L21.41 16.18L17.65 20.11L10.92 19.75L6.62 15.89Z"/>
+  <path fill="#807989" d="M8.03 11.41L11.34 8.01L17.34 8.03L20.97 11.26L20.58 15.82L17.29 19.06L11.35 18.76L7.84 15.52Z"/>
+  </g>
+  <path fill="#3d3944" d="M1.74 245.49L9.81 247.61L9.83 248.89L1.74 246.87Z"/>
+  <use href="#bolt" x="5.32" y="242.92"/>
+<use href="#bolt" x="24.21" y="233.36"/>
+</svg>

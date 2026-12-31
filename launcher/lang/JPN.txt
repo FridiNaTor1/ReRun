@@ -1,0 +1,200 @@
+language_name		日本語
+language_tag		ja
+play		プレイ
+install		インストール
+game_files		ゲームファイル
+settings		設定
+about		このソフトについて
+quit		終了
+hint_move		移動
+hint_point		指す
+hint_choose		決定
+hint_back		戻る
+hint_change		変更
+hint_stop		中止
+hint_use_folder		このフォルダーを使う
+hint_pages		ページ
+yes		はい
+no		いいえ
+on		オン
+off		オフ
+ok		OK
+back		戻る
+cancel		キャンセル
+stop		中止
+bar_game		ゲーム：%0
+bar_no_game		ゲームはまだインストールされていません
+starts_at_once		開始まであと %0。何か押すとこの画面に残れます。
+new_version		新版：%0
+quit_while_working		ファイルをコピー中です。\n中止して終了しますか？ 後で続きから再開できます。
+starting		スタート！
+start_failed		ゲームを起動できませんでした。\n%0
+game_broke_off		エラーでゲームが終了しました（%0）。
+no_vulkan		ReRunの描画にはVulkanが必要ですが、このコンピューターのグラフィックカードでは使えません。\nたいていは、グラフィックドライバーを新しくすると直ります。
+game_missing		ランチャーと同じフォルダーにゲーム本体がありません。プロジェクトのサイトからReRunを再ダウンロードしてください。
+not_complete		先にこのバージョンのインストールを完了してください。
+
+files_none		ReRunではお手持ちのゲームを使います。\nディスクイメージか、ディスクの全ファイルが入ったフォルダーを選んでください。
+files_some		複数のバージョンを一緒にインストールできます。
+files_recommended		追加要素のあるPlayStation 2版以降がおすすめです。
+files_hd_folder		PS3のフォルダー
+files_install		バージョンを追加
+state_ready		プレイ可能
+state_plays		選択中・プレイ可能
+state_unfinished		インストール途中
+state_waits		導入済み・後日対応
+state_absent		未インストール
+plays_later		今すぐインストールできますが、遊べるようになるのは今後のバージョンのReRunからです。
+version_xbox-usa		Xbox, 米国
+version_xbox-eur		Xbox, 欧州
+version_gc-usa		GameCube, 米国
+version_gc-eur		GameCube, 欧州
+version_ps2-eur		PlayStation 2, 欧州
+version_ps3-usa		PlayStation 3, 米国
+version_ps3-eur		PlayStation 3, 欧州
+content_original		Xbox版の全コンテンツ
+content_boss_bash		ボス大乱闘の会場
+content_new_weapons		三日月刀、投げ槍、爆弾ヒツジ、透明マント、稲妻
+content_other_edition		ほかの人は追加要素も遊べます。一緒に遊ぶなら、オンラインで「*」付きのロビーを選んでください。
+version_play		この版で遊ぶ
+version_verify		ファイル確認
+version_remove		削除
+version_continue		再開
+version_repair		修復
+remove_question		この端末から%0を削除しますか？\nセーブデータと設定は残ります。
+installed_at		保存先：%0
+
+choose_source		ゲームはどこ？
+choose_folder		どのフォルダー？
+folder_up		ひとつ上へ
+folder_empty		ここにゲームはありません
+folder_empty_folders		サブフォルダーはありません
+folder_closed		フォルダーを開けません
+use_folder		このフォルダーを使う
+system_chooser		システムで選ぶ
+place_home		ホーム
+place_downloads		ダウンロード
+place_computer		コンピューター
+place_last		前回の場所
+
+looking_for		どれどれ…
+found		見つけた！
+not_found		うーん…
+looking		検索中…
+found_is		%0
+found_room		必要な容量：%0 空き容量：%1
+found_to		インストール先：%0
+found_there		すでにインストールされています。再インストールで修復できます。
+source_unsupported		ReRunが認識できないバージョンです。\nディスクイメージ（ISO、RVZ、BIN、DPK）か、ディスクの全ファイルが入ったフォルダーを選んでください。
+source_incomplete		ゲームファイルがありません：%0
+source_bad		ゲームファイルが破損しています：%0
+source_unreadable		読み込めません。ディスクは接続されていますか？
+source_other_game		別のゲームか、ReRunが対応していないバージョンです。\n対応：PlayStation 3（欧州、米国）、PlayStation 2（欧州）、Xbox（欧州、米国）、GameCube（欧州、米国）
+source_cut_short		ディスクイメージが途中で切れているか、破損しています。コピーし直すか、ディスクから作り直してください。
+source_packed		このファイルは圧縮されているため、ReRunでは中を読めません。\n先に展開して、中のISO、BIN、DPKを選んでください。
+another		ほかを選ぶ
+
+installing		インストール中
+verifying		確認中
+removing		削除中
+work_part		%0 / %1
+work_checking		既存のファイルを確認中
+stop_question		中止しますか？\nファイルは残るので、後で再開できます。
+done		完了！
+install_done		%0をインストールしました。
+verify_done		%0の全ファイルに問題はありません。
+remove_done		%0を削除しました。
+stopped		中止しました
+install_stopped		インストールは未完了です。もう一度インストールすると続きから再開します。
+verify_stopped		確認を中止しました。
+remove_stopped		削除できなかったファイルがあります。
+went_wrong		おっと！
+verify_damaged		不足または破損したファイル：%0\n修復にはディスクイメージか元のフォルダーが必要です。
+no_space		空き容量があと%0必要です。
+unsafe_folder		ほかのファイルが入っています。設定で空のフォルダーを選んでください。
+wrong_version		別のバージョンが入っています。
+write_failed		ファイルを書き込めませんでした：%0
+
+set_language		言語
+set_language_help		ランチャーとゲームの言語を選びます。
+set_base		メインのバージョン
+set_auto		自動
+set_base_help		Xbox版とGameCube版ではPS3版かPS2版の追加武器が使えます。新しい版だけで遊ぶには、その版を選んでください。
+set_updates		更新を確認
+set_updates_help		起動時に毎回確認します。許可なくインストールはしません。
+set_look_now		今すぐ確認
+set_look_now_help		プロジェクトのサイトで新版を探します。
+set_at_once		すぐにゲームを開始
+set_at_once_help		起動まで少し待ちます。その間に何か押すとランチャーに残れます。
+set_whole_screen		全画面
+set_whole_screen_help		ウィンドウ表示なら移動できます。Alt+Enterでも切り替えられます。
+set_calm		動きを減らす
+set_calm_help		ページと看板が動かなくなります。
+set_folder		ゲームフォルダー
+set_folder_help		新しいバージョンはここに入ります。インストール済みのものは移動しません。
+set_steam		Steamに追加
+set_steam_help		Steamのゲームモードで、ソファからReRunを楽しめます。
+set_desktop		アプリ一覧に追加
+set_desktop_help		ほかのアプリと同じようにアイコンが付きます。
+is_added		追加済み
+steam_absent		Steamが見つかりません
+steam_done		次にSteamを起動するとReRunが表示されます。
+desktop_done		アプリ一覧にReRunを追加しました。
+steam_running		Steamが起動中のため変更が元に戻ってしまいます。\nSteamメニューから完全に終了して、もう一度お試しください。
+steam_bad_file		Steamの非Steamゲーム一覧を読み込めません。変更はありません。
+steam_cannot_write		Steamの非Steamゲーム一覧を保存できません。
+desktop_cannot_write		ショートカットを保存できませんでした。
+
+update		新バージョン
+update_looking		更新を確認中…
+update_none		最新バージョンです。
+update_there		ReRun %0が登場！ 現在のバージョンは%1です。
+update_now		ダウンロード
+update_later		後で
+update_skip		見送る
+update_page		サイトを開く
+update_loading		%0を取得中
+update_restart		まもなくReRunが再起動します。
+update_done		ReRun %0になりました。楽しんでね！
+update_failed		更新できませんでした。元のバージョンは残っています。\n%0
+update_no_info		新しいバージョンはまだありません。
+net_not_yet		ReRunはまだ正式に公開されていないため、公開までは更新を確認しません。
+update_not_package		手動でビルドしたため、自動更新できません。
+update_by_hand		Androidではサイトから新しいAPKを入手し、上書きインストールしてください。
+update_no_package		新版にはこの端末用のパッケージがありません。
+update_bad_answer		サイトの応答が正しくありません。
+update_bad_package		パッケージが一致しません。
+update_bad_plan		更新手順を読み込めません。
+update_damaged		ダウンロードしたデータが破損しています。もう一度お試しください。
+update_cannot_write_folder		ReRunのフォルダーに書き込めません：%0
+update_cannot_replace		ファイルを置き換えられません：%0
+update_half		新旧のファイルが混在しています。サイトからReRunを再ダウンロードしてください。
+update_still_open		ReRunがまだ起動中です。
+net_unreachable		サイトに接続できません。ネットにつながっていますか？
+net_timeout		サイトから応答がありません。
+net_interrupted		接続が切れました。
+net_refused		リクエストが拒否されました（%0）。
+net_too_large		受信データが大きすぎます。
+net_cannot_write		書き込めません。空き容量はありますか？
+net_no_curl		ダウンロード用ライブラリ（libcurl）がありません。
+net_address		アドレスが正しくありません。
+cancelled		中止しました。
+
+about_text		ReRunは、お手持ちのゲームファイルでCel Damageを遊ぶためにファンが作った無料のプログラムです。
+about_owners		Cel Damageの名称とロゴを含む各権利はそれぞれの権利者に帰属します。権利者はReRunに関与していません。
+about_version		バージョン %0
+about_thanks		謝辞
+about_page		ウェブサイト
+about_saves		セーブデータ
+about_report		レポートを保存
+broke_off_before		前回、ReRunはエラーで終了しました。
+report_ask		エラーのレポートを保存しますか？誰に渡すかは自分で決められます。
+report_done		レポートを保存しました：\n%0\nログ、設定、プレイヤー名入りの最近の対戦記録が入っています。ゲームのファイルやパスワードは含まれません。
+report_share		今すぐ共有しますか？
+thanks_game		『Cel Damage』の車、武器、世界、そしてあの大騒ぎを作りました。
+thanks_hd		実績の画像の元になった『Cel Damage HD』を作りました。
+thanks_buttons		あちこちに出てくるボタン、キー、コントローラーの絵を描きました。
+thanks_letters		ランチャーで使っている文字をデザインしました。
+thanks_sdl		ウィンドウを開き、コントローラーの入力を読み取り、音を鳴らすコードを書きました。
+thanks_stb		フォントを画像に変えるコードを書きました。
+notices		ライセンス

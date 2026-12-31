@@ -1,0 +1,200 @@
+language_name		Nederlands
+language_tag		nl
+play		SPELEN
+install		INSTALLEREN
+game_files		SPELBESTANDEN
+settings		INSTELLINGEN
+about		OVER RERUN
+quit		AFSLUITEN
+hint_move		Bewegen
+hint_point		Aanwijzen
+hint_choose		Kiezen
+hint_back		Terug
+hint_change		Wijzigen
+hint_stop		Stoppen
+hint_use_folder		Deze map gebruiken
+hint_pages		Pagina
+yes		JA
+no		NEE
+on		AAN
+off		UIT
+ok		OK
+back		TERUG
+cancel		ANNULEREN
+stop		STOPPEN
+bar_game		Spel: %0
+bar_no_game		Nog geen spel geïnstalleerd
+starts_at_once		Het spel begint over %0. Druk op een toets om hier te blijven.
+new_version		NIEUW: %0
+quit_while_working		Er worden nog bestanden gekopieerd.\nStoppen en afsluiten? Je kunt later verdergaan.
+starting		DAAR GAAN WE!
+start_failed		Het spel start niet.\n%0
+game_broke_off		Het spel is gestopt door een fout (%0).
+no_vulkan		ReRun tekent met Vulkan, en geen grafische kaart in deze computer ondersteunt dat.\nMeestal helpt een nieuwer stuurprogramma voor de grafische kaart.
+game_missing		Het spelprogramma ontbreekt in de map van de launcher. Download ReRun opnieuw via de website.
+not_complete		Rond eerst de installatie van deze versie af.
+
+files_none		ReRun gebruikt je eigen exemplaar van het spel.\nKies een schijfkopie of een map met alle bestanden van de schijf.
+files_some		Je kunt meerdere versies naast elkaar installeren.
+files_recommended		Tip: de PlayStation 2-versie en nieuwere versies hebben meer inhoud.
+files_hd_folder		PS3-MAP
+files_install		VERSIE INSTALLEREN
+state_ready		Klaar
+state_plays		Klaar en gekozen
+state_unfinished		Onvolledig
+state_waits		Geïnstalleerd, later speelbaar
+state_absent		Niet geïnstalleerd
+plays_later		Je kunt deze uitgave al installeren. Om te spelen heb je een latere versie van ReRun nodig.
+version_xbox-usa		Xbox, VS
+version_xbox-eur		Xbox, Europa
+version_gc-usa		GameCube, VS
+version_gc-eur		GameCube, Europa
+version_ps2-eur		PlayStation 2, Europa
+version_ps3-usa		PlayStation 3, VS
+version_ps3-eur		PlayStation 3, Europa
+content_original		Alles uit de Xbox-versie
+content_boss_bash		De arena Bazenknokpartij
+content_new_weapons		Kromzwaard, Werpspeer, TNT-schaap, Onzichtbaarheid, Bliksem
+content_other_edition		Anderen kunnen de extra's wel gebruiken. Kies online een lobby met een * om samen te spelen.
+version_play		DEZE SPELEN
+version_verify		CONTROLEREN
+version_remove		VERWIJDEREN
+version_continue		DOORGAAN
+version_repair		HERSTELLEN
+remove_question		%0 van dit apparaat verwijderen?\nJe opgeslagen spellen en instellingen blijven bewaard.
+installed_at		In %0
+
+choose_source		WAAR IS HET?
+choose_folder		WELKE MAP?
+folder_up		Eén map omhoog
+folder_empty		Geen spel gevonden
+folder_empty_folders		Geen submappen
+folder_closed		Kan deze map niet openen
+use_folder		DEZE MAP GEBRUIKEN
+system_chooser		SYSTEEMVENSTER
+place_home		Persoonlijke map
+place_downloads		Downloads
+place_computer		Computer
+place_last		Vorige map
+
+looking_for		EVEN KIJKEN
+found		GEVONDEN!
+not_found		HMM...
+looking		Bezig met zoeken...
+found_is		%0
+found_room		Nodig: %0. Vrij: %1.
+found_to		Doel: %0
+found_there		Deze versie is al geïnstalleerd. Installeer opnieuw om hem te herstellen.
+source_unsupported		ReRun herkent deze versie niet.\nKies een schijfkopie (ISO, RVZ, BIN, DPK) of een map met alle bestanden van de schijf.
+source_incomplete		Spelbestand ontbreekt: %0
+source_bad		Beschadigd spelbestand: %0
+source_unreadable		Leesfout. Is de schijf er nog?
+source_other_game		Dit is een ander spel, of een versie die ReRun niet kent.\nDeze werken: PlayStation 3 (Europa, VS), PlayStation 2 (Europa), Xbox (Europa, VS), GameCube (Europa, VS).
+source_cut_short		Deze schijfkopie is afgekapt of beschadigd. Kopieer hem opnieuw, of maak een nieuwe van de schijf.
+source_packed		Dit bestand is ingepakt en ReRun kan er niet in kijken.\nPak het eerst uit. Kies daarna de ISO, BIN of DPK die erin zat.
+another		ANDERE KIEZEN
+
+installing		INSTALLEREN
+verifying		CONTROLEREN
+removing		VERWIJDEREN
+work_part		%0 van %1
+work_checking		Bestaande bestanden zoeken
+stop_question		Nu stoppen?\nDe bestanden blijven staan. Je kunt later verdergaan.
+done		KLAAR!
+install_done		%0 is geïnstalleerd.
+verify_done		Alle bestanden van %0 zijn in orde.
+remove_done		%0 is verwijderd.
+stopped		GESTOPT
+install_stopped		Nog niet klaar. Installeer opnieuw om verder te gaan.
+verify_stopped		Controle gestopt.
+remove_stopped		Niet alles is verwijderd.
+went_wrong		AU!
+verify_damaged		Ontbrekende of beschadigde bestanden: %0.\nVoor herstel heb je je schijfkopie of map nodig.
+no_space		Je komt %0 ruimte tekort.
+unsafe_folder		Er staan andere bestanden in die map. Kies een lege map in de instellingen.
+wrong_version		Er staat een andere versie in die map.
+write_failed		Kan bestand niet schrijven: %0
+
+set_language		Taal
+set_language_help		Kies de taal van de launcher en het spel.
+set_base		Hoofdversie
+set_auto		Automatisch
+set_base_help		Xbox en GameCube gebruiken extra wapens van PS3 of PS2. Kies een nieuwere versie om alleen die te spelen.
+set_updates		Naar updates zoeken
+set_updates_help		Bij elke start. We installeren niets zonder je toestemming.
+set_look_now		Nu zoeken
+set_look_now_help		Zoekt op de projectsite naar een nieuwe versie.
+set_at_once		Spel meteen starten
+set_at_once_help		De launcher wacht even. Druk dan op een toets om hier te blijven.
+set_whole_screen		Volledig scherm
+set_whole_screen_help		In een venster kun je de launcher verplaatsen. Wisselen kan ook met Alt+Enter.
+set_calm		Minder beweging
+set_calm_help		Pagina's en borden staan stil.
+set_folder		Map voor het spel
+set_folder_help		Nieuwe versies komen hier. Eerdere installaties blijven waar ze staan.
+set_steam		Toevoegen aan Steam
+set_steam_help		ReRun tussen je spellen, lekker op de bank in de spelmodus van Steam.
+set_desktop		Aan toepassingen toevoegen
+set_desktop_help		Met een pictogram zoals andere toepassingen.
+is_added		Toegevoegd
+steam_absent		Geen Steam gevonden
+steam_done		Na de volgende start van Steam staat ReRun in je bibliotheek.
+desktop_done		ReRun staat nu bij je toepassingen.
+steam_running		Steam draait en zou de wijziging ongedaan maken.\nSluit Steam helemaal af (Steam, Afsluiten) en probeer het opnieuw.
+steam_bad_file		Kan de lijst met niet-Steam-spellen niet lezen. Er is niets veranderd.
+steam_cannot_write		Kan de lijst met niet-Steam-spellen niet opslaan.
+desktop_cannot_write		Kan de snelkoppeling niet opslaan.
+
+update		NIEUWE VERSIE
+update_looking		Zoeken naar updates...
+update_none		Je hebt de nieuwste versie.
+update_there		ReRun %0 is er! Je hebt %1.
+update_now		DOWNLOADEN
+update_later		LATER
+update_skip		OVERSLAAN
+update_page		NAAR SITE
+update_loading		DOWNLOADEN %0
+update_restart		ReRun start zo opnieuw.
+update_done		Je hebt nu ReRun %0. Veel plezier!
+update_failed		Update mislukt. De vorige versie staat er nog.\n%0
+update_no_info		Nog geen nieuwe versie beschikbaar.
+net_not_yet		ReRun is nog niet uitgebracht. Tot die tijd zoekt het niet naar updates.
+update_not_package		Deze zelfgebouwde versie werkt zichzelf niet bij.
+update_by_hand		Op Android haal je de nieuwe APK van de site en installeer je die over deze heen.
+update_no_package		De nieuwe versie heeft geen pakket voor dit apparaat.
+update_bad_answer		Ongeldig antwoord van de projectsite.
+update_bad_package		Het pakket klopt niet.
+update_bad_plan		Kan het updateplan niet lezen.
+update_damaged		Download beschadigd. Probeer het opnieuw.
+update_cannot_write_folder		Kan niet schrijven in de map van ReRun: %0
+update_cannot_replace		Kan bestand niet vervangen: %0
+update_half		Oude en nieuwe bestanden staan door elkaar. Download ReRun opnieuw via de website.
+update_still_open		ReRun is nog open.
+net_unreachable		Site onbereikbaar. Heb je internet?
+net_timeout		De site reageert niet.
+net_interrupted		Verbinding verbroken.
+net_refused		Verzoek geweigerd (%0).
+net_too_large		Antwoord te groot.
+net_cannot_write		Schrijffout. Is de schijf vol?
+net_no_curl		De downloadbibliotheek ontbreekt (libcurl).
+net_address		Ongeldig adres.
+cancelled		Gestopt.
+
+about_text		ReRun is een gratis programma van fans waarmee je Cel Damage speelt met de bestanden van je eigen exemplaar.
+about_owners		Cel Damage, de naam en het logo zijn van hun respectieve eigenaren. Zij zijn niet betrokken bij ReRun.
+about_version		Versie %0
+about_thanks		MET DANK AAN
+about_page		WEBSITE
+about_saves		OPGESLAGEN SPELLEN
+about_report		RAPPORT OPSLAAN
+broke_off_before		ReRun is de vorige keer gestopt door een fout.
+report_ask		Een rapport over de fout opslaan? Jij bepaalt wie het krijgt.
+report_done		Het rapport is opgeslagen:\n%0\nHet bevat de logboeken, de instellingen en de laatste opnamen met de namen van de spelers. Geen spelbestanden en geen wachtwoorden.
+report_share		Nu delen?
+thanks_game		maakte Cel Damage, de auto’s, de wapens, de werelden en al die herrie.
+thanks_hd		maakte Cel Damage HD, waar de plaatjes van de prestaties vandaan komen.
+thanks_buttons		tekende de knoppen, toetsen en controllers die je overal ziet.
+thanks_letters		tekenden de letters van het startprogramma.
+thanks_sdl		schreef de code die het venster opent, de controllers uitleest en het geluid afspeelt.
+thanks_stb		schreef de code die lettertypen omzet in beelden.
+notices		LICENTIES

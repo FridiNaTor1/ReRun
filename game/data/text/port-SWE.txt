@@ -1,0 +1,736 @@
+# UTF-8. Key, source, text. Keep % arguments and {button} pictures.
+join_prompt		{accept} FÖR ATT GÅ MED
+no_controller		INGEN KONTROLL
+back		TILLBAKA
+select		VÄLJ
+continue		FORTSÄTT
+delete		RADERA
+cancel		AVBRYT
+overwrite		SKRIV ÖVER
+where_to_load		LADDA VARIFRÅN?
+which_to_load		VILKET SPEL?
+load_corrupt		Kan inte läsa\n'%s' i %s.
+load_failed		Kunde inte\nladda spelet.
+where_to_save		VAR VILL DU SPARA?
+free_blocks_many		PLATS FINNS
+blocks_needed		KRÄVER %d
+nickname		VAD HETER DU?
+already_there		'%s' finns\nredan i %s.
+which_icon		VÄLJ EN BILD\nTILL DITT SPEL
+saving		Sparar '%s'
+created		Har sparat '%s'
+saving_settings		Sparar inställningar
+saving_player		Sparar spel för spelare %d
+save_failed		Kunde inte spara\n'%s'.\n{accept} Fortsätt\n{back} Försök igen
+retry		FÖRSÖK IGEN
+create_failed		Kunde inte\nskapa spelet.
+where_to_delete		RADERA VARIFRÅN?
+which_to_delete		RADERA VILKET SPEL?
+deleted		'%s' har raderats
+delete_failed		Kunde inte radera\n'%s'.
+reconnect		Anslut kontrollen\nigen och tryck\npå {start}.
+continue_prompt		Fortsätt med {accept}
+load_existing		Ladda spel
+no_storage		Ingen lagringsplats
+no_games		Inga spel
+default_name		SPELARE
+icon		Bild %d
+hard_disk		Lokala spel
+press_start		Tryck på {start}
+copyright		Copyright 2001 Pseudo Interactive Inc.
+play		Spela
+credits		Medverkande
+key_space		Mellanslag
+key_back		<<
+key_done		Klar
+race_locked		Vinn i en arena i Smockfest\nför att låsa upp Portrally.
+flags_locked		Vinn i fyra arenor i Smockfest\neller Portrally för att låsa\nupp Flaggjakt.
+select_arena		Vilken arena?
+play_arena		SPELA
+yes		Ja
+no		Nej
+accept		GODKÄNN
+enable		SLÅ PÅ
+disable		STÄNG AV
+toggle		VÄXLA
+weapons_all		ALLA
+weapons_melee		NÄR-\nSTRID
+weapons_range		DISTANS
+weapons_movement		RÖRELSE
+weapons_hazard		FARA
+unlock_mode		Lås upp
+adjust_screen		Justera skärmen
+reset_settings		Återställ val
+help_unlock		Vinn matcher för\natt låsa upp\nnya prylar!
+help_insane		%s!\nSnabba bilar och\nhänsynslösa\nrivaler.
+help_difficulty		Bilarnas fart och\nhur datorn kör.
+help_computers		Välj Nej för\natt spela utan\ndatorstyrda bilar.
+help_weapons		Välj vilka vapen\nsom dyker upp\ni arenan.
+help_options		Ändra val för\nalla grenar.
+help_progress		Se vad varje\nförare har vunnit.
+help_music		Musikvolym\n%d%%
+help_effects		Effektvolym\n%d%%
+help_voices		Röstvolym\n%d%%
+help_screen		Flytta bilden\neller ändra\nstorleken.
+help_looks		Välj en stil.\nJust nu\n%s
+help_reset		Återställ alla\ngrundinställningar.
+help_look		Aktuell stil\n%s
+progress		Visa framsteg
+progress_where		Var är spelet sparat?
+progress_which		Vilket sparat spel?
+progress_character		Vilken figur?
+progress_weapon		Vapen för %0\n%1
+weapon_open		upplåst
+weapon_locked		låst
+arena_won		...den här figuren har vunnit här
+arena_not_won		...den här figuren har inte vunnit här än
+arena_locked		...låst
+film_play		Visa %s
+film_finale		Finalen med %s
+progress_trouble		Kunde inte ladda spelet
+of_player		%0 (spelare %1)
+pad_gone		Kontrollen är frånkopplad
+pad_again		Anslut kontrollen igen\noch tryck på {start}.
+pad_weapon		Skjut
+pad_personal		Eget vapen
+pad_taunt		Håna
+pad_horn		Tuta
+pad_radar		Radar
+pad_layout		Visa\nkontroller
+pad_pause		Paus
+pad_view		Byt vy
+pad_reverse		Bromsa\nBacka
+pad_ahead		Gasa
+vibration		Vibration
+on		På
+off		Av
+help_vibration_on		Vibration är på.
+help_vibration_off		Vibration är av.
+loading		Laddar %s
+loading_demo		Laddar arena...
+countdown_go		Kör!
+meet_cast		Här är våra hjältar...
+preview_flags		Flaggjakt!
+preview_race		Portrally!
+preview_take		Hämta en flagga
+preview_return		Kör den till vinnarcirkeln
+last_one		Sista!
+laps_to_win		Varv för seger
+flag_points_to_win		Poäng för seger
+laps_event		Först i mål efter %0 varv vinner!
+help_laps		Kör %0 varv\nförst!
+flag_points_event		Kör flaggorna till vinnarcirkeln.\nFler flaggor på en gång ger fler poäng!\nFörst till %0 poäng vinner!
+help_flag_points		Kör flaggor till\nvinnarcirkeln och\nfå %0 poäng!
+stunt_smacks		Stuntträffar x2!
+slide_smacks		Sladdträffar x2!
+flag_point		1 poäng
+flag_points		%0 poäng
+missed_gate		Missad port
+wrong_way		Fel håll
+follow_arrow		Följ pilen
+driver		%s!
+quick_save		Snabbspel
+trademark		TM
+no_films		Inga filmer
+help_film		{accept} Spela film\n%s
+help_no_film		Välj en film och\ntryck på {accept}.
+wins		%0%1 vinner!
+smacks		%d smockor!
+wrap_up		RESULTAT
+weapon_smacks		Smockor per vapen
+smacks_of_weapon		Smockor
+go_on		fortsätt
+exit		avsluta
+replay		spela igen
+won_race		Portrally
+won_flags		Flaggjakt
+won_film		Film: %s
+# Ours: the original has no such lines
+spy_in		Logga in
+spy_create		Skapa konto
+spy_stay		Fortsätt vara inloggad
+spy_out		Logga ut
+spy_name		Kontonamn
+spy_rule		3 till 16 bokstäver och siffror, först en bokstav
+spy_guest		Spela som gäst
+spy_denied		Kontrollera namn och lösenord.
+spy_taken		Namnet är upptaget.
+spy_later		Försök igen senare.
+spy_version		En annan spelversion krävs.
+spy_failed		Det gick inte att ansluta till WarriorSpy.
+spy_storage		Inloggningen kunde inte sparas på enheten.
+spy_password		Kontrollera spelets lösenord.
+spy_profile		Profil
+spy_sync		Det gick inte att synka dina framsteg.
+spy_capacity		Servern kan inte skapa fler konton.
+spy_disabled		Onlinespel är avstängt på den här servern.
+spy_suspended		Det här kontot är avstängt.
+spy_in_use		Det här kontot är redan inloggat.
+spy_changed		Rummet har ändrats. Uppdatera listan.
+own_page		Konto
+own_sees		Vem ser vad jag spelar
+own_friends		Vänner
+own_everybody		Alla
+own_nobody		Ingen
+own_played		Speltid   %0 tim %1 min
+spy_removed		Du kan inte stanna i det här rummet.
+spy_timeout		Värden svarade inte i tid.
+spy_lost		Anslutningen till WarriorSpy bröts.
+spy_edition		Rummet kräver samma utgåva som värden har.
+spy_content		Du saknar spelinnehåll. Välj ett rum med *.
+news_restart		Servern startar om om %0 minuter
+news_restart_one		Servern startar om om 1 minut
+news_restart_now		Servern startar om
+news_newer		Version %0 är ute! Uppdatera när du vill
+news_update		Version %0 är ute! Uppdatera inom %1 minuter för att fortsätta spela online
+news_update_one		Version %0 är ute! Uppdatera inom 1 minut för att fortsätta spela online
+news_update_now		Version %0 är ute! Uppdatera för att spela online
+update_title		Dags att uppdatera!
+update_needed		Det här är version %0. WarriorSpy behöver version %1.
+update_how		Avsluta spelet och uppdatera det i launchern.
+spy_restarting		Servern startar om för en uppdatering. Spelet loggar in igen av sig självt.
+party		Grupp
+party_friends		Vänner
+party_add		Lägg till en vän
+party_choose		Välj
+party_invite		Bjud in
+party_uninvite		Ta tillbaka inbjudan
+party_join		Gå med i gruppen
+party_decline		Avböj
+party_accept		Acceptera
+party_befriend		Lägg till som vän
+party_unfriend		Ta bort vän
+party_withdraw		Ta tillbaka förfrågan
+party_block		Blockera
+party_leave		Lämna gruppen
+party_remove		Ta bort ur gruppen
+party_follow		Följ ledaren
+party_offline		Offline
+party_online		Online
+party_lobby		I en lobby
+party_match		I en match
+party_elsewhere		I en grupp
+party_together		I din grupp
+party_invited		Inbjuden
+party_declined		Avböjde
+party_invites_you		Bjuder in dig
+party_asks		Vill bli din vän
+party_waits		Inget svar än
+party_leads		Ledare
+party_stays		Stannar kvar
+party_cannot		Kan inte gå med
+party_invites		%0 bjuder in dig till en grupp
+party_asked		%0 har fått din vänförfrågan.
+party_nobody		Ingen spelare heter %0.
+party_many		Din vänlista är full.
+party_full		Gruppen är full.
+party_over		Den gruppen finns inte längre.
+party_no		Det gick inte.
+party_removed		Du togs bort ur gruppen.
+party_places		Det finns inte plats för hela gruppen.
+party_cannot_come		%0 kan inte gå med i det här spelet.
+party_picks		%0 väljer spelet.
+party_account		Logga in med ett konto\nför att spela med vänner.
+party_none		Bjud in vänner\noch spela tillsammans.
+party_no_friends		Lägg till vänner med\nderas kontonamn.
+online_rooms		Onlinespel
+online_create		Skapa spel
+online_join		Gå med
+online_unique		Bara en av varje förare
+online_players		Spelare
+online_ready		Redo
+online_choose		Välj förare
+online_waiting		Väntar
+online_watch		Titta
+online_skip		Hoppa över
+online_chat		Chatt
+online_send		Skicka
+online_password		Lösenord
+online_leave		Lämna
+online_connecting		Ansluter…
+online_refresh		Uppdatera
+online_failed		Kunde inte gå med
+online_original		* Xbox-originalet utan %0
+online_full		Fullt
+online_phone		På telefoner kan högst %0 spelare delta.
+online_content		Innehåll
+content_original		Original-Xbox
+content_all		PS2 och HD
+content_only		Spelare med bara Xbox-versionen kan inte vara med.
+content_held		%0 har bara Xbox-versionen.
+online_sit		Spelare %0: tryck på {accept} för att spela här
+event		Gren
+arena		Arena
+room		Rum
+help_tournament		Tre arenor i rad.\nAlla poäng räknas!
+help_players		Hur många spelare\nsom får plats.
+help_unique		Ingen förare två\ngånger. Bara för\nhögst 10 spelare.
+help_password		Bara de som kan det\nfår vara med.
+help_room		Spelare, tid,\ninnehåll och\nlösenord.
+help_host		Skapa ett eget spel.\nAndra hittar det\ni den här listan.
+help_no_games		Ingen har ett spel\nöppet just nu.\nSkapa ett!
+help_spy_in		Använd kontot\nsom du har.
+help_spy_create		Ny här? Välj\nett namn och\nett lösenord.
+help_spy_stay		Ja: den här enheten\nloggar in själv\nfrån och med nu.
+help_spy_profile		Sparningen som hör\ntill ditt konto.
+help_spy_guest		Spela utan konto.\nVänner och framsteg\när inte med.
+help_own_sees		Vem som kan se när\ndu spelar, och vad.
+help_spy_out		Logga ut från kontot\npå den här enheten.
+needs_later		%0 kräver PS2-versionen eller senare.
+needs_overdrive		Välj Overdrive-regler för %0.
+team_race		Portrally i lag
+team_smacks		Smockfest i lag
+pickup		52 öre
+team_race_event		Första lag med %0 varv vinner!\nBara en bil från varje lag är med i loppet.
+help_team_race		Hjälp er förare\nförst genom\n%0 varv!
+team_smacks_event		Första lag med %0 smockor vinner!
+help_team_smacks		Första lag med\n%0 smockor vinner!
+pickup_event		Först till 52 öre vinner!\nVarje smäll kostar dig mynt.
+help_pickup		Samla 52 öre\nförst!
+time_limit		Tidsgräns
+time_minutes		%0 min
+time_line		Tidsgräns: %0 min
+help_time		Efter den här tiden\nvinner den bästa\npoängen.
+help_time_flags		Efter den här tiden\nkommer ingen tillbaka.\nDen sista vinner,\neller den som har\nalla flaggor.
+time_wise		En tidsgräns\nrekommenderas vid\nfler än %0 spelare.
+sudden_death		Plötslig död!
+sudden_note		Nu kommer ingen tillbaka!
+still_in		%0 kvar
+team		Lag
+tournament		Turnering
+tournament_won		%0 vinner turneringen!
+tournament_tie		Oavgjort!
+tournament_decides		%0 avgör
+tournament_open		Alla kan vinna!
+discord_join		Kom till vår Discord!
+discord_open		Öppna länk
+discord_talk		Var med och snacka
+tournament_next		Nästa bana
+tournament_gates		Portar
+team_wins		Lag %0 vinner!
+team.1		Orange
+team.2		Blå
+team.3		Städ
+team.4		Bomb
+team.5		Dödskalle
+team.6		Kaktus
+team.7		Köttben
+team.8		Fisk
+team.9		Blixt
+team.10		Krona
+team.11		Hjärta
+team.12		Spöke
+team.13		Kugghjul
+team.14		Hästsko
+team.15		Raket
+team.16		Svamp
+racer		Förare
+boss_bash		Boss Bash
+end_game		Avsluta spelet
+sound_behind		Bakgrundsljud
+help_sound_behind		Spela upp ljud\näven när du\nbyter fönster.
+display		Bild
+help_display		Ställ in fönster\noch grafik.
+automatic		Auto
+window		Fönster
+window_window		I fönster
+window_borderless		Utan ram
+window_full		Helskärm
+help_window		Spela i ett fönster\neller i helskärm.
+monitor		Bildskärm
+help_monitor		Välj skärm\nför spelet.
+resolution		Upplösning
+help_resolution		Bara i helskärm.\nAuto använder\nskärmens\nupplösning.
+aspect		Bildformat
+help_aspect		Auto fyller fönstret.\nAndra format kan\nge svarta kanter.
+scale		Renderingsskala
+help_scale		Sänk för bättre\nfart men färre\ndetaljer.
+samples		Kantutjämning
+help_samples		Jämnar ut kanter.\nSänk för bättre\nprestanda.
+vsync		VSync
+help_vsync		Motverkar revor\ni bilden. Stäng av\nför snabbare svar.
+rate		Bildfrekvens
+rate_display		Som skärmen
+rate_unlimited		Obegränsad
+help_rate		Bilder per sekund.\nOriginalet kördes\ni 30.
+view		Synfält
+help_view		Hur mycket du\nser av arenan.\n100% är som\ni originalet.
+score_size		Panelstorlek
+help_score_size		Ändra storlek på\npoäng och ikoner\nför vapen och\nförare.
+score_width		Panelbredd
+score_edges		Kanter
+help_score_width		Placera poäng\noch vapen på\nbreda skärmar.
+two_players		Två spelare
+players_beside		Sida vid sida
+players_above		Ovanför varandra
+help_two_players		Så delar två\nspelare en bred\nskärm.
+lighting		Belysning
+lighting_original		Ursprunglig
+help_lighting		Använd ljuset\nfrån HD eller\ndin version.
+films		Filmer
+films_television		TV
+films_plain		Enkel
+help_films		Se filmer i en\ngammal TV eller\nutan.
+lettering		Textstil
+lettering_new		Ny
+lettering_original		Original
+help_lettering		Välj ny textstil\neller den från\ndin version.
+usual_display		Återställ bild
+help_usual_display		Återställ alla val\npå den här sidan.
+# Controls
+controls		Kontroller
+help_controls		Ställ in tangentbord,\nmus och\nhandkontroll.
+help_avatar		Välj bilden\nbredvid ditt namn.
+keys		Tangentbord och mus
+help_keys		Ändra tangenter\noch musknappar.
+pad		Handkontroll
+help_pad		Ändra knappar på\nhandkontrollen.
+buttons		Knappikoner
+buttons_xbox		Xbox
+buttons_playstation4		PlayStation 4
+buttons_playstation5		PlayStation 5
+buttons_nintendo		Nintendo
+buttons_deck		Steam Deck
+buttons_steam		Steam Controller
+buttons_steam_2026		Steam Controller 2026
+buttons_keyboard		Tangentbord
+help_buttons		Auto följer den\nenhet du använde\nsenast.
+help_buttons_player		Auto visar det\nspelaren håller i.
+dead_zone		Dödzon
+help_dead_zone		Hur långt du rör\nspaken innan den\nreagerar. Från\nbörjan 20%.
+keyboard		Tangentbord
+keyboard_shared		Med kontroll 1
+keyboard_alone		Egen spelare
+help_keyboard		Med egen spelare\nfår spelare 2\nden första\nhandkontrollen.
+usual_controls		Återställ kontroller
+help_usual_controls		Återställ knappar,\ntangenter och val\npå den här sidan.
+usual_keys		Återställ tangenter
+usual_pad		Återställ knappar
+xbox_pad		Original-Xbox
+help_xbox_pad		Knapparna från den\nförsta Xbox-versionen.
+help_usual_places		Återgå till\ngrundläget.
+steer_left		Sväng vänster
+steer_right		Sväng höger
+nose_up		Nosen upp
+nose_down		Nosen ner
+help_place		Välj och tryck på\nden nya tangenten.\nByt plats med\nvänster och höger.
+help_place_pad		Välj och tryck på\nden nya knappen.\nByt plats med\nvänster och höger.
+press_key		Tryck på en tangent\neller musknapp.\n\n%s
+press_button		Tryck på en knapp\neller avtryckare\neller rör en spak.\n\n%s
+swapped		Bytte med\n%s
+left_without		Inget val för\n%s
+view_controls		Visa kontroller
+help_view_controls		Visa dina aktuella\nkontroller.
+turn		Sväng
+pitch		Luta
+drive		Kör
+stunt_up		Volt
+stunt_down		Hopp
+stunt_left		Väj åt vänster
+stunt_right		Väj åt höger
+boost		Turbo
+name_right_shift		Skift H
+name_right_ctrl		Ctrl H
+name_right_alt		Alt Gr
+name_left_gui		Meta V
+name_right_gui		Meta H
+name_application		Meny
+name_printscreen		PrtSc
+name_scrolllock		Scroll
+name_pause		Paus
+name_numlock		Num
+name_keypad_enter		Num Enter
+name_keypad_0		Num 0
+name_keypad_1		Num 1
+name_keypad_2		Num 2
+name_keypad_3		Num 3
+name_keypad_4		Num 4
+name_keypad_5		Num 5
+name_keypad_6		Num 6
+name_keypad_7		Num 7
+name_keypad_8		Num 8
+name_keypad_9		Num 9
+name_keypad_.		Num .
+name_keypad_/		Num /
+name_keypad_*		Num *
+name_keypad_-		Num -
+name_keypad_+		Num +
+name_guide		Hem
+name_misc1		Dela
+name_paddle1		Paddel 1
+name_paddle2		Paddel 2
+name_paddle3		Paddel 3
+name_paddle4		Paddel 4
+
+touch_size		Knappstorlek
+help_touch_size		Storleken på\nskärmknapparna.
+touch_inset		Sidmarginal
+help_touch_inset		Flytta knapparna\nfrån sidokanterna.
+touch_lift		Knapphöjd
+help_touch_lift		Flytta upp knapparna\nfrån nederkanten.
+touch_opacity		Opacitet
+help_touch_opacity		Hur mycket du ser\ngenom knapparna.
+touch_left		Vänsterhänt
+help_touch_left		Styr med höger\ntumme och skjut\nmed vänster.
+name_touchpad		Styrplatta
+award_message		Prestation!
+award_messages_on		Meddelanden: På
+award_messages_off		Meddelanden: Av
+award_done		Klar %0
+award_open		Inte än
+award_hidden		Hemlig
+award_hidden_text		Du ser den när du har den.
+award_not_here		Din version av spelet har inte det som krävs.
+award_other_rules		Bara med Overdrive-reglerna.
+rule_set		Regler
+overdrive_rules		Overdrive
+xbox_rules		Original-Xbox
+help_overdrive_rules		Som på PS2 och i HD:\nstunt och turbo,\nvarv, och poäng för\nflaggor du lämnar in.
+help_xbox_rules		Xbox-spelet från 2001:\ninga stunt, ingen turbo,\nportar i stället för varv,\n4 flaggor på en gång vinner.
+# Numbered entries in the order of CelText.txt.
+cel.7		Här är dagens tävlande!
+cel.9		Granatkastare
+cel.10		Kroksabel
+cel.11		Yxa
+cel.12		Basebollträ
+cel.13		Granat
+cel.14		Boxhandskar
+cel.15		Sidokanoner
+cel.16		Gatlingkulspruta
+cel.17		Motorsåg
+cel.18		Klusterbomber
+cel.19		Dynamitarmborst
+cel.20		Flishugg
+cel.21		Dammsugare
+cel.22		Kastspjut
+cel.23		Frysstråle
+cel.24		Slägga
+cel.25		Harpun
+cel.26		Stridshelikopter
+cel.27		TNT-får
+cel.28		Köttyxor
+cel.29		Kamouflage
+cel.30		Cirkelsåg
+cel.31		Kärnvapenmina
+cel.32		Eget vapen
+cel.33		Bärbart hål
+cel.34		Raketmotor
+cel.35		Målsökande robot
+cel.36		Krympstråle
+cel.37		K-pist
+cel.38		Fjäder
+cel.39		Blixt
+cel.40		Laser
+cel.41		Alla
+cel.42		Närstrid
+cel.43		Distans
+cel.44		Rörelse
+cel.45		Fara
+cel.46		Smockfest
+cel.47		Portrally
+cel.48		Flaggjakt
+cel.49		Först till %0 smockor vinner!
+cel.50		Först genom %0 portar vinner!
+cel.51		Bli först med fyra flaggor\ni vinnarcirkeln!
+cel.52		Först till %0\nsmockor vinner!
+cel.53		Först genom\n%0 portar!
+cel.54		Bli först med\nfyra flaggor i\nvinnarcirkeln!
+cel.55		Nybörjare
+cel.56		Serieproffs
+cel.57		Helgalen
+cel.58		Aldrig
+cel.59		Långsamt
+cel.60		Normalt
+cel.61		Snabbt
+cel.62		Arena: %0\n(%1)
+cel.63		Vapen: %0
+cel.64		Figur och bil:\n%0
+cel.65		Grattis!
+cel.66		Det här har du låst upp!
+cel.67		Börja
+cel.68		Introfilmer
+cel.69		Laddar...
+cel.70		Starta spelet
+cel.71		Gå med
+cel.72		Snabbspel
+cel.73		Skapa/ladda
+cel.74		Spelare
+cel.75		Svårighetsgrad
+cel.76		Fortsätt
+cel.77		Väntar på %0...
+cel.78		Justera storleken\ntills du ser båda\nViolet-figurerna.\nSkala %.2f
+cel.79		Flytta bilden\ntills du ser båda\nViolet-figurerna.\nx=%d, y=%d
+cel.80		Den här grenen är fortfarande låst.
+cel.81		Välj gren
+cel.82		Den här arenan är fortfarande låst.
+cel.83		Ange namn
+cel.84		Välj sparat spel
+cel.85		Välj ett smeknamn\neller skriv ett eget.
+cel.86		Smeknamn
+cel.87		Nytt namn
+cel.88		Välj en bild till\nditt sparade spel.
+cel.89		Inga spel
+cel.90		Lagring
+cel.91		OK
+cel.92		Skapa
+cel.93		Skapa nytt
+cel.94		Radera
+cel.95		Radera spel
+cel.96		Radera '%0'\nför gott?
+cel.97		på
+cel.98		av
+cel.99		Slå på alla
+cel.100		Stäng av alla
+cel.101		Slå på närstrid
+cel.102		Stäng av närstrid
+cel.103		Slå på distans
+cel.104		Stäng av distans
+cel.105		Slå på rörelse
+cel.106		Stäng av rörelse
+cel.107		låst
+cel.108		Fortsätt
+cel.109		Börja om
+cel.110		Börja om?
+cel.111		Inställningar
+cel.112		Greninställningar
+cel.113		Återställ
+cel.114		Dina val hindrar\ndig från att låsa\nupp saker. Sätt\nLås upp på Ja\nför att vinna mer.
+cel.115		Skala bilden
+cel.116		Flytta bilden
+cel.117		Avsluta
+cel.118		Avsluta?
+cel.119		PAUS
+cel.120		Ja
+cel.121		Nej
+cel.122		Visa radar
+cel.123		Visa text
+cel.124		Spela röster
+cel.125		Visa smockor
+cel.126		Lägg till flaggor
+cel.127		Musik
+cel.128		Effekter
+cel.129		Röster
+cel.130		Vapen
+cel.131		Huvudmeny
+cel.132		Datorbilar
+cel.133		Portar för seger
+cel.134		Smockor för seger
+cel.135		Ullvilda västern
+cel.136		Dödens dal
+cel.137		Platåpanik
+cel.138		Träsktramp
+cel.139		Smällarnas tempel
+cel.140		Dåren och vulkanen
+cel.141		Monsterbal
+cel.142		Grevens slott
+cel.143		Böhmiskt hallon
+cel.144		Babbel 5
+cel.145		Mångalen
+cel.146		Stjärnfall
+cel.147		Öken
+cel.148		Djungel
+cel.149		Transsylvanien
+cel.150		Rymden
+cel.151		Violet
+cel.152		B.T. Bruno
+cel.153		Sinder
+cel.154		Dominique Trix
+cel.155		Fulnäbb
+cel.156		Flemming
+cel.157		Whack Angus
+cel.158		T. Wrecks
+cel.159		Greve Earl
+cel.160		Hjärnan Brian
+cel.161		Violet
+cel.162		Bruno
+cel.163		Sinder
+cel.164		Dominique
+cel.165		Fulnäbb
+cel.166		Flemming
+cel.167		Angus
+cel.168		T. Wrecks
+cel.169		Earl
+cel.170		Brian
+cel.171		I kväll kl. 8
+cel.172		I rampljuset
+cel.173		En rejäl portion
+cel.174		Sparken
+cel.175		555-DOMX
+cel.176		Hönshjärna
+cel.177		Zogar ringer!
+cel.178		M.E.A.T.
+cel.179		Store styvbror
+cel.180		Blixtkocken
+cel.181		Trix trädkoja
+cel.182		Gräv med mig
+cel.183		Bara Bruce
+cel.184		Bildstilar
+cel.185		Stil: %0
+cel.186		Plast
+cel.187		Blyertsskiss
+cel.188		Svartvit tv
+cel.189		Svarta tavlan
+cel.190		Tecknat (standard)
+cel.191		Visa framsteg
+language		Språk
+help_language		Välj menyspråk.
+language_system		System
+language_name		Svenska
+# Stunts and achievements
+tip.598		Tips: %0
+tip.600		Stunta mera! Med %0 kan du väja, volta och hoppa.
+tip.601		Skada en rival medan du stuntar eller sladdar så får du dubbla poäng!
+tip.602		Volta och samla hälsa för att fylla turbomätaren. Använd %0 för turbo.
+tip.603		Du tar mindre skada när du väjer.
+tip.604		Hoppa över falluckor och gupp som annars kan skicka dig på en flygtur.
+tip.605		Kombinera Violets granatkastare med en volt för rakethopp och dubbla poäng!
+tip.606		Kör fort, bromsa hårt och sväng tvärt för att få sladd.
+tip.607		Proffstips! Slå en volt precis när du kommer till en kulle så flyger du upp bland molnen!
+tip.613		Kombinera turbo och volter för att nå hemliga platser eller skaka av dig fiender.
+tip.614		Använd %0 för att styra bilen i luften.
+tip.623		Dynamit på bilen? Väj precis före smällen så slipper du det värsta.
+tip.624		Har du prickat någon med dynamitarmborstet? Väj för att dubbla dina smockor!
+tip.628		På Grevens slott går det snabbare att hoppa över vallgraven än att ta bron.
+tip.635		Turbomätaren finns längst ner till höger på skärmen.
+action.right_stick		Höger spak
+action.forward_stunt		Stunt framåt
+action.stunt		Stunt
+action.do_stunts		Gör stunts!
+action.powerslide		Sladd
+achievements		Prestationer
+help_achievements		Visa dina\nprestationer.
+achievement.0.name		Seriestjärna
+achievement.0.detail		Vinn i alla arenor i alla spellägen
+achievement.1.name		Ny talang
+achievement.1.detail		Vinn i valfri arena
+achievement.2.name		Slagskämpe
+achievement.2.detail		Vinn i alla arenor i Smockfest
+achievement.3.name		Fartdåre
+achievement.3.detail		Vinn i alla arenor i Portrally
+achievement.4.name		Samlare
+achievement.4.detail		Vinn i alla arenor i Flaggjakt
+achievement.5.name		Final
+achievement.5.detail		Vinn 12 olika matcher med samma figur
+achievement.6.name		Visa vem som bestämmer
+achievement.6.detail		Kom först i varje ökenarena i Smockfest, Portrally och Flaggjakt
+achievement.7.name		På glid
+achievement.7.detail		Bromsa så att du får sladd i Smockfest och träffa en rival under sladden för dubbla smockor
+achievement.8.name		Upp och ner
+achievement.8.detail		Tjäna 10 turboladdningar i en match genom att volta framåt
+achievement.9.name		Slink undan
+achievement.9.detail		Väj i sidled 10 gånger under en match
+achievement.10.name		Ångvält
+achievement.10.detail		Platta till 3 olika rivaler i samma Portrally genom att väja i sidled rakt på dem
+achievement.11.name		Inga favoriter
+achievement.11.detail		Vinn Smockfest med poäng från minst 10 olika vapen
+achievement.12.name		Purist
+achievement.12.detail		Vinn Smockfest med bara din figurs favoritvapen
+achievement.13.name		Nitro
+achievement.13.detail		Vinn ett Portrally där du har använt turbo 20 gånger
+achievement.14.name		Hamstrare
+achievement.14.detail		Vinn Flaggjakt och lämna in 3 eller fler flaggor åt gången minst två gånger
+achievement.15.name		Listig prärievarg
+achievement.15.detail		Skjut på måltavlan i Dödens dal med ditt grundvapen så att vikten på 100 ton landar på en rival
+no_vulkan		ReRun ritar med Vulkan, och inget grafikkort i den här datorn har stöd för det.\nOftast hjälper en nyare drivrutin till grafikkortet.
+stopped		ReRun var tvunget att avslutas:\n%0
+stopped_files		En av spelets filer saknas eller är skadad:\n%0\nOftast hjälper det att installera spelet igen i startprogrammet.

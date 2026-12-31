@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ReRun
+Comment=Plays Cel Damage from your own copy
+Exec=rerun-launcher
+Icon=fo.fridinator.ReRun
+Terminal=false
+Categories=Game;ActionGame;
+StartupWMClass=fo.fridinator.ReRun

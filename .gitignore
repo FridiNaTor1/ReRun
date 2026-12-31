@@ -1,0 +1,41 @@
+/build/
+/dist/out/
+# game data, programs and pictures of the game never go in here
+*.iso
+*.bin
+*.xbe
+*.pix
+*.cut
+*.dat
+*.xma
+*.xwv
+*.drp
+*.drb
+*.drl
+*.dds
+*.png
+# what the GameCube's files differ in
+!/game/pita/gamecube_changes.bin
+# buttons and keys, CC0 (THIRD_PARTY_NOTICES.md)
+!/engine/prompts/sheets/*.png
+# the HD version's achievements (THIRD_PARTY_NOTICES.md)
+!/game/shell/achievements/*.png
+# the launcher's own pictures and the logo (THIRD_PARTY_NOTICES.md)
+!/launcher/assets/**/*.png
+*.wav
+__pycache__/
+.vscode/
+.idea/
+compile_commands.json
+# not part of the public repository
+/tests
+/android/replay.py
+/tools/windows/check.py
+/tools/release/test_update.py
+/notes
+/tools/*
+!/tools/CMakeLists.txt
+!/tools/files.cpp
+!/tools/install.cpp
+!/tools/release/
+!/tools/windows/
