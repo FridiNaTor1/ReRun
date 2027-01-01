@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <array>
 #include <limits>
+#include <numbers>
 #include <stdexcept>
 
 #include "data/disc.h"
@@ -76,10 +77,22 @@ void matchTrigger(Pack& pack) {
         }
 }
 
+// The later post is modelled along x and lies in the arena's file. The goal
+// itself raises it, unless it stands already (PS2 0x1fe2c0).
+void raisePost(Pack& pack) {
+    if (pack.shared->data.layout == pita::Layout::Xbox) return;
+    const auto* goal = dynamic_cast<const FlagGoal*>(pack.find("rh_flagSensor", false));
+    if (!goal || !goal->endsTheLevel()) return;
+    auto place = pack.body->place;
+    if (physics::axisX(place.turn).z >= 0.625) return;
+    place.turn = physics::multiply(place.turn, {std::numbers::sqrt2 / 2, 0, -std::numbers::sqrt2 / 2, 0});
+    pack.setPlace(place, false);
+}
+
 // Move the artwork, the scoring trigger and the drivers' target together,
 // before registering any of their shapes. Other sensors operate doors.
 void placeCircle(Level& level) {
-    for (const auto& pack : level.packs) matchTrigger(*pack);
+    for (const auto& pack : level.packs) matchTrigger(*pack), raisePost(*pack);
     for (const auto& move : kFlagGoalMoves) {
         const auto here = [&](const Ref<Pack>& pack) {
             const auto& at = pack->body->place.position;

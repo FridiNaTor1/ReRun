@@ -20,6 +20,7 @@ using physics::V3;
 constexpr double kGlows = 0.075, kShines = 0.11666667;  // seconds
 constexpr float kStarSeen = 128;
 constexpr size_t kInitialTracks = 16;  // reachable slots at HD 0x1b47d4
+constexpr size_t kMostTracks = 1024;    // ours. Among dozens of cars somebody always sees every strip, and none would be free again
 
 double since(const World& world, uint32_t born) { return (world.ticks() - born) / 120.0; }
 
@@ -484,6 +485,9 @@ void Bursts::skid(const Pack& car, const Frame& wheel, const physics::TyrePrint&
                 break;
             }
         }
+        if (!track && tracks_.size() >= kMostTracks)
+            for (Track& t : tracks_)
+                if (!t.wheel && t.touched != step && (!track || t.touched < track->touched)) track = &t;
         if (!track) track = &tracks_.emplace_back();
         track->wheel = wheel.id;
         track->jumps = car.jumps;

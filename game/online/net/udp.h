@@ -8,7 +8,7 @@
 
 namespace rerun::online {
 
-constexpr uint8_t kProtocol = 20;
+constexpr uint8_t kProtocol = 21;
 
 // Game, reports and negotiation share this socket. The NAT control port is separate.
 // poll takes monotonic milliseconds. A control handler may consume non-game packets.

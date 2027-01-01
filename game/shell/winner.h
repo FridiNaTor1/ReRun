@@ -56,7 +56,7 @@ public:
     const std::vector<world::Spoken>& spoken() const { return spoken_; }
 
 private:
-    static constexpr size_t kPlaces = 7;  // of a tournament, as many as the original's table has
+    static constexpr size_t kPlaces = 7;  // as many as the original's table has
     static constexpr int kTable = 0x102;  // the original's numbers: 0 who has won, 1 to 0x101 what is open now
     static constexpr int kWeapons = 0x103;  // the later versions': after a Smack Attack what the weapons have brought in
 

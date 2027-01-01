@@ -104,9 +104,13 @@ void swapFolder(const Plan& plan, const fs::path& backup, const Log& log, int at
     std::vector<Step> done;
     std::vector<fs::path> createdDirs;
     std::string error;
+    // Who took this file away keeps the games and profiles in the user's folder (engine/platform/folders.cpp), and does not get it back
+    const fs::path bin = "bin", portable = bin / "rerun-portable.txt";
+    const bool ownFolder = fs::exists(plan.target / bin / "rerun-package.txt") && !fs::exists(plan.target / portable);
     try {
         for (const auto& relative : files) {
             if (lower(textOf(*relative.begin())) == ".update") continue;
+            if (ownFolder && relative == portable) continue;
             const fs::path oldFile = plan.target / relative, newFile = plan.source / relative, saved = backup / relative;
             std::vector<fs::path> missing;
             for (fs::path d = oldFile.parent_path(); !d.empty() && d != plan.target && !fs::exists(fs::symlink_status(d)); d = d.parent_path())

@@ -1,5 +1,14 @@
 # What is new
 
+## 1.0.1
+
+Everybody in a room needs the same version, so please update before you play online.
+
+- Boss Bash, Flag Rally: the pole where the flags go stands upright instead of lying on the ground.
+- The results after a match show the seven best, however many played. In a very large match the last row was hidden before.
+- Very large matches no longer slow down from skid marks that piled up.
+- Windows: if you removed `bin\rerun-portable.txt` to keep your game and profiles in your user folder, an update no longer puts it back.
+
 ## 1.0.0
 
 The first public version.
