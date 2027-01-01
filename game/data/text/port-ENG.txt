@@ -285,6 +285,8 @@ team_smacks		Team Smack Attack
 pickup		52 Pickup
 team_race_event		First team to finish %0 laps wins!\nOnly one car of each team races.
 help_team_race		Get your racer\nthrough %0 laps\nfirst!
+team_gates_event		First team through %0 gates wins!\nOnly one car of each team races.
+help_team_gates		Get your racer\nthrough %0 gates\nfirst!
 team_smacks_event		First team to %0 smacks wins!
 help_team_smacks		First team to\n%0 smacks wins!
 pickup_event		First to collect 52 cents wins!\nEvery hit costs you coins.

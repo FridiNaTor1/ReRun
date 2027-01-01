@@ -21,7 +21,7 @@ constexpr uint8_t kAreas = 4, kRounds = match::kTournamentLevels, kDecider = kRo
 // An area's arena by its place in the game's own list (every edition has the same), a name that every edition's files are found by
 std::string seriesArena(uint8_t area, uint8_t round);
 bool mayRepeat(const Settings& settings);  // an event that a tournament can have
-// Boss Bash decides, or the area's last arena once more under the original rules and when somebody in the room has the Xbox's version alone
+// Boss Bash decides, or the area's last arena once more when somebody in the room has the Xbox's version alone
 struct Level {
     std::string arena, content;
     bool operator==(const Level&) const = default;

@@ -16,7 +16,7 @@ struct Listing {
     platform::Address address;
     std::string host, room, version, arena, mode, rules, limits, weaponsOff, content, hash;
     unsigned minutes = 0;  // the time of a match, the last of `limits`; 0: none
-    unsigned players = 1, capacity = lobby::kComputerFill, protocol = kProtocol, bots = 0;  // bots: cars of the computer, now
+    unsigned players = 1, capacity = lobby::kUsualCapacity, protocol = kProtocol, bots = 0;  // bots: cars of the computer, now
     bool computers = true, unique = true, running = false, password = false, phones = true;
 
     unsigned series = 0;  // as lobby::Settings::series

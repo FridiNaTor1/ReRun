@@ -69,6 +69,7 @@ protected:
 void ufoFlags(Pack& ufo, const Pack& sheep);
 void blastDoorSensor(Pack& trigger, Func& door);
 void flagHit(Pack& car, float before, int points);  // PS2 0x1f81e0, on a surviving hit
+void coinHit(Pack& car, int points);                // the same in 52 Pickup by the original's rules
 
 // rh_flagSpawnController (0x70fa0): where flags come from
 struct FlagSpawner {

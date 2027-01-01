@@ -73,7 +73,7 @@ void Ending::fill(const Picture& picture, SeenEnd& end) const {
     std::ranges::stable_sort(end.weapons, std::greater(), &SeenEnd::Weapon::points);
     if (end.weapons.size() > 7) end.weapons.resize(7);  // HD 0x2483a4
     const match::Rules& rules = world_.setup.rules;
-    if (world_.setup.mode != pita::GameMode::Flags || rules.overdrive()) {
+    if (!world_.setup.allFlagsAtOnce()) {
         // The winner has begun one lap more than there are
         const int most = world_.setup.mode == pita::GameMode::Race && rules.overdrive() ? rules.lapsToWin : std::numeric_limits<int>::max();
         std::vector<SeenScore> ranking = picture.ranking;

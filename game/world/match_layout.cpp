@@ -1,6 +1,7 @@
 #include "world/match_layout.h"
 #include "world/made_functions.h"
 #include "world/match_bridge.h"
+#include "world/match_shelves.h"
 
 #include <algorithm>
 #include <cmath>
@@ -494,7 +495,36 @@ void gatePair(World& world, const pita::Level& file, GridPose original, uint32_t
     }
 }
 
+// Ours: every fourth shelf of Boss Bash has the own weapon of whoever takes it. So have 70 of the 271 in the Xbox's arenas, always at the same places;
+// the later versions hand it out by chance on any shelf
+constexpr size_t kPersonalShelf = 4;
+constexpr physics::V3 kBossGate{118.25, -35.1875, 0};  // where the later course has a small gate (race_rookie)
+
 }  // namespace
+
+// Boss Bash by the original's rules, which never had it: what those rules lack goes, as from the other twelve arenas
+void originalBossBash(World& world, const pita::Level& file) {
+    auto& roots = world.level->packs;
+    const auto shelf = [](const Pack& pack) { return pack.kind() == 8 && pack.find("rh_unlockedWeaponSpawn", false); };
+    if (world.setup.mode == pita::GameMode::Race) {
+        // Two large gates, as everywhere on the Xbox
+        const auto large = std::ranges::find_if(roots, [](const Ref<Pack>& p) { return sameText(p->shared->name(), "cfGenericCheckpointGate"); });
+        const auto small = std::ranges::find_if(roots, [&](const Ref<Pack>& p) { return sameText(p->shared->name(), "mxSmGateF") && physics::squared(p->body->place.position - kBossGate) < 1; });
+        if (large == roots.end() || small == roots.end()) throw FormatError("Boss Bash lacks a gate");
+        constexpr double half = 0.7071067811865476;  // quarter turn about y, as between the two models everywhere
+        const auto at = (*small)->body->place;
+        const auto gate = extraInstance(world, file, (*large)->shared->data);
+        gate->setPlace({at.position, multiply(at.turn, {half, 0, half, 0})}, false);
+        roots.push_back(gate);
+        gateContacts(world, false);
+    }
+    std::erase_if(roots, [&](const Ref<Pack>& p) { return laterProp(p->shared->name()); });
+    size_t shelves = 0;
+    for (const auto& p : roots) {
+        if (shelf(*p) && ++shelves % kPersonalShelf == 0) setPersonalShelf(*p, true);
+        if (sameText(p->shared->name(), "cfGenericWinnerCircleANIM0")) goal(world, *p, false);
+    }
+}
 
 // An Xbox host names an arena dw_SP2_Arena, a later one rh_sp2_arena
 bool inArena(const World& world, std::string_view place) {

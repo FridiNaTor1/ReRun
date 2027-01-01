@@ -283,6 +283,8 @@ team_smacks		Smockfest i lag
 pickup		52 öre
 team_race_event		Första lag med %0 varv vinner!\nBara en bil från varje lag är med i loppet.
 help_team_race		Hjälp er förare\nförst genom\n%0 varv!
+team_gates_event		Första lag genom %0 portar vinner!\nBara en bil från varje lag är med i loppet.
+help_team_gates		Hjälp er förare\nförst genom\n%0 portar!
 team_smacks_event		Första lag med %0 smockor vinner!
 help_team_smacks		Första lag med\n%0 smockor vinner!
 pickup_event		Först till 52 öre vinner!\nVarje smäll kostar dig mynt.

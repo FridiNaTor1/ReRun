@@ -285,6 +285,8 @@ team_smacks		Cabossage en équipe
 pickup		52 cents
 team_race_event		La première équipe à finir\n%0 tours gagne ! Une seule\nvoiture par équipe court.
 help_team_race		Aidez votre pilote\nà finir %0 tours\nen premier !
+team_gates_event		La première équipe à passer\n%0 portes gagne ! Une seule\nvoiture par équipe court.
+help_team_gates		Aidez votre pilote\nà passer %0 portes\nen premier !
 team_smacks_event		La première équipe à %0 crashs gagne !
 help_team_smacks		La première équipe\nà %0 crashs gagne !
 pickup_event		Le premier à ramasser 52 cents gagne !\nChaque coup vous coûte des pièces.

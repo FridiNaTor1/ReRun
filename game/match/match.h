@@ -21,7 +21,7 @@ namespace rerun::match {
 
 // The only limit there is. The original: 4 players (0x2bf700) and 7 cars (0x1859c0), which follow from its lists, not from a number here.
 constexpr size_t kMaxPlayers = 64;
-constexpr size_t kCarsAtLeast = 7;  // with the computer's, if they take part
+constexpr size_t kCarsAtLeast = 7;  // the original's, with the computer's if they take part. What an event is filled up to: carsAtLeast
 
 enum class Difficulty : uint8_t { ToonTraining, ToonPro, InsaneToon };
 
@@ -62,6 +62,9 @@ constexpr std::optional<Event> eventNamed(std::string_view name) {
         if (kEventNames[i] == name) return kAllEvents[i];
     return std::nullopt;
 }
+
+// So many cars there are with the computer's, whoever plays. Ours: one more in the events with teams, or they would never be of the same size
+constexpr size_t carsAtLeast(Variant variant) { return variant == Variant::Teams ? kCarsAtLeast + 1 : kCarsAtLeast; }
 
 // Teams have numbers from 1; 0: none, where nobody has a team. The original has two, 1 orange and 2 blue. Ours: more for many cars, of four at most
 constexpr uint8_t kMostTeams = 16, kTeamAtMost = 4;
@@ -127,7 +130,7 @@ struct Computer {
 struct MatchSetup {
     std::string level;                                // the arena's level file, without its ending
     pita::GameMode mode = pita::GameMode::Smacks;
-    Variant variant = Variant::Usual;                 // only under Overdrive's rules
+    Variant variant = Variant::Usual;                 // the original has none of them; they have its rules too
     uint8_t teamCount = 2;                            // Variant::Teams: 2 to kMostTeams. Whose player has no team, and every computer, goes where the fewest are
     Rules rules;
     std::vector<Player> players;                      // the humans, in the order of their inputs in a step
@@ -139,10 +142,13 @@ struct MatchSetup {
     // one number for the whole match: the players at one screen; online always 1, also when two of the players share a screen.
     uint8_t viewsOnScreen = 1;
     uint32_t seed = 1;                                // state of the random generator when the level starts
+    bool unevenTeams = false;                         // only recordings from before carsAtLeast: their events with teams had seven cars like all others
 
     bool teams() const { return variant == Variant::Teams; }
+    size_t carsAtLeast() const { return unevenTeams ? kCarsAtLeast : match::carsAtLeast(variant); }
     bool coins() const { return variant == Variant::Coins; }
     bool flags() const { return mode == pita::GameMode::Flags && !coins(); }  // that are carried to the winner's circle
+    bool allFlagsAtOnce() const { return flags() && !rules.overdrive(); }  // the original's Flag Rally: no points
     void set(Event event) { mode = event.mode, variant = event.variant; }
     int goal() const { return rules.goal(mode, variant); }
     bool operator==(const MatchSetup&) const = default;

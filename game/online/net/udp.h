@@ -9,9 +9,9 @@
 
 namespace rerun::online {
 
-constexpr uint8_t kProtocol = 21;
+constexpr uint8_t kProtocol = 22;
 // Whoever raises the one has to think of the other: a changed simulation needs both, a changed packet the protocol alone
-static_assert(kProtocol == 21 && match::kSimulation == 21, "see match/simulation.h, then write both numbers here");
+static_assert(kProtocol == 22 && match::kSimulation == 21, "see match/simulation.h, then write both numbers here");
 
 // Game, reports and negotiation share this socket. The NAT control port is separate.
 // poll takes monotonic milliseconds. A control handler may consume non-game packets.

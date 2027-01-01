@@ -171,10 +171,10 @@ public:
         if (const auto* flat = car.notes.find<world::IsFlattened>(); flat && flat->on) return physics::Answer::Go;
         uint32_t& cues = car.notes.get<world::DriverCues>().bits;
         cues = (cues & ~world::DriverCues::kPleased) | 1u << world::DriverCues::kPleasedShift | world::DriverCues::kTook;
-        if (lists().health) {  // HD 0x37a650
+        if (lists().health && world.setup.rules.overdrive()) {  // HD 0x37a650. By the original's rules the running target has only the weapon: life grows by itself
             if (Car* takes = carOf(car)) takes->heal(lists().health / 100.0);
             // HD 0x37a6e8 checks the player bit on the car after granting its shield and charge.
-            if (car.player && world.setup.rules.overdrive()) world.raise({0x28, &car, nullptr, {car.root().place(), car.root().speed()}});
+            if (car.player) world.raise({0x28, &car, nullptr, {car.root().place(), car.root().speed()}});
         }
         if (*offer_ == kHealth) {
             take(car, there);

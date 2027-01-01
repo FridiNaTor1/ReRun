@@ -33,7 +33,7 @@ std::vector<Drawn> playing(State& room) {
 size_t carsOf(const State& room) {
     size_t players = 0;
     for (const Member& m : room.members) players += m.waiting ? 0 : m.seats.size();
-    return room.settings.rules.computerCars ? std::max(players, kComputerFill) : players;
+    return room.settings.rules.computerCars ? std::max(players, match::carsAtLeast(room.settings.variant)) : players;
 }
 
 void clearLots(State& room) {

@@ -14,6 +14,7 @@ constexpr uint32_t kFixedDrivers = 6;    // unchanged on disk for matches withou
 constexpr uint32_t kChanges = 7;         // and for those that are no part of a tournament
 constexpr uint32_t kTournament = 8;      // to 9: had a mark for each car, by which only some could win. Only those without a mark are played
 constexpr uint32_t kTimed = 9;
+constexpr uint32_t kSevenCars = 10;      // and for all without teams. Up to it an event with teams was filled up to seven cars, from the next on to eight
 constexpr uint32_t kXboxOnly = 4;        // without what stands at the end of the later ones: played by the Xbox's rules, step for step the same
 constexpr uint32_t kNoGoals = 5;         // without Overdrive's goals, which it did not have yet: only those by the Xbox's rules are played
 
@@ -62,7 +63,7 @@ std::vector<uint8_t> writeRecording(const Recording& r) {
     Writer w;
     w.number(kMagic);
     const MatchSetup& s = r.setup;
-    const uint32_t version = s.rules.minutes || !s.computers.empty() ? Recording::kVersion : r.changes.empty() ? kFixedDrivers : kChanges;
+    const uint32_t version = s.teams() && !s.unevenTeams ? Recording::kVersion : s.rules.minutes || !s.computers.empty() ? kSevenCars : r.changes.empty() ? kFixedDrivers : kChanges;
     w.number(version);
     w.text(s.level);
     // An event that the three do not have is a number that no earlier recording has: what it needs stands right behind it and with each player
@@ -99,7 +100,7 @@ std::vector<uint8_t> writeRecording(const Recording& r) {
     for (const PlayerInput& i : r.inputs) w.number(static_cast<uint8_t>(i.buttons >> 8));
     w.number(static_cast<int32_t>(s.rules.lapsToWin));
     w.number(static_cast<int32_t>(s.rules.flagPointsToWin));
-    if (version == Recording::kVersion) {
+    if (version >= kSevenCars) {
         w.number(static_cast<uint32_t>(s.computers.size()));
         for (const Computer& computer : s.computers) w.number(computer.character), w.number(computer.team);
         w.number(static_cast<uint8_t>(s.rules.minutes));
@@ -126,6 +127,7 @@ Recording readRecording(Bytes file) {
     const uint8_t event = in.u8();
     if (event >= kAllEvents.size()) throw FormatError("a recording of an unknown event");
     s.mode = kAllEvents[event].mode, s.variant = kAllEvents[event].variant;
+    s.unevenTeams = s.teams() && version <= kSevenCars;
     if (s.variant != Variant::Usual) s.rules.teamSmacksToWin = static_cast<int32_t>(in.u32()), s.teamCount = in.u8();
     s.rules.smacksToWin = static_cast<int32_t>(in.u32());
     s.rules.gatesToWin = static_cast<int32_t>(in.u32());

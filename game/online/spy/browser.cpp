@@ -218,7 +218,8 @@ Listing listing(const lobby::State& room) {
     result.content = settings.content;
     result.hash = settings.hash;
     result.computers = rules.computerCars;
-    if (result.computers && result.players < lobby::kComputerFill) result.bots = unsigned(lobby::kComputerFill) - result.players;
+    const auto filled = unsigned(match::carsAtLeast(settings.variant));
+    if (result.computers && result.players < filled) result.bots = filled - result.players;
     result.unique = room.oneOfEach();
     result.running = room.running;
     result.password = settings.password;

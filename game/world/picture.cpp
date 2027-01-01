@@ -213,7 +213,7 @@ void World::see(Picture& out) const {
         if (car->lastDamage && car->lastDamage->by) seen.damagedBy = car->lastDamage->by->id;
         out.cars.push_back(seen);
     }
-    if (setup.mode != pita::GameMode::Flags || setup.rules.overdrive()) {
+    if (!setup.allFlagsAtOnce()) {
         std::vector<size_t> order(matchCars.size());
         std::iota(order.begin(), order.end(), size_t{0});
         std::stable_sort(order.begin(), order.end(), [&](size_t a, size_t b) { return result.standings[a].place < result.standings[b].place; });

@@ -61,7 +61,7 @@ public:
             now.smacksToWin = match::Rules::usual(now.set).smacksToWin;
             go(PageId::EventSettings);  // the line with the goal is another one
         });
-        ruleSet_->shown = kChoosesRuleSet && variant == match::Variant::Usual;  // the others have Overdrive's only
+        ruleSet_->shown = kChoosesRuleSet;
         const float under = ruleSet_->shown ? 40.0f : 0.0f;
         for (const auto& [text, y, page] : {std::tuple{0x82, 280.0f, PageId::Weapons}, std::tuple{0x6f, 320.0f, PageId::EventOptions}}) {
             Button& button = add<Button>(t[text], 317.0f, y + under, [this, to = page] { go(to); });

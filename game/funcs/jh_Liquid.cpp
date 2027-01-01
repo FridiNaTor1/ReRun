@@ -16,6 +16,7 @@
 #include "world/behaviours.h"
 #include "world/camera.h"
 #include "world/fields.h"
+#include "world/match_layout.h"
 
 namespace rerun::funcs {
 namespace {
@@ -177,6 +178,9 @@ private:
     }
 
     void carry() {  // 0x100b30
+        // Ours: Boss Bash is the later versions' alone, where no car swims, and nearly all of it is a sea a hand deep with the ground below. Swimming there
+        // would be gliding over the ground without wheels, half as fast again as they drive
+        const bool shallow = world::inArena(world, "SP4");
         const bool often = (static_cast<double>(world.time()) - last_) * data().immersedFrequency > 1.0;
         for (size_t i = inside_.size(); i-- > 0;) {
             const world::Ref<Pack> pack = inside_[i].pack.get();
@@ -185,7 +189,7 @@ private:
             // PS2 0x2bdb50 and HD 0xffe40 move the camera, make splashes and draw lines beside what moves.
             // Xbox also damps the body, takes control of the car, sprays drops and sends `immersed`, whose messages make rings.
             const bool later = world.setup.rules.overdrive();
-            if (!later) {
+            if (!later && !shallow) {
                 swim(*pack);
                 if (pack->kind() == 6) drive(*pack);
             }

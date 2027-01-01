@@ -131,10 +131,13 @@ void throwOut(Func& controller, FlagSpawner& list, int cents, Pack& loser, const
         for (; cents >= kind.cents; cents -= kind.cents) out.push_back(&kind);
     const float part = 6.2831855f / static_cast<float>(out.size());
     const double step = controller.world.stepLength();
+    // The original's gravity is 10, not 24: as high as its flags (0x713aa), or they would fly out of the arena
+    const bool later = controller.world.setup.rules.overdrive();
+    const double slow = later ? 4.0 : 6.0, up = later ? 24.0 : 10.0;
     for (size_t i = 0; i < out.size(); i++) {
-        const double angle = static_cast<double>(part) * static_cast<double>(i), fast = i ? 28.0 : 4.0;
+        const double angle = static_cast<double>(part) * static_cast<double>(i), fast = i ? 28.0 : slow;
         physics::Motion speed;
-        speed.linear = {physics::cosine(angle) * fast, physics::sine(angle) * fast, 24.0};
+        speed.linear = {physics::cosine(angle) * fast, physics::sine(angle) * fast, up};
         const Ref<Pack> coin = make(controller, list, *out[i], {from + speed.linear * step, {}}, speed, &loser, false);
         if (auto* loose = dynamic_cast<LooseFlag*>(coin->find("rh_flagRunner", false))) loose->thrown(from);
     }

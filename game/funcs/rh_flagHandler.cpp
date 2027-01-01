@@ -161,6 +161,11 @@ void flagHit(Pack& car, float before, int points) {
     if (band(car.life) < band(before)) handler->scatter(1);
 }
 
+// A hit by the original's rules, where many a one wrecks: then all of it goes with the car. What it leaves costs its smacks as in the later versions
+void coinHit(Pack& car, int points) {
+    if (auto* handler = dynamic_cast<FlagHandler*>(car.find("rh_flagHandler", false)); handler && handler->acts()) handler->loseCents(points);
+}
+
 // The Xbox saucer carries flags on the fourth frame. The sheep
 // carries the same eight flag batches, with a different mount.
 void ufoFlags(Pack& ufo, const Pack& sheep) {

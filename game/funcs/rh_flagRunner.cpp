@@ -38,6 +38,7 @@ bool marked(const Pack& pack) {
 
 struct FlagRunner : Func, LooseFlag {
     using Func::Func;
+    bool later() const { return world.setup.rules.overdrive() || world.setup.coins(); }  // the original has no coins: these are taken as the later versions take everything
     bool taken = false;  // +18
     float since = 0;     // +20: when it was made; Overdrive: or when it began to fly
     // Overdrive: into whose hands it flies, and from where as he sees it (+28)
@@ -52,7 +53,7 @@ struct FlagRunner : Func, LooseFlag {
         if (cents && hangs) return;
         // Both initial and thrown flags enter at PS2 0x2009f0. Wake
         // after entry, even at zero speed. Some places are high in the air.
-        if (world.setup.rules.overdrive()) world.space->wake(*pack()->body);
+        if (later()) world.space->wake(*pack()->body);
     }
     bool flies() const override { return static_cast<bool>(taker); }
     float liesFor() const override { return world.time() - since; }
@@ -66,7 +67,7 @@ struct FlagRunner : Func, LooseFlag {
         Pack& own = *pack();
         if (!(other.active && other.kind() == 6) && other.kind() != 5) return physics::Answer::Go;
         if (world.opening || marked<IsFrozen>(own)) return physics::Answer::Go;
-        const bool overdrive = world.setup.rules.overdrive();
+        const bool overdrive = later();
         if (overdrive ? &other == thrower.get() && world.time() < since + kNotBeforeThrower : world.time() < since + kNotBefore) return physics::Answer::Stop;
         Func* const hands = other.find("rh_flagHandler", false);
         auto* const carrier = dynamic_cast<FlagCarrier*>(hands);
@@ -144,7 +145,7 @@ struct FlagRunner : Func, LooseFlag {
     void state(StateHash& h) const override {
         Func::state(h);
         h.add(taken), h.add(since), h.add(spawner);
-        if (world.setup.rules.overdrive()) h.add(thrower), h.add(taker), h.add(offset);
+        if (later()) h.add(thrower), h.add(taker), h.add(offset);
     }
 };
 

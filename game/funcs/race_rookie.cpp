@@ -182,6 +182,7 @@ struct Race : CheckPoint, GateKeeper {
                     {"jg1", 4, 0, 1}, {"jg2", 4, 0, 2},
                     {"tr1", 3, 0, 2}, {"tr2", 4, 2, 0}, {"tr3", 3, 0, 1},
                     {"sp1", 6, 0, 4}, {"sp2", 5, 0, 3}, {"sp3", 3, 1, 0},
+                    {"sp4", 10, 0, 2}, {"sp4", 9, 0, 2},  // PS2, HD. Ours: 431 along the road, in the Xbox's arenas 215 to 725, 384 on average
                 };
                 const auto name = lowerText(world.setup.level);
                 for (const Pair& pair : pairs)

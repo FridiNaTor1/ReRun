@@ -283,6 +283,8 @@ team_smacks		Drużynowy łomot
 pickup		52 centy
 team_race_event		Wygrywa pierwsza drużyna na mecie!\nLiczba okrążeń: %0\nŚciga się jedno auto z drużyny.
 help_team_race		Pomóż kierowcy\ndrużyny wygrać!\nLiczba okrążeń: %0
+team_gates_event		Wygrywa pierwsza drużyna z kompletem!\nLiczba bramek: %0\nŚciga się jedno auto z drużyny.
+help_team_gates		Pomóż kierowcy\ndrużyny wygrać!\nLiczba bramek: %0
 team_smacks_event		Wygrywa pierwsza drużyna z kompletem!\nLiczba ciosów: %0
 help_team_smacks		Wygrajcie drużynowo!\nLiczba ciosów: %0
 pickup_event		Wygrywa, kto pierwszy zbierze 52 centy!\nKażdy cios kosztuje cię monety.

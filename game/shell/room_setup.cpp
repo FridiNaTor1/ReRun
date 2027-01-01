@@ -71,7 +71,7 @@ public:
             time_->help = [this] {
                 const match::Rules& now = c.state.rules;
                 if (!now.minutes && s_.crowded()) return timeIsWise();
-                return c.texts[c.state.mode() == GameMode::Flags && !now.overdrive() ? "help_time_flags" : "help_time"];
+                return c.texts[c.state.which() == match::Event{GameMode::Flags} && !now.overdrive() ? "help_time_flags" : "help_time"];
             };
             Choice& content = add<Choice>(t["online_content"], kChoices, y, [this](int original) { c.state.room->original = original != 0; });
             content.fill({{t["content_all"], 0}, {"* " + t["content_original"], 1}}, c.state.room->original);
@@ -230,7 +230,7 @@ void RoomSetup::agree() {
     if (state_.room->tournament) {
         if (state_.world >= kAreas) state_.world = 0;
         if (boss()) state_.arena = 0;
-    } else if (boss() && !(context_.later() && state_.rules.overdrive())) state_.world = state_.arena = 0;
+    } else if (boss() && !context_.later()) state_.world = state_.arena = 0;
     capacity_ = std::clamp(capacity_, std::min(limits_.least, limits_.most), limits_.most);
     // 52 Pickup of many cars has a time by itself, until somebody chooses another
     const bool endless = state_.which().variant == match::Variant::Coins && capacity_ > match::Rules::kManyForCoins;

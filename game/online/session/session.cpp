@@ -182,7 +182,7 @@ void Session::wake(Member& peer, uint32_t ack) {
 
 std::vector<Event> Session::departures() {
     std::vector<Event> changes;
-    const auto& rules = timeline_.recording().setup.rules;
+    const auto& setup = timeline_.recording().setup;
     for (auto& [id, peer] : peers_) {
         if (id == host_) continue;
         if (peer.invited && timeline_.steps() - peer.lastProgress >= 30 * kStepsPerSecond) {
@@ -201,7 +201,7 @@ std::vector<Event> Session::departures() {
         peer.away = true;
         for (const auto seat : peer.seats) {
             --playing_;
-            const bool fill = rules.computerCars && playing_ < lobby::kComputerFill;
+            const bool fill = setup.rules.computerCars && playing_ < setup.carsAtLeast();
             changes.push_back({fill ? Event::Computer : Event::Leave, static_cast<uint8_t>(seat)});
         }
     }

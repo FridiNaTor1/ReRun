@@ -30,7 +30,6 @@ bool State::load(const Storage& storage, std::string_view name, Profile& into) {
 }
 
 int Context::events() const {
-    if (!state.rules.overdrive()) return static_cast<int>(kEvents.size());
     return static_cast<int>(kMenuEvents.size()) - (!later() || (state.room && state.room->tournament));
 }
 
@@ -46,7 +45,10 @@ std::string goalWords(const Texts& texts, const match::Rules& rules, int event, 
     const auto [mode, variant] = kMenuEvents[static_cast<size_t>(event)];
     const std::string goal = std::to_string(rules.goal(mode, variant));
     if (variant == match::Variant::Coins) return texts[narrow ? "help_pickup" : "pickup_event"];
-    if (variant == match::Variant::Teams) return Texts::fill(texts[std::string(narrow ? "help_" : "") + (mode == pita::GameMode::Race ? "team_race" : "team_smacks") + (narrow ? "" : "_event")], {goal});
+    if (variant == match::Variant::Teams) {
+        const char* const what = mode == pita::GameMode::Smacks ? "team_smacks" : rules.overdrive() ? "team_race" : "team_gates";
+        return Texts::fill(texts[std::string(narrow ? "help_" : "") + what + (narrow ? "" : "_event")], {goal});
+    }
     if (rules.overdrive() && mode == pita::GameMode::Race) return Texts::fill(texts[narrow ? "help_laps" : "laps_event"], {goal});
     if (rules.overdrive() && mode == pita::GameMode::Flags) return Texts::fill(texts[narrow ? "help_flag_points" : "flag_points_event"], {goal});
     return Texts::fill(texts[(narrow ? 0x34 : 0x31) + event], {goal});

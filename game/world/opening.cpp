@@ -117,7 +117,7 @@ const Pack* Opening::visited(size_t camera) const {
 // list, to the next ones after its car (who play at the same machine follow each other) and to that car, so many that everything together takes half a minute.
 void Opening::share() {
     if (world.setup.teams()) return shareTeams();
-    if (cars_.size() <= match::kCarsAtLeast) return;
+    if (cars_.size() <= world.setup.carsAtLeast()) return;
     restoreCameras();
     const double each = kFlight + kStay + 2.0 / World::kStepsPerSecond, left = kWhole - (world.time() - began_) - kGreeting - 2;
     const size_t count = static_cast<size_t>(std::clamp(static_cast<int>(left / each), 2, 7)), all = cars_.size();
@@ -176,7 +176,7 @@ void Opening::prepare() {
 
 // With many cars the drivers have their turn after two thirds of the time, however long the way through the gates or of the flag is
 bool Opening::soon() const {
-    if (cars_.size() <= match::kCarsAtLeast) return false;
+    if (cars_.size() <= world.setup.carsAtLeast()) return false;
     float most = kWhole * 2 / 3;
     if (world.setup.teams()) most = std::clamp(kWhole - kGreeting - 2 - 1.6f * static_cast<float>(groups_.size()), 6.0f, most);
     return world.time() - began_ >= most;

@@ -117,7 +117,7 @@ struct Context {
     long steps = 0;  // of the menus since the program began
     double now() const { return static_cast<double>(steps) / kStepsPerSecond; }
     bool later() const { return disc.hasLaterWeapons() && !(state.room && state.room->original); }  // the later versions' weapons, coins and arena can be there
-    int events() const;  // how many of kMenuEvents there are: the others need Overdrive's rules, and 52 Pickup its coins
+    int events() const;  // how many of kMenuEvents there are: 52 Pickup needs its coins
     std::string goalWords(bool narrow) const;  // how the chosen event is won, for its page or for the smaller help beside its settings
 };
 

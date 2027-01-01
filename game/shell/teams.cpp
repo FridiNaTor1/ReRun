@@ -100,7 +100,7 @@ void TeamsPage::draw(Canvas& canvas, double now) const {
         if (c.state.teams[p]) size[c.state.teams[p] - 1u]++;
     std::array<size_t, 2> computers{};
     if (c.state.rules.computerCars)
-        for (size_t cars = size[0] + size[1]; cars < match::kCarsAtLeast; cars++) computers[size[1] + computers[1] < size[0] + computers[0]]++;
+        for (size_t cars = size[0] + size[1]; cars < match::carsAtLeast(match::Variant::Teams); cars++) computers[size[1] + computers[1] < size[0] + computers[0]]++;
     for (size_t team = 0; team < 2; team++) {
         const float left = kFields[team], middle = left + kFieldWide / 2;
         const int number = static_cast<int>(team) + 1;
