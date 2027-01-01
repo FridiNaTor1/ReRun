@@ -699,6 +699,28 @@ action.do_stunts		Czas na akrobacje!
 action.powerslide		Poślizg
 achievements		Osiągnięcia
 help_achievements		Zobacz swoje\nosiągnięcia.
+replays		Powtórki
+help_replays		Obejrzyj jeszcze\nraz swoje\nostatnie mecze.
+replays_none		Jeszcze nie ma meczów.\nZagraj jeden, tutaj\nlub online, a będzie\ntu na ciebie czekać.
+replay_watch		Oglądaj
+replay_keep		Zachowaj
+replay_let_go		Nie zachowuj
+replay_delete_ask		Usunąć ten mecz?
+replay_online		Mecz online
+replay_here		Na tym urządzeniu
+replay_length		Długość
+replay_place		Miejsce %0 z %1
+replay_left		Nie rozegrany do końca
+replay_older		Ten mecz pochodzi ze starszej wersji ReRun i nie można go już pokazać.
+replay_edition		Ten mecz rozegrano w wersji na %0. Zainstaluj ją, aby go obejrzeć.
+replay_broken		To nagranie jest uszkodzone.
+replay_strayed		Od tego miejsca powtórka nie przebiega już tak jak mecz, więc się zatrzymuje.
+replay_ends		Nagranie kończy się tutaj.
+replay_seconds		%0 s
+view_near		Blisko
+view_usual		Zwykły
+view_far		Daleko
+view_above		Z góry
 achievement.0.name		Gwiazda kreskówki
 achievement.0.detail		Wygraj na wszystkich arenach we wszystkich trybach
 achievement.1.name		Nowy talent

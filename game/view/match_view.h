@@ -54,6 +54,7 @@ public:
     void speak(std::string_view language) { display_.language(language); }  // of the words in the match
     // `level` stays as it is until the next one
     void start(const LevelData& level, const match::MatchSetup& setup, std::vector<match::Seat> seats);
+    void sit(std::vector<match::Seat> seats) { seats_ = std::move(seats); }  // others look on from now on
     void step(const world::Picture& picture);  // the state after a step; the picture stays as it is until the next one
 
     struct Look {
@@ -68,6 +69,7 @@ public:
         std::vector<bool> radar;  // by the seat; missing: on
         bool hdLighting = false;
         bool beside = true;       // two players on a wide screen
+        bool displays = true;
         float left = 1;           // seconds, of a demonstration: at its end the picture goes out like an old television's
     };
     // Between Begin and End of a frame, into this part of the target

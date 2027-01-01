@@ -189,7 +189,7 @@ about_saves		JOGOS GUARDADOS
 about_report		GUARDAR RELATÓRIO
 broke_off_before		Da última vez, o ReRun fechou devido a um erro.
 report_ask		Guardar um relatório do erro? Tu decides quem o recebe.
-report_done		O relatório foi guardado:\n%0\nContém os registos, as definições e as últimas gravações com os nomes dos jogadores. Sem ficheiros do jogo nem palavras-passe.
+report_done		O relatório foi guardado:\n%0\nContém os registos, as definições e as últimas gravações sem os nomes dos jogadores. Sem ficheiros do jogo nem palavras-passe.
 report_share		Partilhar agora?
 thanks_game		criou o Cel Damage, os carros, as armas, os mundos e toda aquela barulheira.
 thanks_hd		criou o Cel Damage HD, de onde vêm as imagens das conquistas.

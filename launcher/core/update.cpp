@@ -87,6 +87,8 @@ bool move(const fs::path& from, const fs::path& to, std::string& error, int atte
     }
 }
 
+constexpr const char* kPortable = "bin/rerun-portable.txt";  // the games and profiles are beside the program
+
 // Every file of the new package into the folder; the replaced ones go to backup first. On a failure everything done
 // is undone, in reverse.
 void swapFolder(const Plan& plan, const fs::path& backup, const Log& log, int attempts) {
@@ -105,12 +107,11 @@ void swapFolder(const Plan& plan, const fs::path& backup, const Log& log, int at
     std::vector<fs::path> createdDirs;
     std::string error;
     // Who took this file away keeps the games and profiles in the user's folder (engine/platform/folders.cpp), and does not get it back
-    const fs::path bin = "bin", portable = bin / "rerun-portable.txt";
-    const bool ownFolder = fs::exists(plan.target / bin / "rerun-package.txt") && !fs::exists(plan.target / portable);
+    const bool ownFolder = fs::exists(plan.target / "bin/rerun-package.txt") && !fs::exists(plan.target / kPortable);
     try {
         for (const auto& relative : files) {
             if (lower(textOf(*relative.begin())) == ".update") continue;
-            if (ownFolder && relative == portable) continue;
+            if (ownFolder && relative == fs::path(kPortable)) continue;
             const fs::path oldFile = plan.target / relative, newFile = plan.source / relative, saved = backup / relative;
             std::vector<fs::path> missing;
             for (fs::path d = oldFile.parent_path(); !d.empty() && d != plan.target && !fs::exists(fs::symlink_status(d)); d = d.parent_path())
@@ -572,15 +573,17 @@ int applyMain(const std::vector<std::string>& args) {
     return ok ? 0 : 1;
 }
 
-void finish(const Plan& plan, bool restart) {
+bool finish(const Plan& plan, bool restart) {
 #ifdef _WIN32
     try {
         launchHelper(plan, restart);
+        return true;
     } catch (const std::exception& e) {
         std::string key, detail;
         reason(e, key, detail);
         writeResult(plan, false, key, detail);
         if (restart) startLauncher(plan);
+        return false;
     }
 #else
     std::ofstream logFile(plan.staging / "update.log", std::ios::app);
@@ -603,6 +606,7 @@ void finish(const Plan& plan, bool restart) {
     fs::remove_all(plan.staging, ec);
 #endif
     if (restart) startLauncher(plan);
+    return false;
 #endif
 }
 
@@ -615,8 +619,15 @@ void writeResult(const Plan& plan, bool ok, const std::string& key, const std::s
     doc.emplace_back("version", plan.version);
     doc.emplace_back("from_version", plan.fromVersion);
     doc.emplace_back("key", key), doc.emplace_back("detail", detail);
-    // The Windows helper runs in a folder of its own, where it does not see that the package is portable. The next start looks beside the program.
-    const fs::path file = plan.kind == Kind::WindowsPortable ? plan.target / resultFile().filename() : resultFile();
+    // The Windows helper runs in a folder of its own, where it does not see whether the package keeps everything beside the program. The next start looks there
+    // only if it does (engine/platform/folders.cpp)
+    fs::path file = resultFile();
+    if (plan.kind == Kind::WindowsPortable) {
+        const fs::path beside = plan.target / file.filename();
+        std::error_code ec;
+        if (fs::is_regular_file(plan.target / kPortable, ec)) file = beside;
+        else fs::remove(beside, ec);  // 1.0.1 and earlier always left it there, and nobody took it away
+    }
     writeWhole(file, writeLines(doc));
 }
 

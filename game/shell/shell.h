@@ -57,6 +57,7 @@ public:
     void returned();  // the match is over or was left: the menus go on
     // Before Begin and after it: a picture while the match is made, `done` of 0 to 1 (0x19ca0)
     void drawLoading(int width, int height, float done);
+    void drawLoading(int width, int height, float done, std::string_view level);  // of a replay
     // Seconds until the match that nobody plays is over (0x197aa0); null while somebody plays
     std::optional<float> demoLeft(float ahead) const;
 
@@ -97,6 +98,7 @@ private:
         bool operator==(const Kept&) const = default;
     };
     std::unique_ptr<Page> make(PageId page);
+    void drawLoading(int width, int height, float done, size_t world, size_t place, bool demo);
     void leave();
     void leaveAlone();  // for the demonstration
     void atEnd(const std::array<Hands, kSeats>& now, const std::array<Hands, kSeats>& old);

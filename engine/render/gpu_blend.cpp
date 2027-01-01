@@ -235,9 +235,10 @@ void Blend::MatchElements(const Frame& older, const Frame& newer) {
     }
 }
 
-void Blend::Prepare(const Frame* older, const Frame& newer, const std::vector<VertexLayout>& layouts) {
+void Blend::Prepare(const Frame* older, const Frame& newer, const std::vector<VertexLayout>& layouts, bool again) {
     jobs_.clear(), growths_.clear();
-    waysBefore_.swap(ways_), ways_.clear();
+    if (!again) waysBefore_.swap(ways_);
+    ways_.clear();
     older_ = older, newer_ = &newer, layouts_ = &layouts;
     if (!older || newer.cut) return;
     // By key, in the order they came. An object drawn in several passes stands there with the same data each time:

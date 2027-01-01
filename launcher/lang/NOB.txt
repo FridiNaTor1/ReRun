@@ -189,7 +189,7 @@ about_saves		LAGREDE SPILL
 about_report		LAGRE RAPPORT
 broke_off_before		ReRun ble lukket forrige gang på grunn av en feil.
 report_ask		Lagre en rapport om feilen? Du bestemmer selv hvem som får den.
-report_done		Rapporten er lagret:\n%0\nDen inneholder logger, innstillinger og de siste opptakene med spillernes navn. Ingen spillfiler og ingen passord.
+report_done		Rapporten er lagret:\n%0\nDen inneholder logger, innstillinger og de siste opptakene uten spillernes navn. Ingen spillfiler og ingen passord.
 report_share		Dele den nå?
 thanks_game		laget Cel Damage med bilene, våpnene, verdenene og alt bråket.
 thanks_hd		laget Cel Damage HD, som bildene til prestasjonene er hentet fra.

@@ -189,7 +189,7 @@ about_saves		ZAPISY GRY
 about_report		ZAPISZ RAPORT
 broke_off_before		Ostatnio ReRun zamknął się z powodu błędu.
 report_ask		Zapisać raport o błędzie? To ty decydujesz, kto go dostanie.
-report_done		Raport jest zapisany:\n%0\nZawiera dzienniki, ustawienia i ostatnie nagrania z nazwami graczy. Bez plików gry i bez haseł.
+report_done		Raport jest zapisany:\n%0\nZawiera dzienniki, ustawienia i ostatnie nagrania bez nazw graczy. Bez plików gry i bez haseł.
 report_share		Udostępnić go teraz?
 thanks_game		twórcy Cel Damage, samochodów, broni, światów i całego tego hałasu.
 thanks_hd		twórcy Cel Damage HD, skąd pochodzą obrazki osiągnięć.

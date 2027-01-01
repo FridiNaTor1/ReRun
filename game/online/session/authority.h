@@ -54,6 +54,7 @@ struct Authority {
     std::vector<Car> cars;
     std::vector<Other> others;
     std::vector<std::pair<std::string, int>> weapons;  // at the end: what each has brought in, by its picture
+    std::vector<uint8_t> bytes;  // what was read: a recording keeps it
 
     static std::vector<uint8_t> send(uint64_t revision, uint32_t step, const world::World& world, const world::ActorNumbers& ids, size_t& cursor, world::ActorNumber& last);
     static Authority read(ByteReader& in);

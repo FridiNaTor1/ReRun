@@ -13,10 +13,15 @@ class LevelData;
 namespace match {
 struct MatchSetup;
 }
+namespace physics {
+struct Ray;
+struct RayHit;
+}
 
 namespace world {
 class World;
 class ActorNumbers;
+class Camera;
 struct Picture;
 
 // One match that can go back. The LevelData must outlive it. Only borrow from
@@ -36,6 +41,9 @@ public:
     // owning reference into this world may escape the callback.
     void correct(const std::function<void(World&)>& apply);
     void quiet();
+    // World::besideCamera. What goes beside it does not go back with the match
+    void beside(const std::function<void(size_t, Camera&, const std::function<bool(const physics::Ray&, physics::RayHit&)>&)>& with);
+    void halted(uint32_t steps);  // in the menus, as play::RunningMatch has it: the music's beat went on
     // Use this instead of world().see(). The renderer may keep cut meshes
     // longer than the step, even after the world has gone back.
     void see(Picture& out) const;

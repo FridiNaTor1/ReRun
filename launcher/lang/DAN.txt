@@ -189,7 +189,7 @@ about_saves		GEMTE SPIL
 about_report		GEM RAPPORT
 broke_off_before		ReRun stoppede sidste gang på grund af en fejl.
 report_ask		Gem en rapport om fejlen? Du bestemmer selv, hvem der får den.
-report_done		Rapporten er gemt:\n%0\nDen indeholder logfiler, indstillinger og de seneste optagelser med spillernes navne. Ingen spilfiler og ingen adgangskoder.
+report_done		Rapporten er gemt:\n%0\nDen indeholder logfiler, indstillinger og de seneste optagelser uden spillernes navne. Ingen spilfiler og ingen adgangskoder.
 report_share		Del den nu?
 thanks_game		lavede Cel Damage med biler, våben, verdener og al larmen.
 thanks_hd		lavede Cel Damage HD, hvor billederne til bedrifterne kommer fra.

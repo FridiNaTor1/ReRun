@@ -701,6 +701,28 @@ action.do_stunts		¡Hacer acrobacias!
 action.powerslide		Derrape
 achievements		Logros
 help_achievements		Consulta tus logros.
+replays		Repeticiones
+help_replays		Vuelve a ver tus\núltimas partidas.
+replays_none		Aún no hay partidas.\nJuega una, aquí o\nen línea, y te\nesperará aquí.
+replay_watch		Ver
+replay_keep		Conservar
+replay_let_go		No conservar
+replay_delete_ask		¿Borrar esta partida?
+replay_online		Partida en línea
+replay_here		En este dispositivo
+replay_length		Duración
+replay_place		Puesto %0 de %1
+replay_left		No se jugó hasta el final
+replay_older		Esta partida es de una versión anterior de ReRun y ya no se puede mostrar.
+replay_edition		Esta partida se jugó con la versión de %0. Instálala para verla.
+replay_broken		Esta grabación está dañada.
+replay_strayed		A partir de aquí la repetición ya no va como fue la partida, así que se detiene.
+replay_ends		La grabación termina aquí.
+replay_seconds		%0 s
+view_near		Cerca
+view_usual		Normal
+view_far		Lejos
+view_above		Desde arriba
 achievement.0.name		Personaje estrella
 achievement.0.detail		Gana los niveles en todos los modos
 achievement.1.name		Talento nuevo

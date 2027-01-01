@@ -313,6 +313,16 @@ void Memory::quiet() {
     world_->quiet();
 }
 
+void Memory::beside(const std::function<void(size_t, Camera&, const std::function<bool(const physics::Ray&, physics::RayHit&)>&)>& with) {
+    Mark mark(*slice_);
+    world_->besideCamera = with;
+}
+
+void Memory::halted(uint32_t steps) {
+    Mark mark(*slice_);
+    world_->beat.goOn(steps);
+}
+
 void Memory::see(Picture& out) const {
     std::vector<std::byte> before;
     if (strict) before.assign(bytes().begin(), bytes().end());

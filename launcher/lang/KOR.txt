@@ -189,7 +189,7 @@ about_saves		저장 데이터
 about_report		보고서 저장
 broke_off_before		지난번에 오류로 ReRun이 종료되었습니다.
 report_ask		오류 보고서를 저장할까요? 누구에게 보낼지는 직접 정할 수 있습니다.
-report_done		보고서를 저장했습니다:\n%0\n로그, 설정, 플레이어 이름이 있는 최근 경기 기록이 들어 있습니다. 게임 파일과 비밀번호는 없습니다.
+report_done		보고서를 저장했습니다:\n%0\n로그, 설정, 플레이어 이름을 뺀 최근 경기 기록이 들어 있습니다. 게임 파일과 비밀번호는 없습니다.
 report_share		지금 공유할까요?
 thanks_game		Cel Damage의 자동차와 무기, 세계 그리고 그 떠들썩한 소리를 만들었습니다.
 thanks_hd		도전 과제 이미지의 출처인 Cel Damage HD를 만들었습니다.

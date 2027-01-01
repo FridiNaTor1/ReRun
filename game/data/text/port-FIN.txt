@@ -699,6 +699,28 @@ action.do_stunts		Tee temppuja!
 action.powerslide		Sivuluisu
 achievements		Saavutukset
 help_achievements		Katso saavutuksesi.
+replays		Uusinnat
+help_replays		Katso viimeisimmät\nottelusi uudelleen.
+replays_none		Ei vielä otteluita.\nPelaa sellainen,\ntässä tai verkossa,\nniin se odottaa täällä.
+replay_watch		Katso
+replay_keep		Säilytä
+replay_let_go		Älä säilytä
+replay_delete_ask		Poistetaanko tämä ottelu?
+replay_online		Verkko-ottelu
+replay_here		Tällä laitteella
+replay_length		Kesto
+replay_place		Sija %0/%1
+replay_left		Ei pelattu loppuun
+replay_older		Tämä ottelu on ReRunin vanhemmasta versiosta, eikä sitä voi enää näyttää.
+replay_edition		Tämä ottelu pelattiin version %0 kanssa. Asenna se katsoaksesi ottelun.
+replay_broken		Tämä tallenne on vioittunut.
+replay_strayed		Tästä eteenpäin uusinta ei enää kulje kuten ottelu, joten se pysähtyy.
+replay_ends		Tallenne päättyy tähän.
+replay_seconds		%0 s
+view_near		Lähellä
+view_usual		Tavallinen
+view_far		Kaukana
+view_above		Ylhäältä
 achievement.0.name		Piirrettyjen tähti
 achievement.0.detail		Voita kaikilla areenoilla kaikissa lajeissa
 achievement.1.name		Uusi kyky

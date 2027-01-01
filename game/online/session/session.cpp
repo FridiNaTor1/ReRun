@@ -285,9 +285,7 @@ bool Session::accept(const Message& message) {
                 following_ = true;
                 if (update.step == timeline_.steps()) {
                     if (update.over) {
-                        timeline_.restore();
-                        timeline_.memory_->correct([&](world::World& game) { update.apply(game, timeline_.memory_->actors()); });
-                        timeline_.keep();
+                        timeline_.late(update);
                         corrected_ = update.step;
                     }
                     return true;

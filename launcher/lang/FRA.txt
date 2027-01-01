@@ -189,7 +189,7 @@ about_saves		SAUVEGARDES
 about_report		CRÉER UN RAPPORT
 broke_off_before		La dernière fois, une erreur a fermé ReRun.
 report_ask		Enregistrer un rapport ? C'est toi qui décides à qui l'envoyer.
-report_done		Le rapport est enregistré :\n%0\nIl contient les journaux, les paramètres et les derniers enregistrements avec les noms des joueurs. Aucun fichier du jeu, aucun mot de passe.
+report_done		Le rapport est enregistré :\n%0\nIl contient les journaux, les paramètres et les derniers enregistrements sans les noms des joueurs. Aucun fichier du jeu, aucun mot de passe.
 report_share		Le partager maintenant ?
 thanks_game		a créé Cel Damage, ses voitures, ses armes, ses mondes et tout ce boucan.
 thanks_hd		a créé Cel Damage HD, d’où viennent les images des succès.

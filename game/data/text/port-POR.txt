@@ -699,6 +699,28 @@ action.do_stunts		Faz acrobacias!
 action.powerslide		Derrapagem
 achievements		Conquistas
 help_achievements		Vê as tuas conquistas.
+replays		Repetições
+help_replays		Reveja as suas\núltimas partidas.
+replays_none		Ainda não há partidas.\nJogue uma, aqui ou\nonline, e ela fica\nà sua espera aqui.
+replay_watch		Ver
+replay_keep		Guardar
+replay_let_go		Não guardar
+replay_delete_ask		Apagar esta partida?
+replay_online		Partida online
+replay_here		Neste dispositivo
+replay_length		Duração
+replay_place		Lugar %0 de %1
+replay_left		Não foi jogada até ao fim
+replay_older		Esta partida é de uma versão mais antiga do ReRun e já não pode ser mostrada.
+replay_edition		Esta partida foi jogada com a versão para %0. Instale-a para a ver.
+replay_broken		Esta gravação está danificada.
+replay_strayed		A partir daqui a repetição já não segue a partida como foi jogada, por isso para.
+replay_ends		A gravação termina aqui.
+replay_seconds		%0 s
+view_near		Perto
+view_usual		Normal
+view_far		Longe
+view_above		De cima
 achievement.0.name		Estrela animada
 achievement.0.detail		Vence em todas as arenas em todos os modos
 achievement.1.name		Sangue novo

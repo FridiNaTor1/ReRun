@@ -88,6 +88,9 @@ std::unique_ptr<Page> Shell::make(PageId page) {
         case PageId::KeyPlaces:
         case PageId::PadPlaces: return makePlaces(context_, page == PageId::PadPlaces);
         case PageId::Awards: return makeAwards(context_, optionsFrom_);
+#ifdef RERUN_SESSION_PAGES
+        case PageId::Replays: return makeReplays(context_, optionsFrom_);
+#endif
         case PageId::PauseOptions: return makePauseOptions(context_);
         case PageId::PadLayout: return makeLayout(context_, before_ == PageId::Controls ? PageId::Controls : PageId::Match);
         default: throw std::logic_error("no such page");
@@ -526,7 +529,16 @@ void Shell::draw(int width, int height, float ahead, std::span<const view::HudBo
 }
 
 void Shell::drawLoading(int width, int height, float done) {
-    if (!away_) return;
+    if (away_) drawLoading(width, height, done, away_->world, away_->arena, away_->setup.demo);
+}
+
+void Shell::drawLoading(int width, int height, float done, std::string_view level) {
+    for (const ListedArena& arena : lists_.arenas)
+        if (arena.level == level) return drawLoading(width, height, done, arena.world, arena.place, false);
+    drawLoading(width, height, done, 3, 3, false);  // Boss Bash, which this version has not
+}
+
+void Shell::drawLoading(int width, int height, float done, size_t world, size_t place, bool demo) {
     canvas_.size(width, height), canvas_.buttons = buttons(context_.now()), canvas_.touching = touch.shown;
     canvas_.background(colour::kBlack);
     // 0x22ab0 uses the full world names. The later discs use the same arena
@@ -535,19 +547,20 @@ void Shell::drawLoading(int width, int height, float done) {
     constexpr const char* shortNames[] = {"ds", "jg", "tr", "sp"};
     const auto layout = context_.disc.layout();
     // The HD version has the same pictures, sharper. Where it is installed beside another one, those are shown.
-    const bool fromHd = layout != pita::Layout::HD && counts(away_->world, away_->arena) &&
+    const bool fromHd = layout != pita::Layout::HD && counts(world, place) &&
                         context_.disc.later() && context_.disc.later()->layout() == pita::Layout::HD;
     const bool xbox = layout == pita::Layout::Xbox && !fromHd;
     std::string path = "piLaunch\\loading";
-    if (counts(away_->world, away_->arena)) {
+    if (counts(world, place)) {
         path = xbox ? "piLaunch\\loading" : "piLaunch\\load";
-        path += xbox ? worlds[away_->world] : shortNames[away_->world];
-        path += std::to_string(away_->arena + 1);
+        path += xbox ? worlds[world] : shortNames[world];
+        path += std::to_string(place + 1);
     }
-    const bool boss = match::isBossBash(away_->world, away_->arena);
+    const bool boss = match::isBossBash(world, place);
     const bool hd = fromHd || (boss && context_.disc.later() ? context_.disc.later()->layout() : layout) == pita::Layout::HD;
     canvas_.whole(boss ? context_.disc.bossPicture("loadsp4") : path + (xbox ? ".dds" : hd ? ".gtf" : ".psm"));
-    const std::string words = away_->setup.demo ? texts_["loading_demo"] : Texts::fill(texts_["loading"], {lists_.arena(away_->world, away_->arena)->name});
+    const ListedArena* arena = lists_.arena(world, place);
+    const std::string words = demo ? texts_["loading_demo"] : Texts::fill(texts_["loading"], {arena ? arena->name : texts_["boss_bash"]});
     if (hd) {
         // HD Europe 0x326b48, constants at 0x326b1c. The title is vertically
         // centred on the band. Canvas::text takes the top of the line.

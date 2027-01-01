@@ -113,6 +113,8 @@ public:
     explicit Disc(std::filesystem::path root, const std::filesystem::path& update = {});
     pita::Layout layout() const { return layout_; }
     bool gameCube() const { return gameCube_; }  // the Xbox version's content in files of its own (pita/gamecube.h)
+    // xbox, gc, ps2 or ps3, and the later version beside it: xbox+ps3. The countries' discs of one version play alike
+    std::string edition() const;
     // A settings file, in the small archive or at the root of a DPK.
     std::vector<uint8_t> setting(std::string_view name) const;
 

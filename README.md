@@ -111,22 +111,41 @@ It has been played most on Linux.
 - **Mac**: the program is built and checked automatically, but nobody has played it yet. If you try it, tell us how it goes, and add a [report](#when-something-goes-wrong) if something is wrong.
 - **Android** has been tried on few devices.
 - **Phones** can join rooms of up to 16 players. Older phones may be too slow for full matches: lower Options → Display → Render Scale.
+- **The host's line** sends about 2 Mbit/s with 8 players and 4.5 Mbit/s with 16, each at a device of their own; every further device adds to it.
 - **More than 16 players** need a fast computer and a good line at the host. A Flag Rally with very many players can last very long. Set a time limit.
 - Nobody can join a match that is running. Who comes late waits in the room for the next one.
 - Players in different parts of the world will feel the distance.
 - There are no mods yet.
 
+## Watching a match again
+
+Options → Replays lists your last matches, 30 on this device and 30 online, the newest first. What you choose to keep stays there until you delete it, all others make room for new ones.
+
+| | Controller | Keyboard |
+|---|---|---|
+| Stop and go on | A or START | Enter |
+| 10 seconds back or ahead | ← → | ← → |
+| Slower or faster, from a quarter to four times | ↓ ↑ | ↓ ↑ |
+| Another player | LB RB | Q E |
+| Near, normal, far or from above | your button for the view | your key for the view |
+| Leave | B | Esc |
+
+With a mouse or a finger: tap the picture to bring the bar back, then tap what you want, also anywhere on the line with the time.
+
+A replay is the match itself, played again with the same hands, not a film. So it needs the version of the game with which it was played (Xbox, PlayStation 2 and so on). If you have several installed,
+ReRun takes the right one by itself. An update that changes how the cars drive can make older matches impossible to show. ReRun tells you then.
+
 ## When something goes wrong
 
-ReRun keeps recordings of your last five matches, also of those that ended badly. With one of them we can see exactly what you saw. Open an
+ReRun keeps recordings of your last matches, also of those that ended badly. With one of them we can see exactly what you saw. Open an
 [issue](https://github.com/FridiNaTor1/ReRun/issues), say what happened, on which system and with which copy of the game, and add a report:
 in the launcher, About → Save report. On Android the system then asks which program shall have it. When the game has broken off, the launcher asks for it by itself. The report is one ZIP file with the logs of the
-last ten runs, the trace of a crash, the settings and the last recordings. It has no files of the game, no passwords and no addresses. The recordings have the players' names in
-them, and an issue is public: if somebody minds, take the folder `matches` out of the ZIP file first. Without the launcher's window: `rerun-launcher --report`, on Windows `ReRun.exe --report`.
+last ten runs, the trace of a crash, the settings and the last recordings. It has no files of the game, no passwords and no addresses. The recordings in it
+have no players' names. Without the launcher's window: `rerun-launcher --report`, on Windows `ReRun.exe --report`.
 
 What is in it can also be sent by itself:
 
-- the newest file from the folder `matches`, if it was in a match,
+- the newest file from the folder `matches`, if it was in a match. This one has the names of all who played, and an issue is public,
 - `game.log` and `launcher.log`, with `game-1.log` for the run before and so on up to `game-9.log`,
 - `game-crash.txt`, if there is one.
 

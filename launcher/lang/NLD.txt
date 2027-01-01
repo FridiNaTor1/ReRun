@@ -189,7 +189,7 @@ about_saves		OPGESLAGEN SPELLEN
 about_report		RAPPORT OPSLAAN
 broke_off_before		ReRun is de vorige keer gestopt door een fout.
 report_ask		Een rapport over de fout opslaan? Jij bepaalt wie het krijgt.
-report_done		Het rapport is opgeslagen:\n%0\nHet bevat de logboeken, de instellingen en de laatste opnamen met de namen van de spelers. Geen spelbestanden en geen wachtwoorden.
+report_done		Het rapport is opgeslagen:\n%0\nHet bevat de logboeken, de instellingen en de laatste opnamen zonder de namen van de spelers. Geen spelbestanden en geen wachtwoorden.
 report_share		Nu delen?
 thanks_game		maakte Cel Damage, de auto’s, de wapens, de werelden en al die herrie.
 thanks_hd		maakte Cel Damage HD, waar de plaatjes van de prestaties vandaan komen.

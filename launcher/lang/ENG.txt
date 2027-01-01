@@ -199,7 +199,7 @@ about_saves		SAVED GAMES
 about_report		SAVE REPORT
 broke_off_before		ReRun broke off the last time because of an error.
 report_ask		Save a report about it? You decide who gets it.
-report_done		The report is saved:\n%0\nIt holds the logs, the settings and the last recordings with the players' names. No files of the game, no passwords.
+report_done		The report is saved:\n%0\nIt holds the logs, the settings and the last recordings without the players' names. No files of the game, no passwords.
 report_share		Share it now?
 # Under the name of who made it
 thanks_game		made Cel Damage: the cars, the weapons, the worlds and all the noise.

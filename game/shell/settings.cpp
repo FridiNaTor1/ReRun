@@ -112,7 +112,7 @@ public:
     enum class Of : uint8_t { All, Event, Pause };
     Options(Context& context, Of of) : ListPage(context, ""), of_(of) {
         build();
-        select(of_ == Of::Pause ? 2 : 0);
+        select(static_cast<int>(std::ranges::find(items, true, [](const auto& item) { return item->shown; }) - items.begin()));
     }
 
 private:
@@ -132,6 +132,7 @@ private:
         // windows, the display and the controls are ours
         entry(add<Button>(t[0xbf], kLeft, 0.0f, to(event ? PageId::EventProgress : PageId::Progress)), !pause, says("help_progress"));
         entry(add<Button>(t["achievements"], kLeft, 0.0f, to(PageId::Awards)), !pause, says("help_achievements"));
+        entry(add<Button>(t["replays"], kLeft, 0.0f, to(PageId::Replays)), !pause && !c.state.replays.folder.empty(), says("help_replays"));
         for (size_t p = 0; p < kSeats && !pause; p++) {  // the picture of everybody who has signed in; Just Playing keeps the game's own
             const std::string& name = c.state.profiles[p].name;
             if (!c.state.stored[p] || name == t.quickSave()) continue;

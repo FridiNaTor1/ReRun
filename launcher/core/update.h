@@ -100,8 +100,8 @@ void launchHelper(const Plan& plan, bool restart);
 int applyMain(const std::vector<std::string>& args);
 // After the launcher's window closed with a staged plan: Linux and macOS apply it here, Windows hands it to the helper; the
 // result is written for the next start, and (restart) the launcher starts again (the new one, or the old one after a
-// failure, which then shows why).
-void finish(const Plan& plan, bool restart);
+// failure, which then shows why). True: the helper goes on once this program has ended, so there is no result yet.
+bool finish(const Plan& plan, bool restart);
 
 // The result the next start shows ("Updated to 0.2.0" / why it failed), in the launcher's config folder.
 struct Result {

@@ -699,6 +699,28 @@ action.do_stunts		Делай трюки!
 action.powerslide		Занос
 achievements		Достижения
 help_achievements		Твои достижения
+replays		Повторы
+help_replays		Посмотрите свои\nпоследние матчи\nещё раз.
+replays_none		Матчей пока нет.\nСыграйте здесь или\nпо сети, и матч\nбудет ждать вас тут.
+replay_watch		Смотреть
+replay_keep		Сохранить
+replay_let_go		Не хранить
+replay_delete_ask		Удалить этот матч?
+replay_online		Сетевой матч
+replay_here		На этом устройстве
+replay_length		Длина
+replay_place		Место %0 из %1
+replay_left		Не доигран до конца
+replay_older		Этот матч из более старой версии ReRun, и его больше нельзя показать.
+replay_edition		Этот матч сыгран в версии для %0. Установите её, чтобы посмотреть.
+replay_broken		Эта запись повреждена.
+replay_strayed		Дальше повтор идёт уже не так, как шёл матч, поэтому он остановлен.
+replay_ends		Запись заканчивается здесь.
+replay_seconds		%0 с
+view_near		Близко
+view_usual		Обычно
+view_far		Далеко
+view_above		Сверху
 achievement.0.name		Звезда мультиков
 achievement.0.detail		Победи на всех аренах во всех режимах
 achievement.1.name		Новый талант

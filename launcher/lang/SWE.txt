@@ -189,7 +189,7 @@ about_saves		SPARFILER
 about_report		SPARA RAPPORT
 broke_off_before		ReRun stängdes förra gången på grund av ett fel.
 report_ask		Spara en rapport om felet? Du bestämmer vem som får den.
-report_done		Rapporten är sparad:\n%0\nDen innehåller loggar, inställningar och de senaste inspelningarna med spelarnas namn. Inga spelfiler och inga lösenord.
+report_done		Rapporten är sparad:\n%0\nDen innehåller loggar, inställningar och de senaste inspelningarna utan spelarnas namn. Inga spelfiler och inga lösenord.
 report_share		Dela den nu?
 thanks_game		skapade Cel Damage med bilar, vapen, världar och allt oväsen.
 thanks_hd		skapade Cel Damage HD, som bilderna till prestationerna kommer från.

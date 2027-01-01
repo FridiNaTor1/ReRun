@@ -165,7 +165,7 @@ MatchView::~MatchView() { sizeWorld(0, 0); }
 void MatchView::draw(const gpu::Rect& screen, const Look& look, std::span<HudBounds> hud) {
     if (!picture_) return;
     gpu::Device& device = gpu::Get();
-    const bool displays = !picture_->end && !setup_.demo;
+    const bool displays = look.displays && !picture_->end && !setup_.demo;
     if (setup_.demo && !picture_->end && demonstrationPart(look.left).high < 1) around_.background = 0;
     const std::vector<View> all = views(screen, look);
     std::vector<std::optional<uint32_t>> shared;

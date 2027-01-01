@@ -48,6 +48,7 @@ std::unique_ptr<Page> makeControls(Context& context, PageId from);
 std::unique_ptr<Page> makePlaces(Context& context, bool pad);  // what every key or every part of the pad does
 std::unique_ptr<Page> makeLayout(Context& context, PageId from);  // the same to look at, on what is used right now
 std::unique_ptr<Page> makeAwards(Context& context, PageId from);  // the achievements
+std::unique_ptr<Page> makeReplays(Context& context, PageId from);  // the last matches, to be watched again
 std::unique_ptr<Page> makeLooks(Context& context, bool event);
 std::unique_ptr<Page> makeProgress(Context& context, PageId back, bool afterWin);  // `afterWin`: of the first player, at once at its arenas
 std::unique_ptr<Page> makeAdjustScreen(Context& context, bool event);

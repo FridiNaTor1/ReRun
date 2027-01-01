@@ -3,9 +3,11 @@
 #ifdef RERUN_SESSION_PAGES
 #include <thread>
 
+#include "online/content.h"
 #include "online/session/timeline.h"
 #include "shell/party_page.h"
 #include "shell/rooms.h"
+#include "shell/theatre.h"
 #endif
 
 #include <SDL.h>
@@ -121,11 +123,19 @@ class Game {
 public:
     // `sound`: null when nobody hears it
     Game(const Disc& disc, view::Flat& flat, Shell& shell, Sounds& sounds, sound::Output* sound, const RunOptions& wanted)
-        : menus(shell), disc_(disc), flat_(flat), sounds_(sounds), view_(disc, flat), sound_(sound), options_(wanted) {
+        : menus(shell), disc_(disc), flat_(flat), sounds_(sounds), view_(disc, flat), sound_(sound), options_(wanted)
+#ifdef RERUN_SESSION_PAGES
+        , editions_(disc.edition(), wanted.data, wanted.later)
+#endif
+    {
         if (!wanted.matches.empty()) keeper_.emplace(wanted.matches);
 #ifdef RERUN_SESSION_PAGES
         if (wanted.service) rooms_.emplace(shell.pageContext(), wanted.service, nullptr);
         if (wanted.directory) linked_.emplace(shell.pageContext(), *wanted.directory);
+        Replays& replays = shell.state().replays;
+        replays.folder = wanted.matches;
+        replays.settle = [this] { if (keeper_) keeper_->settle(); };
+        replays.plays = [this](const std::string& edition) { return editions_.has(edition); };
 #endif
     }
 
@@ -144,7 +154,7 @@ public:
                 menus.state().asked = {};
                 hands.back = false;
             }
-            if (hands.tap && menus.inMatch() && !menus.halts()) {
+            if (hands.tap && menus.inMatch() && !menus.halts() && !watches()) {
                 if (menus.scene() && menus.scene()->replayAt(hands.x, hands.y)) hands.again = true;
                 else hands.accept = true;
             }
@@ -185,6 +195,29 @@ public:
     }
     bool overdrive() const { return (match_ || onlinePlay_) && departure_.setup.rules.overdrive(); }
     bool plays() const { return match_ && !menus.halts(); }
+    // A kept match is shown in place of the menus
+    bool watches() const {
+#ifdef RERUN_SESSION_PAGES
+        return theatre_.has_value();
+#else
+        return false;
+#endif
+    }
+    bool clicks() const {  // the mouse is a finger here
+        return watches() || (!roomed() && !match_ && !film_ && menus.page() == PageId::Replays);
+    }
+    // `x`, `y`: 0 to 1, of the window
+    void click(float x, float y, bool pressed, Hands& hands) {
+        if (screen_.w <= 0 || screen_.h <= 0 || !clicks()) return;
+#ifdef RERUN_SESSION_PAGES
+        if (theatre_) theatre_->wake();
+#endif
+        if (!pressed) return;
+        const auto w = static_cast<float>(screen_.w), h = static_cast<float>(screen_.h), scale = std::min(w / 640, h / 480);
+        hands.x = (x * static_cast<float>(target_.width) - static_cast<float>(screen_.x) - w / 2) / scale + 320;
+        hands.y = (y * static_cast<float>(target_.height) - static_cast<float>(screen_.y) - h / 2) / scale + 240;
+        hands.tap = true;
+    }
     const play::RunningMatch* match() const { return match_.get(); }
 
 #ifdef RERUN_SESSION_PAGES
@@ -218,11 +251,12 @@ public:
         }
 #ifdef RERUN_SESSION_PAGES
         tellDoing();
-        const Shown shown = party_ ? party_->shown() : rooms_ ? rooms_->shown() : menus.shown();
+        const Shown shown = theatre_ ? theatre_->shown() : party_ ? party_->shown() : rooms_ ? rooms_->shown() : menus.shown();
         const AllHands hands = friends(presses_.take(all, shown));
         if (rooms_) return onlineStep(hands, inputs);
         if (options_.directory && options_.poll) options_.poll(roomTime_);
         if (linked_) linked_->step(false);
+        if (theatre_) return watchStep(hands);
         if (party_) return;
 #else
         const AllHands hands = presses_.take(all, menus.shown());
@@ -242,6 +276,9 @@ public:
         ends_ |= order == Shell::Order::End;
         if (std::optional<Shell::FilmWanted> next = menus.film()) return beginFilm(*next);
         if (film_) return stepFilm();
+#ifdef RERUN_SESSION_PAGES
+        if (const auto file = std::exchange(menus.state().replays.wanted, {})) return void(theatre_.emplace(menus.pageContext(), editions_, *file, options_.hidden));
+#endif
         if (std::optional<Departure> next = menus.departure()) {
             departure_ = std::move(*next);
             begin();
@@ -252,6 +289,7 @@ public:
             case Shell::Order::Restart: return begin();
             case Shell::Order::Leave:
                 keep();
+                if (keeper_) keeper_->ended();
                 match_.reset();
                 if (sound_) sound_->leave();
                 return menus.returned();
@@ -276,8 +314,8 @@ public:
         if (!directory) return hands;
         AllHands none;
         for (size_t i = 0; i < hands.size(); i++) none[i].there = hands[i].there;
-        directory->elsewhere = match_ || film_;
-        if (directory->called && !match_ && !film_) {
+        directory->elsewhere = match_ || film_ || theatre_;
+        if (directory->called && !match_ && !film_ && !theatre_) {
             directory->called = false;
             if (!rooms_) {
                 menus.toMain();
@@ -299,11 +337,74 @@ public:
         }
         const auto page = menus.page();
         const bool open = rooms_ ? !rooms_->typing() && !directory->user.empty()
-                                 : !match_ && !film_ && !menus.typing() && menus.state().asked.of == Asked::Of::Nothing && page >= PageId::MainMenu && page != PageId::Demo && page != PageId::Saving && directory->available();
+                                 : !match_ && !film_ && !theatre_ && !menus.typing() && menus.state().asked.of == Asked::Of::Nothing && page >= PageId::MainMenu && page != PageId::Demo && page != PageId::Saving && directory->available();
         const bool wanted = std::ranges::any_of(hands, [this](const Hands& h) { return h.friends || (h.tap && sign_.at(h.x, h.y)); });
         if (!open || !(wanted || std::exchange(directory->friendsWanted, false))) return hands;
         party_.emplace(menus.pageContext(), *directory, hands);
         return none;
+    }
+    // 1/30 s of a replay
+    void watchStep(const AllHands& hands) {
+        menus.pageContext().steps++;  // the clock of all pages
+        drawn_ = false;
+        theatre_->move(1, [this](const Theatre::Next& next) { present(next); });
+        theatre_->step(hands);
+        if (theatre_->over()) return watched();
+        if (theatre_->opens()) return;
+        if (!shows_) {
+            shows_ = true;
+            const auto& level = theatre_->level();
+            departure_.setup = theatre_->setup();
+            departure_.seats = {{theatre_->watched(), 0}};
+            if (theatre_->disc()->edition() != disc_.edition()) stage_ = std::make_unique<Stage>(theatre_->disc());
+            if (spoken_ != menus.language()) spoken_.clear();
+            if (stage_) stage_->view.speak(menus.language());
+            seen().start(*level, departure_.setup, departure_.seats);
+            displaySounds_.start();
+            if (television_) television_->rest();
+            if (sound_) sound_->enter(*level, theatre_->disc().get());
+            theatre_->arenaCanvas = [this] { return stage_ ? Canvas(stage_->flat, stage_->font, stage_->small, *theatre_->level()) : menus.canvasOf(*theatre_->level()); };
+        } else if (theatre_->moment() && !drawn_) record(0, true);  // the bar goes on, and who is looked at may be another
+    }
+    // A step of it has come up
+    void present(const Theatre::Next& next) {
+        auto& [moment, cut, drawn] = next;
+        follow();
+        seen().step(moment.picture);
+        if (sound_) {
+            if (cut) sound_->jumped();
+            sound_->paced(theatre_->even());
+            const std::vector<size_t> ears{theatre_->watched()};
+            std::vector<world::Heard> heard = displaySounds_.step(moment.picture, departure_.setup, ears);
+            heard.insert(heard.end(), moment.heard.begin(), moment.heard.end());
+            std::vector<world::Spoken> spoken = moment.spoken;
+            if (const WinnersScene* scene = theatre_->scene()) {
+                heard.insert(heard.end(), scene->heard().begin(), scene->heard().end());
+                spoken.insert(spoken.end(), scene->spoken().begin(), scene->spoken().end());
+            }
+            if (theatre_->quiet()) heard.clear(), spoken.clear();
+            sound_->step(moment.picture, heard, spoken, ears, moment.scene > 0);
+        }
+        if (cut) cut_ = true;
+        if (drawn) record(0), drawn_ = true;
+    }
+    void follow() {
+        if (departure_.seats.front().player == theatre_->watched()) return;
+        departure_.seats.front().player = theatre_->watched();
+        seen().sit(departure_.seats);
+        displaySounds_.start();
+    }
+    void watched() {
+        Replays& replays = menus.state().replays;
+        if (theatre_->refused() != Refusal::None) replays.refused[replays.last] = {theatre_->refused(), theatre_->edition()};
+        gpu::Get().SetFollowing(false);
+        if (std::exchange(shows_, false)) {
+            if (sound_) sound_->leave();
+            menus.music();
+        }
+        theatre_.reset();
+        stage_.reset();
+        if (spoken_.empty()) view_.speak(spoken_ = menus.language());
     }
     // An arena of a match over the network is not looked at any more
     void leaveArena() {
@@ -359,6 +460,7 @@ public:
                 displaySounds_.start();
                 if (sound_) sound_->enter(*onlineLevel_);
                 cut_ = rested_ = true;
+                if (keeper_) keeper_->begin(about(*onlineLevel_, true, state.local));
             }
         }
         onlinePlay_ = (rooms_->playing() || rooms_->celebrating()) && onlineLevel_ && service->timeline();
@@ -372,7 +474,7 @@ public:
         }
         const auto& timeline = *service->timeline();
         const auto& picture = timeline.picture();
-        if (keeper_) keeper_->follow(timeline.recording(), timeline.result().over, service->state().following);
+        if (keeper_) keeper_->follow(timeline.recording(), timeline.result(), service->takeCorrections(), timeline.repairs());
         // The steps that were ahead of the old host are gone: another moment, not a way back
         const bool migrating = service->state().migrating;
         if (!std::exchange(migrating_, migrating) && migrating) cut_ = true;
@@ -413,7 +515,7 @@ public:
 #ifdef RERUN_FRAME_TIMES
         if (timing) timing->step(match_->worked());
 #endif
-        if (keeper_ && match_->steps() % Keeper::kEvery == 0) keeper_->take(match_->recording());
+        if (keeper_ && !departure_.setup.demo) keeper_->follow(match_->recording(), match_->result());
         view_.step(match_->picture());
         menus.watch(match_->result(), match_->deeds(), weapons_);
         menus.celebrate(match_->picture(), *level_);
@@ -422,26 +524,47 @@ public:
         record(0);
     }
 
+    // What its file says of the match that begins
+    match::ReplayAbout about(const LevelData& level, bool online, const std::vector<size_t>& seats) const {
+        match::ReplayAbout out;
+        out.program = options_.version, out.edition = disc_.edition();
+        out.original = level.arenaContent() == ArenaContent::Xbox;
+        out.content = online::contentOf(level);
+        out.online = online;
+        for (const size_t seat : seats) out.seats.push_back(static_cast<uint8_t>(seat));
+        out.setup = departure_.setup;
+        return out;
+    }
+
     // What was played so far
     void keep() {
         if (keeper_) keeper_->ended();
         if (match_) match_->finish();
-        if (!match_ || !match_->steps()) return;
-        if (keeper_) keeper_->take(match_->recording());
-        if (options_.keep.empty()) return;
+        if (!match_ || !match_->steps() || options_.keep.empty()) return;
         const std::vector<uint8_t> file = match::writeRecording(match_->recording());
         if (writeFile(options_.keep, file.data(), file.size())) log::print("%s: %u steps", options_.keep.string().c_str(), match_->steps());
     }
 
     // The next picture, `ahead` of the last step, 0 to 1
     void show(float ahead) {
+#ifdef RERUN_SESSION_PAGES
+        if (theatre_ && shows_) {
+            theatre_->move(ahead, [this](const Theatre::Next& next) { present(next); });
+            if (theatre_->moment()) return gpu::Get().SetFraction(theatre_->between());
+        }
+#endif
         if (follows()) gpu::Get().SetFraction(ahead);  // between the last two steps
         else record(ahead);
     }
     void size(int width, int height) { target_.size(width, height); }
     bool ends() const { return ends_; }  // the menus have ended the program
     // Another window has the keyboard now. The match waits; a demonstration goes on
-    void left() { arrive(), menus.pause(-1); }
+    void left() {
+        arrive(), menus.pause(-1);
+#ifdef RERUN_SESSION_PAGES
+        if (theatre_) theatre_->pause();
+#endif
+    }
     // The pads of who plays, after each step; they rest behind a page (0x39200) and another window
     void shake(play::Motors& motors, bool behind) {
 #ifdef RERUN_SESSION_PAGES
@@ -525,7 +648,9 @@ private:
         // The original's comes from its clock; hidden, every run is the same
         departure_.setup.seed = options_.hidden ? 1 : static_cast<uint32_t>(std::chrono::system_clock::now().time_since_epoch().count());
         match_ = std::make_unique<play::RunningMatch>(*level_, departure_.setup);
-        if (keeper_) keeper_->begin();
+        std::vector<size_t> here;
+        for (const match::Seat& seat : departure_.seats) here.push_back(seat.player);
+        if (keeper_ && !departure_.setup.demo) keeper_->begin(about(*level_, false, here));
         if (keeper_ || !options_.keep.empty()) match_->keep();
         if (departure_.setup.demo) match_->step({});  // there its camera comes with the first step
         view_.step(match_->picture());
@@ -608,14 +733,17 @@ private:
         menus.touch.draw(flat_, weapon.pickup ? icon(weapon.pickup) : personal, personal);
     }
 
-    void record(float ahead) {
+    // `again`: the same step of a match once more, with something else over it
+    void record(float ahead, bool again = false) {
 #ifdef RERUN_FRAME_TIMES
         const auto started = FrameTimes::Clock::now();
 #endif
         gpu::Device& device = gpu::Get();
-        const bool plays = this->plays() || onlinePlay_, follows = this->follows() || onlinePlay_;
+        const bool replay = shows_ && watchedMoment(), loads = watches() && !replay;
+        const bool plays = this->plays() || onlinePlay_ || replay, follows = this->follows() || onlinePlay_ || replay;
         device.SetFollowing(follows);
         device.Begin();
+        if (again) device.Again();
         if (follows && std::exchange(cut_, false)) device.Cut();
         // The part of the screen that the player has chosen; black around it
         const Settings& s = menus.state().settings;
@@ -625,14 +753,15 @@ private:
         const gpu::Rect part = shaped();
         const bool film = film_ && filmRuns_;
         // On screens with a room around the television the two logos before the opening are on it as well. HD shows them on the whole of its 16:9
-        const bool logo = !film && !match_ && !roomed() && (menus.page() == PageId::Publisher || menus.page() == PageId::Studio) && d.television &&
+        const bool logo = !film && !match_ && !roomed() && !watches() && (menus.page() == PageId::Publisher || menus.page() == PageId::Studio) && d.television &&
                           view::TelevisionPlan::of(part.w, part.h).kind == view::TelevisionPlan::Kind::Room;
         const bool shows = film || logo;
-        if (((!match_ && !onlinePlay_) || d.scale == 100) && !shows) whole();
+        if (((!match_ && !onlinePlay_ && !replay) || d.scale == 100) && !shows) whole();
         const gpu::Rect screen{part.x + of(part.w, (1 - s.screen) / 2 + s.screenRight), part.y + of(part.h, (1 - s.screen) / 2 + s.screenDown), of(part.w, s.screen), of(part.h, s.screen)};
         screen_ = screen;
         flat_.originalLetters(d.originalLetters);
         flat_.pictureHeight(screen.h);
+        if (stage_) stage_->flat.originalLetters(d.originalLetters), stage_->flat.pictureHeight(screen.h);
         Touch::Use use = Touch::Use::Local;
 #ifdef RERUN_SESSION_PAGES
         if (onlinePlay_) use = rooms_->service()->state().local.empty() ? Touch::Use::Watching : Touch::Use::Online;
@@ -642,7 +771,7 @@ private:
         const auto drawing = static_cast<view::Drawing>(s.look);  // the same three, in the same order
         if (spoken_ != menus.language()) view_.speak(spoken_ = menus.language());
         std::array<view::HudBounds, kSeats> hud{};
-        if (match_ || onlinePlay_) {
+        if (match_ || onlinePlay_ || replay) {
             view::MatchView::Look look;
             look.hdLighting = d.hdLighting, look.beside = s.beside;
             look.drawing = drawing, look.halts = !plays, look.samples = samples;
@@ -651,10 +780,23 @@ private:
             for (const match::Seat& seat : departure_.seats) look.radar.push_back(menus.state().radar[static_cast<size_t>(seat.pad)]);
             look.left = menus.demoLeft(ahead).value_or(1);
             if (driving()) look.touchArea = menus.touch.freeArea();
-            view_.draw(screen, look, hud);
+            if (replay) lookOn(look);
+            seen().draw(screen, look, hud);
         }
 #ifdef RERUN_SESSION_PAGES
-        if (rooms_) {
+        if (replay) {
+            device.SetViewport(screen);
+            if (theatre_->scene()) theatre_->scene()->draw(screen.w, screen.h, menus.touch.shown);
+            auto& canvas = menus.pageCanvas();
+            canvas.size(screen.w, screen.h);
+            canvas.buttons = {menus.state().shown};
+            canvas.touching = menus.touch.shown;
+            theatre_->draw(canvas, menus.pageContext().now());
+        } else if (loads) television().draw(target_.colour, target_.depth, part, !d.television, [&](const gpu::Rect& glass) {
+            device.SetViewport(glass);
+            menus.drawLoading(glass.w, glass.h, theatre_->opened(), theatre_->setup().level);
+        });
+        else if (rooms_) {
             device.SetViewport(screen);
             if (!onlinePlay_) {
                 auto& canvas = menus.pageCanvas();
@@ -710,6 +852,32 @@ private:
     view::Flat& flat_;
     Sounds& sounds_;
     view::MatchView view_;
+    // For a replay of another installed version: pictures of the same name are others there
+    struct Stage {
+        explicit Stage(std::shared_ptr<const Disc> from) : disc(std::move(from)), flat(*disc), font(*disc, flat, "CelDamage_16"), small(*disc, flat, "CelDamageS_16"), view(*disc, flat) {}
+        std::shared_ptr<const Disc> disc;
+        view::Flat flat;
+        view::Text font, small;
+        view::MatchView view;
+    };
+    std::unique_ptr<Stage> stage_;
+    view::MatchView& seen() { return stage_ ? stage_->view : view_; }
+    bool shows_ = false;   // the replay is there, and not its loading
+    bool drawn_ = false;   // a picture of it was recorded in this step of the menus
+    bool watchedMoment() const {
+#ifdef RERUN_SESSION_PAGES
+        return theatre_ && theatre_->moment();
+#else
+        return false;
+#endif
+    }
+    void lookOn(view::MatchView::Look& look) {
+#ifdef RERUN_SESSION_PAGES
+        look.displays = !theatre_->above(), look.halts = false;
+        if (theatre_->takeCut()) gpu::Get().Cut();
+        follow();
+#endif
+    }
     std::string spoken_ = "en";  // view_'s texts
     view::DisplaySounds displaySounds_;
     sound::Output* sound_;
@@ -725,6 +893,8 @@ private:
     PartySign sign_;
     std::shared_ptr<const LevelData> onlineLevel_;
     bool quiet_ = false;  // the menus have no music since onlineLevel_
+    Editions editions_;
+    std::optional<Theatre> theatre_;
     uint64_t roomTime_ = 0, roomSteps_ = 0;
 #endif
     bool ends_ = false;
@@ -760,6 +930,8 @@ void put(Hands& hands, match::PlayerInput& input, std::string_view key) {
     else if (key == "help") hands.help = hands.back = hands.again = true;
     else if (key == "radar") hands.radar = true;
     else if (key == "view") hands.view = true;
+    else if (key == "older") hands.older = true;
+    else if (key == "newer") hands.newer = true;
     if (key == "up") input.thrust = PlayerInput::kFull;
     else if (key == "down") input.reverse = PlayerInput::kFull;
     else if (key == "left") input.turn = PlayerInput::kFull;
@@ -1117,6 +1289,13 @@ int runWindow(const RunOptions& options, Game& game) {
                 machine.display.window = static_cast<WindowKind>(window::mode());
             }
             const bool typed = !behind && game.typeEvent(event);
+            if (event.type == SDL_MOUSEMOTION || (event.type == SDL_MOUSEBUTTONDOWN && event.button.button == SDL_BUTTON_LEFT)) {
+                int wide = 1, high = 1;
+                SDL_GetWindowSize(SDL_GetWindowFromID(event.type == SDL_MOUSEMOTION ? event.motion.windowID : event.button.windowID), &wide, &high);
+                const bool clicked = event.type == SDL_MOUSEBUTTONDOWN;
+                const int x = clicked ? event.button.x : event.motion.x, y = clicked ? event.button.y : event.motion.y;
+                if (wide > 0 && high > 0) game.click(static_cast<float>(x) / static_cast<float>(wide), static_cast<float>(y) / static_cast<float>(high), clicked, hands[0]);
+            }
             if (input::handleEvent(event, typed) && touch.shown) {
                 touch.shown = false;
                 touch.clear();
@@ -1247,9 +1426,9 @@ int run(const Disc& disc, const RunOptions& options) {
 #ifdef RERUN_SESSION_PAGES
     menus.state().onlineAvailable = options.directory && options.directory->available();
 #endif
+    Game game(disc, flat, menus, sounds, output.get(), options);
     if (options.page) menus.open(static_cast<PageId>(options.page));
     if (!options.film.empty()) menus.play(options.film);
-    Game game(disc, flat, menus, sounds, output.get(), options);
     const int result = options.hidden ? runHidden(options, game, output.get()) : runWindow(options, game);
     game.keep();
     return result;

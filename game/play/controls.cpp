@@ -180,6 +180,7 @@ void addHands(std::span<shell::Hands> hands, const shell::ControlSettings& setti
     first.back |= key(SDL_SCANCODE_ESCAPE) || key(SDL_SCANCODE_BACKSPACE);
     first.again |= key(SDL_SCANCODE_R);
     first.friends |= key(SDL_SCANCODE_F);
+    first.older |= key(SDL_SCANCODE_Q) || key(SDL_SCANCODE_PAGEUP), first.newer |= key(SDL_SCANCODE_E) || key(SDL_SCANCODE_PAGEDOWN);
     inMatch(first, settings.keys, Source::key(SDL_SCANCODE_ESCAPE),
             [&](const Source& s) { return isDown(s) || (s.kind == Source::Kind::Key && input::pressed(static_cast<SDL_Scancode>(s.code))); });
     for (size_t i = 0; i < hands.size(); i++) {

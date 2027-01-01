@@ -19,6 +19,7 @@ add_library(rerun_game STATIC
   data/texts.cpp
   match/match.cpp
   match/recording.cpp
+  match/replay_file.cpp
   match/tournament.cpp
 )
 target_include_directories(rerun_game PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/text)
@@ -224,6 +225,7 @@ add_library(rerun_view STATIC
   view/effects.cpp
   view/film.cpp
   view/flat.cpp
+  view/inside.cpp
   view/letters.cpp
   view/match_view.cpp
   view/scene.cpp
@@ -303,7 +305,8 @@ target_compile_definitions(rerun PRIVATE RERUN_VERSION="${PROJECT_VERSION}" RERU
 add_subdirectory(online)
 
 if(TARGET rerun_session AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/online/service.h")
-  target_sources(rerun_shell PRIVATE shell/linked.cpp shell/news.cpp shell/rooms.cpp shell/room_setup.cpp shell/games_page.cpp shell/account_page.cpp shell/discord_page.cpp shell/seating.cpp shell/talk.cpp shell/party_page.cpp)
+  target_sources(rerun_shell PRIVATE shell/linked.cpp shell/news.cpp shell/rooms.cpp shell/room_setup.cpp shell/games_page.cpp shell/account_page.cpp shell/discord_page.cpp shell/seating.cpp shell/talk.cpp shell/party_page.cpp
+    shell/editions.cpp shell/replays.cpp shell/theatre.cpp)
   target_link_libraries(rerun_shell PUBLIC rerun_session PRIVATE rerun_art)
   target_compile_definitions(rerun_shell PUBLIC RERUN_SESSION_PAGES)
 endif()

@@ -329,6 +329,11 @@ bool Disc::hasMember(std::string_view name) const {
     return (update_ && update_->files().contains(key)) || (game_ && game_->files().contains(key));
 }
 
+std::string Disc::edition() const {
+    const std::string own = gameCube_ ? "gc" : layout_ == pita::Layout::HD ? "ps3" : layout_ == pita::Layout::Overdrive ? "ps2" : "xbox";
+    return laterDisc_ ? own + "+" + laterDisc_->edition() : own;
+}
+
 void Disc::addArchive(LevelData& out, std::string_view level) const {
     auto stem = lowerText(level);
     std::string dir = "rtd/";
