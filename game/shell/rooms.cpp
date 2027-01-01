@@ -41,7 +41,7 @@ void label(Canvas& canvas, std::string_view text, float x, float y, float width,
 std::string goal(const Texts& t, const RoomSettings& s) {
     const auto& r = s.rules;
     std::string goal = std::to_string(r.goal(s.mode, s.variant));
-    if (s.mode == GameMode::Flags && !r.overdrive()) goal = t[r.secondsPerFlag < 0 ? 0x3a : r.secondsPerFlag == 200 ? 0x3b : r.secondsPerFlag == 100 ? 0x3c : 0x3d];
+    if (eventOf(s) == match::Event{GameMode::Flags} && !r.overdrive()) goal = t[r.secondsPerFlag < 0 ? 0x3a : r.secondsPerFlag == 200 ? 0x3b : r.secondsPerFlag == 100 ? 0x3c : 0x3d];
     return r.minutes ? goal + "  " + Texts::fill(t["time_minutes"], {std::to_string(r.minutes)}) : goal;
 }
 

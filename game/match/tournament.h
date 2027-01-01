@@ -50,8 +50,8 @@ struct Tournament {
     void count(const MatchSetup& setup, const MatchResult& result);
     // For each car of a match, in the order of its standings, its entrant. Before count(): of the setup that prepare() has made
     std::vector<size_t> entrantsOf(const MatchSetup& setup, const MatchResult& result) const;
-    // Between two levels: a car whose player is not there any more goes to the computer while fewer than `least` players are left, else it is out
-    void present(const std::set<std::string>& names, bool computers, size_t least = kCarsAtLeast);
+    // Between two levels: a car whose player is not there any more goes to the computer while there are fewer players than the event is filled up to, else it is out
+    void present(const std::set<std::string>& names, bool computers);
     // The same computers and teams for the next level. The players are in it already
     void prepare(MatchSetup& setup) const;
 

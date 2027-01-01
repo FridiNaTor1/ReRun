@@ -15,7 +15,7 @@
 namespace rerun::online::lobby {
 
 constexpr size_t kPhoneLimit = 16;
-constexpr size_t kComputerFill = 7;
+constexpr uint8_t kUsualCapacity = match::kCarsAtLeast;
 constexpr size_t kUniqueLimit = match::kCharacters.size();
 constexpr size_t kLocalSeats = 4;  // pads at one machine
 constexpr uint16_t kCountdown = 10000;  // milliseconds from the host's ready to the start
@@ -27,7 +27,7 @@ struct Settings {
     match::Variant variant = match::Variant::Usual;
     match::Rules rules = match::Rules::usual(match::RuleSet::Overdrive);
     uint16_t characters = match::kCharacters.size();
-    uint8_t capacity = kComputerFill;
+    uint8_t capacity = kUsualCapacity;
     bool unique = true, password = false;
     bool sameEditionOnly = false;
     match::Difficulty difficulty = match::Difficulty::ToonPro;  // the host's choice, for everybody

@@ -25,7 +25,7 @@ std::vector<Tournament::Placed> ranked(std::vector<size_t> who, const Of& of) {
 int pointsOf(const MatchSetup& setup, const MatchResult& result, size_t standing) {
     if (setup.mode == pita::GameMode::Race) return result.standings.at(standing).gates;
     const int score = result.standings.at(standing).score;
-    if (setup.flags() && !setup.rules.overdrive()) return result.winner == standing ? 4 : score;
+    if (setup.allFlagsAtOnce()) return result.winner == standing ? 4 : score;
     return score;
 }
 
@@ -85,7 +85,8 @@ void Tournament::count(const MatchSetup& setup, const MatchResult& result) {
     for (Entrant& e : entrants) e.scores.resize(played_);
 }
 
-void Tournament::present(const std::set<std::string>& names, bool computers, size_t least) {
+void Tournament::present(const std::set<std::string>& names, bool computers) {
+    const size_t least = carsAtLeast(teams.empty() ? Variant::Usual : Variant::Teams);
     size_t players = 0;
     for (const Entrant& e : entrants) players += !e.name.empty() && !e.out;
     for (Entrant& e : entrants) {

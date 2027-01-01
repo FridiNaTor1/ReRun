@@ -40,7 +40,7 @@ Level levelOf(const State& room, uint8_t round) {
     const Settings& s = room.settings;
     if (round < kDecider) return {seriesArena(s.series, round), s.content};
     const auto later = [](const Member& m) { return covers(m.content, "ps2"); };
-    if (!s.rules.overdrive() || !std::ranges::all_of(room.members, later)) return {seriesArena(s.series, kRounds - 1), s.content};
+    if (!std::ranges::all_of(room.members, later)) return {seriesArena(s.series, kRounds - 1), s.content};
     return {"rh_sp4_arena", s.content == "xbox" ? room.members.front().content : s.content};
 }
 

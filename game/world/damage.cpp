@@ -9,6 +9,7 @@
 #include "funcs/car.h"
 #include "funcs/panels.h"
 #include "funcs/marks.h"
+#include "funcs/match_parts.h"
 #include "funcs/wound.h"
 #include "funcs/weapon.h"
 #include "pita/parts.h"
@@ -62,6 +63,7 @@ void Pack::setDamage(int state, Pack* damager, Object* weapon, int points) {
             world.setSignal(13, static_cast<float>(credited));
             world.raise({38, by.get(), &root(), {root().place(), root().speed(), nullptr, nullptr}, 0});
         }
+        if (!later && points > 0 && state != 5 && top == this && kind() == 6 && world.setup.coins()) coinHit(*this, points);
         if (top != this) {
             if (state == 5) detachLater(true);
             return;

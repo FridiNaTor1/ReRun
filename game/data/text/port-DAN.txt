@@ -283,6 +283,8 @@ team_smacks		Øretæver for hold
 pickup		52 øre
 team_race_event		Første hold med %0 omgange vinder!\nKun én bil fra hvert hold er med i løbet.
 help_team_race		Hjælp jeres racer\nførst gennem\n%0 omgange!
+team_gates_event		Første hold gennem %0 porte vinder!\nKun én bil fra hvert hold er med i løbet.
+help_team_gates		Hjælp jeres racer\nførst gennem\n%0 porte!
 team_smacks_event		Første hold med %0 tæsk vinder!
 help_team_smacks		Første hold med\n%0 tæsk vinder!
 pickup_event		Først til 52 øre vinder!\nHvert slag koster dig mønter.

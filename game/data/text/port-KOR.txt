@@ -283,6 +283,8 @@ team_smacks		팀 난투전
 pickup		52센트 모으기
 team_race_event		먼저 %0바퀴를 돈 팀이 승리!\n팀마다 한 대만 경주에 나가.
 help_team_race		우리 팀 레이서가\n먼저 %0바퀴를\n돌게 해!
+team_gates_event		먼저 게이트 %0개를 통과한 팀이 승리!\n팀마다 한 대만 경주에 나가.
+help_team_gates		우리 팀 레이서가\n먼저 게이트 %0개를\n통과하게 해!
 team_smacks_event		먼저 %0대를 때린 팀이 승리!
 help_team_smacks		먼저 %0대를\n때린 팀이\n승리!
 pickup_event		먼저 52센트를 모으면 승리!\n맞을 때마다 동전을 떨어뜨려.

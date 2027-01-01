@@ -21,7 +21,7 @@ struct Crowd::Impl {
         constexpr std::array<std::string_view, 12> kNames{"Ada", "Constantin", "Mia", "Bj\u00f8rn", "WWWWWWWWWW", "Jo", "Road Kill", "Liselotte", "Max", "Toon King", "Eve", "smasher99"};
         const std::string content = disc.hasLaterWeapons() ? "ps2" : "xbox";
         lobby::Settings settings{"crowd", content, "crowd", "dw_DS1_Arena"};
-        settings.capacity = static_cast<uint8_t>(std::max<size_t>(lobby::kComputerFill, own + others + more));
+        settings.capacity = static_cast<uint8_t>(std::max<size_t>(lobby::kUsualCapacity, own + others + more));
         settings.unique = settings.capacity <= lobby::kUniqueLimit;
         for (size_t i = 0; i < 1 + others + more; i++) {
             std::string name{kNames[i % kNames.size()]};

@@ -25,6 +25,15 @@ struct Arena {
 
 #include "world/start_places.inc"
 
+// By the Xbox's rules cars swim, slowly and without their wheels, and a team would begin in the water: there these groups come after all others
+struct Wet {
+    std::string_view arena;
+    uint16_t teams, rows;  // a bit for each group
+};
+constexpr Wet kWet[] = {
+    {"ds1", 1 << 5, 0}, {"jg1", 1 << 1 | 1 << 9, 1 << 13 | 1 << 15}, {"jg2", 1 << 3 | 1 << 12 | 1 << 15, 0}, {"tr2", 1 << 15, 1 << 8 | 1 << 12 | 1 << 14}, {"tr1", 0, 1 << 7 | 1 << 12 | 1 << 14},
+};
+
 const Arena* arenaOf(const World& world) {
     if (world.setup.level.size() < 6) return nullptr;
     const auto arena = std::ranges::find(kArenas, lowerText(world.setup.level).substr(3, 3), &Arena::name);
@@ -41,11 +50,16 @@ std::vector<std::vector<physics::Pose>> teamStarts(const World& world, size_t gr
     std::vector<std::vector<physics::Pose>> out;
     const Arena* arena = arenaOf(world);
     if (!arena) return out;
-    const auto spots = world.setup.mode == pita::GameMode::Race ? arena->rows : arena->teams;
-    for (size_t at = 0; at + match::kTeamAtMost <= spots.size() && out.size() < groups; at += match::kTeamAtMost) {
-        auto& group = out.emplace_back();
-        for (const Spot& spot : spots.subspan(at, match::kTeamAtMost)) group.push_back(poseOf(spot));
-    }
+    const bool race = world.setup.mode == pita::GameMode::Race;
+    const auto spots = race ? arena->rows : arena->teams;
+    const auto* wet = world.setup.rules.overdrive() ? std::end(kWet) : std::ranges::find(kWet, arena->name, &Wet::arena);
+    const unsigned last = wet == std::end(kWet) ? 0 : race ? wet->rows : wet->teams;
+    for (const bool dry : {true, false})
+        for (size_t at = 0; at + match::kTeamAtMost <= spots.size() && out.size() < groups; at += match::kTeamAtMost) {
+            if ((last >> at / match::kTeamAtMost & 1) == dry) continue;
+            auto& group = out.emplace_back();
+            for (const Spot& spot : spots.subspan(at, match::kTeamAtMost)) group.push_back(poseOf(spot));
+        }
     return out;
 }
 

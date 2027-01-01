@@ -285,6 +285,8 @@ team_smacks		Colpi a squadre
 pickup		52 centesimi
 team_race_event		Vince la prima squadra che fa %0 giri!\nCorre una sola auto per squadra.
 help_team_race		Aiutate il pilota\na finire %0 giri\nper primo!
+team_gates_event		Vince la prima squadra che supera %0 porte!\nCorre una sola auto per squadra.
+help_team_gates		Aiutate il pilota\na superare %0\nporte per primo!
 team_smacks_event		Vince la prima squadra con %0 colpi!
 help_team_smacks		Vince la prima\nsquadra con\n%0 colpi!
 pickup_event		Vince chi raccoglie prima 52 centesimi!\nOgni colpo ti costa monete.

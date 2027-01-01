@@ -195,13 +195,25 @@ std::vector<size_t> bossBashGrid(const match::MatchSetup& setup) {
     std::vector<size_t> slots;
     for (bool boss : {true, false}) {
         for (size_t id = 0; id < match::kCharacters.size(); ++id) {
-            if (slots.size() + setup.players.size() >= match::kCarsAtLeast) return slots;
+            if (slots.size() + setup.players.size() >= setup.carsAtLeast()) return slots;
             if ((match::kCharacters[id].world >= 0) != boss) continue;
             if (std::ranges::none_of(setup.players, [id](const auto& player) { return player.character == id; }))
                 slots.push_back(id);
         }
     }
     return slots;
+}
+
+// Ours, for teams: who comes as well when the arena's own seven are not enough. A boss of another area whom nobody drives, and which one is up to
+// the match's number: dice of its own, for a match without teams throws none here
+std::optional<match::CharacterId> guestBoss(const match::MatchSetup& setup, size_t characters, std::span<const match::CharacterId> there) {
+    std::vector<match::CharacterId> free;
+    for (match::CharacterId id = 0; id < std::min(characters, match::kCharacters.size()); ++id)
+        if (match::kCharacters[id].world >= 0 && std::ranges::find(there, id) == there.end()) free.push_back(id);
+    if (free.empty()) return std::nullopt;
+    Random dice(setup.seed ^ 0x8ca75);
+    dice.next();
+    return free[dice.below(static_cast<uint32_t>(free.size()))];
 }
 
 }  // namespace
@@ -247,7 +259,7 @@ void World::start(const match::MatchSetup& match) {
     runLater();
     space->levelReady();
     placeAlong(*this, joinRoads(*this));
-    addStarts(*this, setup.rules.overdrive() ? players.size() + setup.computers.size() : carsNearby().size());
+    addStarts(*this, setup.rules.overdrive() && (!setup.teams() || setup.unevenTeams) ? players.size() + setup.computers.size() : carsNearby().size());
     if (!setup.rules.overdrive()) placePlayers();
 
     clock.begin(*this);
@@ -281,7 +293,7 @@ void World::start(const match::MatchSetup& match) {
             return std::pair{s.player ? 0 : boss ? 1 : 2, s.player.value_or(s.character)};
         };
         std::stable_sort(slots.begin(), slots.end(), [&](const auto& a, const auto& b) { return order(a) < order(b); });
-        const size_t count = std::max(match::kCarsAtLeast, players.size() + setup.computers.size());
+        const size_t count = std::max(setup.carsAtLeast(), players.size() + setup.computers.size());
         while (slots.size() > count) {
             takeOut(level->packs, slots.back().first);
             slots.pop_back();
@@ -396,22 +408,40 @@ std::vector<const Pack*> World::placeCars(std::span<const Pack* const> joining) 
         Pack* out = nullptr;
         for (Pack* car : cars)
             if (car->shared == player.car->shared) out = car;
-        if (!out && !setup.rules.overdrive() && !replaceable.empty()) out = replaceable[random.below(static_cast<uint32_t>(replaceable.size()))];
+        if (!out && !setup.rules.overdrive() && !setup.teams() && !replaceable.empty()) out = replaceable[random.below(static_cast<uint32_t>(replaceable.size()))];
         if (!out) continue;
         std::erase(cars, out);
         std::erase(replaceable, out);
         takeOut(level->packs, out);
     }
+    const auto bring = [&](match::CharacterId character) {
+        const std::string& name = data_.characters.at(character);
+        const Ref<Pack> car = makeBatch(name);
+        if (!car || car->kind() != kCar) throw FormatError("missing driver " + name);
+        giveToComputer(*car);
+        waitForStart(*car, character, setup.rules.overdrive());
+        level->packs.push_back(car);
+        return car.get();
+    };
     if (!setup.computers.empty()) {
         for (Pack* car : cars) takeOut(level->packs, car);
-        for (const match::Computer& computer : setup.computers) {
-            const std::string& name = data_.characters.at(computer.character);
-            const Ref<Pack> car = makeBatch(name);
-            if (!car || car->kind() != kCar) throw FormatError("missing driver " + name);
-            giveToComputer(*car);
-            waitForStart(*car, computer.character, setup.rules.overdrive());
-            level->packs.push_back(car);
-            fixed.push_back(car.get());
+        for (const match::Computer& computer : setup.computers) fixed.push_back(bring(computer.character));
+    } else if (setup.teams() && setup.rules.computerCars) {
+        // By the Xbox's rules a player takes the place of any. With teams only who is too many goes, the boss last; the later rules see to that themselves
+        const size_t most = setup.carsAtLeast() - std::min(setup.carsAtLeast(), players.size());
+        while (!setup.rules.overdrive() && cars.size() > most) {
+            Pack* out = replaceable.empty() ? cars.back() : replaceable[random.below(static_cast<uint32_t>(replaceable.size()))];
+            std::erase(cars, out), std::erase(replaceable, out);
+            takeOut(level->packs, out);
+        }
+        if (cars.size() < most) {
+            std::vector<match::CharacterId> there;
+            for (const match::Player& player : setup.players) there.push_back(player.character);
+            for (match::CharacterId id = 0; id < data_.characters.size(); ++id) {
+                const pita::Level* own = batch(data_.characters[id]);
+                if (own && std::ranges::any_of(cars, [&](const Pack* car) { return &car->shared->data == own->instances.front().pack; })) there.push_back(id);
+            }
+            if (const auto guest = guestBoss(setup, data_.characters.size(), there)) bring(*guest);
         }
     }
     if (!setup.rules.computerCars)

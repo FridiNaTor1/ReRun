@@ -8,7 +8,6 @@ const char* problem(const MatchSetup& setup, size_t characters) {
     if (setup.level.empty()) return "no arena";
     if (static_cast<size_t>(setup.mode) >= pita::kGameModes) return "no such mode";
     if (!exists(setup.mode, setup.variant)) return "no such event";
-    if (setup.variant != Variant::Usual && !setup.rules.overdrive()) return "an event of the later versions, which has Overdrive's rules only";
     if (setup.teams() && (setup.teamCount < 2 || setup.teamCount > kMostTeams)) return "teams: 2 to 16";
     if (setup.demo != setup.players.empty()) return "a match needs players, a demo has none";
     if (setup.players.size() > kMaxPlayers) return "too many players";

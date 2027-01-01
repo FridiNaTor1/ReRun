@@ -283,6 +283,8 @@ team_smacks		Teamknalfestijn
 pickup		52 cent
 team_race_event		Het eerste team met %0 ronden wint!\nPer team racet maar één auto.
 help_team_race		Help jullie racer\nals eerste door\n%0 ronden!
+team_gates_event		Het eerste team met %0 poorten wint!\nPer team racet maar één auto.
+help_team_gates		Help jullie racer\nals eerste door\n%0 poorten!
 team_smacks_event		Het eerste team met %0 klappen wint!
 help_team_smacks		Het eerste team\nmet %0 klappen\nwint!
 pickup_event		Wie als eerste 52 cent heeft, wint!\nElke klap kost je munten.

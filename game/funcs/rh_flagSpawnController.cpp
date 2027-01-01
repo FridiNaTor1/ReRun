@@ -24,6 +24,9 @@ using physics::f32;
 constexpr int kTries = 256;  // so often it looks for a free place, for all flags of one call together
 constexpr float kLooksAgain = 4;  // seconds, Overdrive
 
+// Coins are the later versions' under either rule set: the original has none
+bool later(const World& world) { return world.setup.rules.overdrive() || world.setup.coins(); }
+
 struct Shared : SharedFunc {
     using SharedFunc::SharedFunc;
     std::string flag;                // +34
@@ -54,7 +57,7 @@ struct FlagSpawnController : Func, FlagSpawner {
         const match::Rules& rules = world.setup.rules;
         if (rules.flagsAtStart > 0) total = rules.flagsAtStart;
         world.after(0, {look, this, 0});
-        if (rules.overdrive()) return;
+        if (later(world)) return;
         world.after(0.1f, {first, this, 0});
         if (rules.secondsPerFlag > 0) world.after(rules.secondsPerFlag, {more, this, 0});
     }
@@ -69,7 +72,7 @@ struct FlagSpawnController : Func, FlagSpawner {
             for (const Ref<Func>& func : pack->funcs)
                 if (dynamic_cast<FlagPlace*>(func.get()) && func->acts()) self.places.emplace_back(func.get());
         if (self.places.empty()) return sendSwitch(self, 0);
-        if (!world.setup.rules.overdrive()) return;
+        if (!later(world)) return;
         if (world.setup.coins()) {
             self.total = coins::kAtStart;
             coins::layOut(self, self, self.places);
@@ -276,7 +279,7 @@ struct FlagSpawnController : Func, FlagSpawner {
 
     void show(Picture& picture) const override {
         for (const Weak<Pack>& flag : flags)  // not those that are on their way into a car or out of the world
-            if (flag && (!world.setup.rules.overdrive() || flag->body->contactClass != 0)) {
+            if (flag && (!later(world) || flag->body->contactClass != 0)) {
                 picture.flags.push_back(flag->middle());
                 if (!world.setup.coins()) continue;
                 const auto* coin = dynamic_cast<const LooseFlag*>(flag->find("rh_flagRunner", false));

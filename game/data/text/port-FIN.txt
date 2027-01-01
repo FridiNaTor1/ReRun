@@ -283,6 +283,8 @@ team_smacks		Joukkuemättö
 pickup		52 senttiä
 team_race_event		Ensin %0 kierrosta ajanut joukkue voittaa!\nVain yksi auto joukkuetta kohti kisaa.
 help_team_race		Auttakaa kuskinne\nensin %0 kierroksen\nläpi!
+team_gates_event		Ensin %0 portin läpi ajanut joukkue voittaa!\nVain yksi auto joukkuetta kohti kisaa.
+help_team_gates		Auttakaa kuskinne\nensin %0 portin\nläpi!
 team_smacks_event		Ensin %0 iskua antanut joukkue voittaa!
 help_team_smacks		Joukkue, jolla on\nensin %0 iskua,\nvoittaa!
 pickup_event		Ensin 52 senttiä kerännyt voittaa!\nJokainen osuma vie sinulta kolikoita.

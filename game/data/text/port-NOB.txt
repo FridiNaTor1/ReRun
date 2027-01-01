@@ -283,6 +283,8 @@ team_smacks		Julingfest for lag
 pickup		52 øre
 team_race_event		Første lag med %0 runder vinner!\nBare én bil fra hvert lag er med i løpet.
 help_team_race		Hjelp føreren deres\nførst gjennom\n%0 runder!
+team_gates_event		Første lag gjennom %0 porter vinner!\nBare én bil fra hvert lag er med i løpet.
+help_team_gates		Hjelp føreren deres\nførst gjennom\n%0 porter!
 team_smacks_event		Første lag med %0 slag vinner!
 help_team_smacks		Første lag med\n%0 slag vinner!
 pickup_event		Førstemann til 52 øre vinner!\nHvert slag koster deg mynter.

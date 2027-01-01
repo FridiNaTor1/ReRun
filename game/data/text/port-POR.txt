@@ -283,6 +283,8 @@ team_smacks		Pancadaria por equipas
 pickup		52 cêntimos
 team_race_event		Vence a primeira equipa a dar %0 voltas!\nSó corre um carro por equipa.
 help_team_race		Ajuda o teu piloto\na dar %0 voltas\nprimeiro!
+team_gates_event		Vence a primeira equipa a passar %0 portas!\nSó corre um carro por equipa.
+help_team_gates		Ajuda o teu piloto\na passar %0 portas\nprimeiro!
 team_smacks_event		Vence a primeira equipa com %0 sopapos!
 help_team_smacks		Vence a primeira\nequipa com\n%0 sopapos!
 pickup_event		Ganha quem juntar primeiro 52 cêntimos!\nCada golpe custa-te moedas.

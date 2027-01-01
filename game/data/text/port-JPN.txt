@@ -283,6 +283,8 @@ team_smacks		チームぶっとばしバトル
 pickup		52セントあつめ
 team_race_event		先に%0周したチームの勝ち！\n走るのは各チーム１台だけ。
 help_team_race		仲間のレーサーを\n先に%0周\nさせろ！
+team_gates_event		先にゲートを%0個くぐったチームの勝ち！\n走るのは各チーム１台だけ。
+help_team_gates		仲間のレーサーに\n先にゲートを%0個\nくぐらせろ！
 team_smacks_event		先に%0発ぶちかましたチームの勝ち！
 help_team_smacks		チームで先に\n%0発\nぶちかませ！
 pickup_event		先に52セント集めたら勝ち！\nなぐられるとコインを落とすぞ。

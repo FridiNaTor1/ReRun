@@ -1,5 +1,12 @@
 # What is new
 
+## 1.0.4
+
+Everybody in a room needs the same version, so please update before you play online.
+
+- Original Xbox rules: you can now play Boss Bash, Team Smack Attack, Team Gate Relay and 52 Pickup with them too, offline and online. One good hit wrecks you, and then all your coins are gone.
+- Team Smack Attack and Team Gate Relay are always 4 against 4 now when computers play, also for one player alone. The eighth driver is a boss from another area, a different one from match to match.
+
 ## 1.0.3
 
 Everybody in a room needs the same version, so please update before you play online.

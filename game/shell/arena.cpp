@@ -34,8 +34,7 @@ public:
     Arena(Context& context, std::unique_ptr<Page> under) : Page(context), under_(std::move(under)), before_{context.state.world, context.state.arena}, moved_(context.now()) {
         const Record locks = c.state.locks();
         const bool usual = c.state.which().variant == match::Variant::Usual;
-        // The first version has no Boss Bash, so neither do its rules.
-        bossOpen_ = c.state.rules.overdrive() && c.lists.arena(3, 3) && (!c.state.room || (c.later() && !series())) && !c.state.arenaLocked(3, 3);
+        bossOpen_ = c.lists.arena(3, 3) && (!c.state.room || (c.later() && !series())) && !c.state.arenaLocked(3, 3);
         bossWon_ = usual && locks.bossBashWon(c.state.mode());
         if (!bossOpen_ && onBoss()) c.state.world = 0, c.state.arena = 0;
         if (c.state.arenaLocked(c.state.world, c.state.arena)) {
@@ -211,8 +210,8 @@ void Arena::draw(Canvas& canvas, double now) const {
     if (high) arrow(304, kHalfTurn / 2, c.state.arena > 0), arrow(336, -kHalfTurn / 2, c.state.arena + 1 < places(c.state.world));
 
     const bool noBoss = !c.lists.arena(3, 3) || (c.state.room && !c.later());
-    if (!wide && !high && !series() && (noBoss || !c.state.rules.overdrive()) && shown > 1)
-        canvas.text(Texts::fill(c.texts[noBoss ? "needs_later" : "needs_overdrive"], {c.texts["boss_bash"]}), colour::kWhite, 320, 442,
+    if (!wide && !high && !series() && noBoss && shown > 1)
+        canvas.text(Texts::fill(c.texts["needs_later"], {c.texts["boss_bash"]}), colour::kWhite, 320, 442,
                     {.scale = 0.75f, .centred = true, .shadow = true, .maxWidth = 494});
 
     if (shown > 1) {

@@ -13,7 +13,7 @@
 namespace rerun::match {
 
 struct Recording {
-    static constexpr uint32_t kVersion = 10;
+    static constexpr uint32_t kVersion = 11;
     static constexpr uint32_t kStepsPerHash = 30;
 
     MatchSetup setup;

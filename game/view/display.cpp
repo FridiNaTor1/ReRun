@@ -193,7 +193,7 @@ static Standing ownStanding(const world::Picture& picture, uint32_t car) {
 
 std::vector<world::Heard> DisplaySounds::step(const world::Picture& picture, const match::MatchSetup& setup, const std::vector<size_t>& players) {
     std::vector<world::Heard> out;
-    if (picture.decided || picture.opening.runs || picture.ranking.empty() || (setup.mode == pita::GameMode::Flags && !setup.rules.overdrive())) return out;
+    if (picture.decided || picture.opening.runs || picture.ranking.empty() || setup.allFlagsAtOnce()) return out;
     const bool race = setup.mode == pita::GameMode::Race;
     // Points for flags are few (PS2 0x20a890)
     const int little = setup.mode == pita::GameMode::Flags ? 5 : 10, much = setup.mode == pita::GameMode::Flags ? 10 : 25;
@@ -477,7 +477,7 @@ void Display::drawScore(Of& of, const pita::Pack& pack, const pita::Object& valu
     const float unit = screen.scoreSize;
     float left = screen.x(view::number(values, "l1_standingX")) + 16 * unit, top = screen.y(view::number(values, "l1_standingY")) + 10 * unit;
     if (of.setup.rules.overdrive() && !(of.look.touchArea.width > 0)) left = screen.edge + 26.5f * unit, top = 23.5f * unit;  // HD 0x374040, 0x374538: no margins
-    if (of.setup.mode == pita::GameMode::Flags && !of.setup.rules.overdrive()) {
+    if (of.setup.allFlagsAtOnce()) {
         int flags = of.own.flags;
         if (flags == 4 && picture.step * 4 & 0x20) flags = 0;  // all of them: it blinks, by the ticks (four a step)
         const Box part{0, static_cast<float>(flags) * 0.2f, 1, 0.2f};

@@ -285,6 +285,8 @@ team_smacks		Team-Schlagabtausch
 pickup		52 Cent
 team_race_event		Das erste Team mit %0 Runden gewinnt!\nNur ein Auto je Team fährt das Rennen.
 help_team_race		Bringt euren Fahrer\nals Erste durch\n%0 Runden!
+team_gates_event		Das erste Team durch %0 Tore gewinnt!\nNur ein Auto je Team fährt das Rennen.
+help_team_gates		Bringt euren Fahrer\nals Erste durch\n%0 Tore!
 team_smacks_event		Das erste Team mit %0 Treffern gewinnt!
 help_team_smacks		Das erste Team mit\n%0 Treffern gewinnt!
 pickup_event		Wer zuerst 52 Cent hat, gewinnt!\nJeder Treffer kostet dich Münzen.

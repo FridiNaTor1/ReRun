@@ -28,9 +28,9 @@ bool text(std::string_view s, size_t max) {
 bool valid(const Settings& s) {
     auto& r = s.rules;
     return text(s.version, 32) && text(s.content, 255) && text(s.hash, 255) && text(s.arena, 255) &&
-           !((s.content == "xbox" || !r.overdrive()) && sameText(s.arena, "rh_sp4_arena")) &&
+           !(s.content == "xbox" && sameText(s.arena, "rh_sp4_arena")) &&
            s.series <= kAreas && s.capacity && s.capacity <= match::kMaxPlayers && s.characters && match::exists(s.mode, s.variant) &&
-           (s.variant == match::Variant::Usual || r.overdrive()) && !(s.variant == match::Variant::Coins && s.content == "xbox") && (!s.series || mayRepeat(s)) &&
+           !(s.variant == match::Variant::Coins && s.content == "xbox") && (!s.series || mayRepeat(s)) &&
            s.difficulty <= match::Difficulty::InsaneToon && r.set <= match::RuleSet::Overdrive && r.smacksToWin > 0 && r.teamSmacksToWin > 0 && r.gatesToWin > 0 && r.gatesToWin <= 255 &&
            r.lapsToWin > 0 && r.lapsToWin <= 254 && r.flagPointsToWin > 0 &&
            r.minutes >= 0 && r.minutes <= match::Rules::kMostMinutes && r.flagsAtStart >= 0 && r.secondsPerFlag != 0 && std::isfinite(r.secondsPerFlag) && r.weaponsOff.words().size() <= kWeaponWords;
@@ -337,7 +337,7 @@ std::vector<match::CharacterId> State::computers(std::span<const match::Characte
         if (seat.character) taken.insert(*seat.character);
     }
     for (auto id : order) {
-        if (result.size() + humans >= kComputerFill) break;
+        if (result.size() + humans >= match::carsAtLeast(settings.variant)) break;
         if (id < settings.characters && taken.insert(id).second) result.push_back(id);
     }
     return result;

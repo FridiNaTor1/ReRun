@@ -285,6 +285,8 @@ team_smacks		Bofetadas por equipos
 pickup		52 centavos
 team_race_event		¡Gana el primer equipo que dé %0 vueltas!\nSolo corre un coche por equipo.
 help_team_race		¡Ayuda a tu piloto\na dar %0 vueltas\nel primero!
+team_gates_event		¡Gana el primer equipo que cruce %0 puertas!\nSolo corre un coche por equipo.
+help_team_gates		¡Ayuda a tu piloto\na cruzar %0 puertas\nel primero!
 team_smacks_event		¡Gana el primer equipo con %0 bofetadas!
 help_team_smacks		¡Gana el primer\nequipo con\n%0 bofetadas!
 pickup_event		¡Gana quien reúna antes 52 centavos!\nCada golpe te cuesta monedas.

@@ -40,6 +40,7 @@ void templeScenery(World& world, const pita::Level& file, bool ps2);
 void originalGround(World& world);
 void originalFlock(World& world, const pita::Level& file);
 void originalTarget(World& world, const pita::Level& file);
+void originalBossBash(World& world, const pita::Level& file);
 void junkyardScenery(World& world, const pita::Level& file);
 void spaceportScenery(World& world, const pita::Level& file, bool xbox, bool ps2);
 void rocketScenery(World& world, const pita::Level& file, bool xbox, bool ps2);

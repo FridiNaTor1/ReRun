@@ -100,7 +100,11 @@ void matchGrid(World& world, std::span<Pack* const> cars, const pita::Level& fil
     const auto bytes = world.data().file("rtd/" + world.setup.level + ".drl");
     if (!bytes) return;
     const auto crc = crc32(0, bytes->data(), static_cast<uInt>(bytes->size()));
-    if (crc == 0x6ac74c7fu) return singleShelf(world);
+    if (crc == 0x6ac74c7fu) singleShelf(world);
+    if (inArena(world, "SP4")) {
+        if (!world.setup.rules.overdrive()) originalBossBash(world, file);
+        return;
+    }
     for (const auto& grid : kGrids) {
         const bool xbox = crc == grid.xbox;
         if (!xbox && crc != grid.hd && crc != grid.ps2) continue;
