@@ -2,10 +2,12 @@
 #include <deque>
 #include <memory>
 #include <span>
+#include <utility>
 #include <vector>
 
 #include "match/deed.h"
 #include "match/recording.h"
+#include "match/replay_file.h"
 #include "online/session/effects.h"
 #include "online/session/stream.h"
 #include "world/memory.h"
@@ -37,6 +39,9 @@ public:
     void showTable() { atTable_ = true; }
     uint32_t steps() const { return recording_.steps; }
     const match::Recording& recording() const { return recording_; }
+    // What a host of another version has changed in the steps since the last call. Without it the recording goes another way
+    std::vector<match::Correction> takeCorrections() { return std::exchange(corrections_, {}); }
+    uint32_t repairs() const { return repairs_; }  // so often the whole recording was replaced by the right one
     const match::MatchResult& result() const { return result_; }
     std::span<const match::Deed> deeds() const { return deeds_; }  // since beginFrame
     const Effects& effects() const { return effects_; }
@@ -51,12 +56,15 @@ private:
     friend class Session;
     friend struct TimelineTest;
     void correct(Timeline& replay);
+    void late(const Authority& state);  // the host's last word, when this machine already stands there
     void commit(std::span<const Line> lines, bool silent, std::map<uint32_t, Authority>* updates, uint32_t* through);
     std::unique_ptr<world::Memory> memory_;
     Effects effects_;
     std::vector<Local> local_;
     std::vector<match::PlayerInput> last_;
     match::Recording recording_;
+    std::vector<match::Correction> corrections_;
+    uint32_t repairs_ = 0;
     match::MatchResult result_;
     std::vector<match::Deed> deeds_;
     world::Picture certain_, ahead_;

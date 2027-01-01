@@ -1,5 +1,15 @@
 # What is new
 
+## 1.0.2
+
+Everybody in a room needs the same version, so please update before you play online.
+
+- Replays: your last matches are listed under Options, and you can watch any of them again. Stop it, go faster or slower, jump ahead and back, look through every other player's eyes or from above. The last 30 matches on this device and the last 30 online are there. Those you choose to keep stay until you delete them.
+- Matches from 1.0.0 and 1.0.1 are in the list too. ReRun checks first whether they still go as they did, and says so if not.
+- The picture no longer stays black when the camera gets into smoke, a part that flies off a car, a bridge, a tree or a hill.
+- Windows: without `bin\rerun-portable.txt` the launcher now tells you after an update that it worked, or why it did not. `--update` no longer says "not replaced" while the update still goes on.
+- The recordings in a report no longer have the players' names in them.
+
 ## 1.0.1
 
 Everybody in a room needs the same version, so please update before you play online.

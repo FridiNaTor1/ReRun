@@ -4,6 +4,7 @@
 #include <optional>
 
 #include "match/input.h"
+#include "match/replay_file.h"
 #include "online/lobby/lobby.h"
 #include "online/session/stream.h"
 
@@ -85,6 +86,7 @@ public:
     };
     std::optional<Health> health() const;
     const session::Timeline* timeline() const;  // picture, effects, deeds and recording, while loaded
+    std::vector<match::Correction> takeCorrections();  // Timeline::takeCorrections()
 
 private:
     struct Impl;

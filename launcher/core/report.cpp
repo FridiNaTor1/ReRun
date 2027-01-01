@@ -17,7 +17,9 @@
 #include <sys/utsname.h>
 #endif
 
+#include "io/file.h"
 #include "io/text.h"
+#include "match/replay_file.h"
 #include "places.h"
 #include "platform/log.h"
 #include "version.h"
@@ -114,7 +116,14 @@ fs::path save(const Settings& settings) {
     for (fs::directory_iterator each(folder / "profiles" / "matches", error), end; !error && each != end; each.increment(error))
         if (std::error_code bad; each->is_regular_file(bad)) matches.emplace_back(each->last_write_time(bad), each->path());
     std::sort(matches.rbegin(), matches.rend());
-    for (size_t i = 0; i < std::min(kRecordings, matches.size()); i++) add(matches[i].second, "matches/" + textOf(matches[i].second.filename()), false);
+    // The players' names are the players' business. What cannot be read could have some, so it stays here
+    for (size_t i = 0, packed = 0; i < matches.size() && packed < kRecordings; i++) try {
+        if (fs::file_size(matches[i].second, error) > kLargest || error) continue;
+        const auto match = match::withoutNames(readFile(matches[i].second));
+        files.emplace_back("matches/" + textOf(matches[i].second.filename()), std::string(match.begin(), match.end()));
+        packed++;
+    } catch (const FormatError&) {
+    }
 
     char name[64] = "ReRun-report.zip";
     const std::time_t now = std::time(nullptr);

@@ -189,7 +189,7 @@ about_saves		SPIELSTÄNDE
 about_report		BERICHT SICHERN
 broke_off_before		ReRun wurde beim letzten Mal wegen eines Fehlers beendet.
 report_ask		Einen Bericht darüber speichern? Du entscheidest, wer ihn bekommt.
-report_done		Der Bericht ist gespeichert:\n%0\nEr enthält Protokolle, Einstellungen und die letzten Aufzeichnungen mit den Namen der Spieler. Keine Spieldateien, keine Passwörter.
+report_done		Der Bericht ist gespeichert:\n%0\nEr enthält Protokolle, Einstellungen und die letzten Aufzeichnungen ohne die Namen der Spieler. Keine Spieldateien, keine Passwörter.
 report_share		Jetzt teilen?
 thanks_game		hat Cel Damage mit all seinen Autos, Waffen, Welten und dem ganzen Krach gemacht.
 thanks_hd		hat Cel Damage HD gemacht. Daher stammen die Bilder der Erfolge.

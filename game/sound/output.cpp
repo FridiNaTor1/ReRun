@@ -53,7 +53,7 @@ Output::Piece Output::read(std::string_view name) const {
     Piece out;
     out.name = name;
     if (name.empty()) return out;
-    out.coming = std::async(std::launch::async, [disc = disc_, title = out.name] { return readMusic(disc, title); });
+    out.coming = std::async(std::launch::async, [disc = now(), title = out.name] { return readMusic(disc, title); });
     return out;
 }
 
@@ -114,8 +114,9 @@ void Output::endEffects(float seconds) {
 
 // ---- A match
 
-void Output::enter(const LevelData& arena) {
+void Output::enter(const LevelData& arena, const Disc* from) {
     endMusic();
+    from_ = from, paced_ = true;
     if (arena_) endEffects(0);  // the match before; what the menus still have to say ends by itself
     arenaClips_.clear(), reach_.clear();
     arena_ = &arena;
@@ -123,15 +124,22 @@ void Output::enter(const LevelData& arena) {
     mixer_.room(echo ? roomOf(*echo) : std::nullopt);
     scene_ = musicScene_ = 1, sinceOver_ = -1;
     waiting_.reset(), said_.clear();
+    if (std::exchange(spoke_, from_) != from_) speech_.reset(), speechComing_ = {};
     if (speech_ || speechComing_.valid()) return;
-    speechComing_ = std::async(std::launch::async, [disc = disc_] { return Speech::read(disc); });
+    speechComing_ = std::async(std::launch::async, [disc = now()] { return Speech::read(disc); });
+}
+
+void Output::jumped() {
+    endEffects(0.1f);
+    scene_ = 1, sinceOver_ = -1, waitsUntil_ = 0;
+    waiting_.reset(), said_.clear();
 }
 
 void Output::leave() {
     if (!arena_) return;
     endMusic();
     endEffects(0);
-    arena_ = nullptr;
+    arena_ = nullptr, from_ = nullptr;
     mixer_.room({});
     arenaClips_.clear(), reach_.clear();
     musicScene_ = 1;
@@ -290,7 +298,7 @@ void Output::playMusic(const world::SeenMusic& music, uint32_t step) {
     if (mixer_.plays(music_)) {
         double astray = std::fmod(std::abs(mixer_.second(music_) - second), whole);
         astray = std::min(astray, whole - astray);
-        if (astray < kAstray) return mixer_.change(music_, {musicGain(), 1, {}});
+        if (astray < kAstray || !paced_) return mixer_.change(music_, {musicGain(), 1, {}});
         mixer_.end(music_, 0.05f);
     }
     music_ = mixer_.play(piece_.samples, {musicGain(), 1, {}}, true, second);

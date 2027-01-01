@@ -189,7 +189,7 @@ about_saves		SALVATAGGI
 about_report		SALVA RAPPORTO
 broke_off_before		L'ultima volta ReRun si è chiuso per un errore.
 report_ask		Salvare un rapporto sull'errore? Decidi tu a chi darlo.
-report_done		Il rapporto è stato salvato:\n%0\nContiene i log, le impostazioni e le ultime registrazioni con i nomi dei giocatori. Nessun file del gioco e nessuna password.
+report_done		Il rapporto è stato salvato:\n%0\nContiene i log, le impostazioni e le ultime registrazioni senza i nomi dei giocatori. Nessun file del gioco e nessuna password.
 report_share		Condividerlo adesso?
 thanks_game		ha creato Cel Damage con le sue auto, le armi, i mondi e tutto quel baccano.
 thanks_hd		ha creato Cel Damage HD, da cui vengono le immagini degli obiettivi.

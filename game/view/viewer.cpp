@@ -11,6 +11,7 @@
 #include "data/menu_lists.h"
 #include "io/file.h"
 #include "io/text.h"
+#include "match/replay_file.h"
 #include "physics/cut.h"
 #include "pita/original.h"
 #include "pita/parts.h"
@@ -76,7 +77,7 @@ void showWhole(Posed& thing) {
 void Viewer::load() {
     saveRecording();
     match_.reset();
-    if (!options_.replay.empty()) options_.match = match::readRecording(readFile(paths::fromUtf8(options_.replay))).setup;
+    if (!options_.replay.empty()) options_.match = match::readReplay(readFile(paths::fromUtf8(options_.replay))).about.setup;
     auto data = std::make_unique<LevelData>(disc_.level(options_.match.level));
     if (options_.match.coins()) disc_.addCoins(*data);
     for (const std::string& car : std::exchange(options_.drivers, {})) {
@@ -117,7 +118,7 @@ void Viewer::load() {
 void Viewer::startMatch() {
     saveRecording();
     if (!options_.replay.empty()) {
-        match_ = std::make_unique<play::RunningMatch>(*data_, match::readRecording(readFile(paths::fromUtf8(options_.replay))));
+        match_ = std::make_unique<play::RunningMatch>(*data_, match::readReplay(readFile(paths::fromUtf8(options_.replay))).match);
         options_.replay.clear();  // the next arena is a match of its own
     } else {
         match_ = std::make_unique<play::RunningMatch>(*data_, options_.match);

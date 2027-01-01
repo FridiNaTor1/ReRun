@@ -1,9 +1,12 @@
 #pragma once
 // A page of the menus. States change in steps of 1/30 s; the picture is drawn for any moment, so what moves is a function of the time.
 #include <array>
+#include <filesystem>
 #include <functional>
+#include <map>
 #include <memory>
 #include <optional>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -30,7 +33,7 @@ enum class PageId : uint8_t {
     // Over a match that stands still: 0x39200
     Pause = 0x1d, RestartAsk = 0x1e, Restart = 0x1f, PauseOptions = 0x20, QuitAsk = 0x21, Quit = 0x22,
     PadLayout = 0x40, PadGone, Saving,  // without a number there
-    Display, EndAsk, End, Controls, KeyPlaces, PadPlaces, Awards, Teams, Room,  // ours
+    Display, EndAsk, End, Controls, KeyPlaces, PadPlaces, Awards, Teams, Room, Replays,  // ours
 };
 
 constexpr size_t kSeats = 4;  // at one screen
@@ -42,6 +45,18 @@ constexpr std::array<match::Event, 6> kMenuEvents{{{pita::GameMode::Smacks, matc
                                                    {pita::GameMode::Smacks, match::Variant::Teams}, {pita::GameMode::Race, match::Variant::Teams}, {pita::GameMode::Flags, match::Variant::Coins}}};
 constexpr std::array<const char*, kMenuEvents.size()> kEventIcons{"evesel-iconsmack", "evesel-icongate", "evesel-iconflag", "ours-teamsmack", "ours-teamgate", "ours-pickup"};  // with a: on the screens, b: large
 
+// The recordings of the last matches (keeper.h), for the page that lists them (replays.cpp) and the game that plays one again (theatre.h)
+enum class Refusal : uint8_t { None, Unreadable, Edition, Older };  // what keeps one from being shown
+struct Replays {
+    std::filesystem::path folder;  // empty: none are kept
+    std::function<void()> settle;  // until all of them are on the disk
+    std::function<bool(const std::string&)> plays;  // a match of this version of the game (Disc::edition) can be shown
+    std::optional<std::filesystem::path> wanted;    // to be played now, over the page; the page goes on afterwards
+    std::string last;                               // the file's name
+    std::set<std::string> sure;                     // played through as they were: not once more unseen
+    std::map<std::string, std::pair<Refusal, std::string>> refused;  // since the program began, by that name, with the version that would be needed
+};
+
 // What the pages share and what a match is made of
 struct State {
     std::array<Profile, kSeats> profiles;                    // of who sits there; without a name: just playing
@@ -50,6 +65,7 @@ struct State {
     Settings settings;
     bool touchScreen = false;
     bool onlineAvailable = false, onlineRequested = false;
+    Replays replays;
     std::function<void(const std::string&)> openLink;        // in the browser; none without a window
     Machine machine;  // whoever changes the window or the sound goes by this
     Ability ability;

@@ -406,6 +406,9 @@ public:
     uint32_t FollowEarlier(const void* data, size_t bytes);
     void Follow(const Anchor& anchor) { if (following_) recording_->anchors.push_back(anchor); }
     void Cut() { recording_->cut = true; }
+    // The shown frame's moment once more, with other things over it or seen from elsewhere: it comes in its place, and
+    // pictures lie between the same two as before
+    void Again() { again_ = true, recording_->cut = shown_->cut; }
     uint64_t FrameNumber() const { return frame_; }  // of the frame being recorded
     Stats LastStats() const;  // of the shown frame
     size_t HalfPrimitives() const { return halves_.size(); }  // kinds of draws that ended with one
@@ -487,7 +490,8 @@ private:
     mutable Lock lock_;
     bool split_ = false;  // changes only while the second thread has nothing to do
     std::shared_ptr<Blend> blend_;
-    bool following_ = false, prepared_ = false, late_ = false, readsPicture_ = false, joinsLater_ = false;
+    uint64_t moment_ = 0, blended_ = 0;  // of the shown frame, and of the last one that blend_ has seen
+    bool following_ = false, prepared_ = false, again_ = false, late_ = false, readsPicture_ = false, joinsLater_ = false;
     float fraction_ = 1;
     float moved_[12]{};
     std::vector<uint64_t> queries_;

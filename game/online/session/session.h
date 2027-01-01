@@ -52,6 +52,7 @@ public:
     // How fast this machine's clock has to go to stay with the host's, 1 or a little beside it
     double tempo() const { return tempo_; }
     const Timeline& timeline() const { return timeline_; }
+    std::vector<match::Correction> takeCorrections() { return timeline_.takeCorrections(); }
     // Of the winner's scene, for this machine alone
     void showOf(size_t standing) { timeline_.showOf(standing); }
     void showTable() { timeline_.showTable(); }

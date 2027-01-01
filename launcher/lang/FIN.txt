@@ -189,7 +189,7 @@ about_saves		TALLENNUKSET
 about_report		TALLENNA RAPORTTI
 broke_off_before		ReRun sulkeutui viime kerralla virheen takia.
 report_ask		Tallennetaanko virheestä raportti? Sinä päätät, kuka sen saa.
-report_done		Raportti on tallennettu:\n%0\nSiinä ovat lokit, asetukset ja viimeisimmät tallenteet pelaajien nimineen. Ei pelin tiedostoja eikä salasanoja.
+report_done		Raportti on tallennettu:\n%0\nSiinä ovat lokit, asetukset ja viimeisimmät tallenteet ilman pelaajien nimiä. Ei pelin tiedostoja eikä salasanoja.
 report_share		Jaetaanko se nyt?
 thanks_game		teki Cel Damagen autot, aseet, maailmat ja kaiken sen metelin.
 thanks_hd		teki Cel Damage HD:n, josta saavutusten kuvat ovat peräisin.

@@ -16,6 +16,7 @@
 #include "view/bend.h"
 #include "view/camera.h"
 #include "view/drawing.h"
+#include "view/inside.h"
 #include "world/picture.h"
 
 namespace rerun::view {
@@ -145,6 +146,7 @@ public:
     void draw(std::span<const Shaped> things, const Camera& camera, const Look& look, int width, int height);
 
     size_t missing() const { return missing_; }  // pictures
+    size_t within() const { return within_; }    // outlines left out in the last draw() because the eye is in the thing
 
 private:
     // The triangles of one material
@@ -181,6 +183,8 @@ private:
         float shadowLength = 0;
         bool hdCar = false;  // solid parts drawn after the car shadows
         std::array<float, 4> outlineColour{0, 0, 0, 1};
+        const pita::Mesh* mesh = nullptr;
+        mutable std::unique_ptr<const Inside> inside;  // made when an eye first comes near
     };
     const Model& model(const pita::Pack& pack, size_t mesh);
     // A draw without its vertices: how a part looks, and of an outline
@@ -215,7 +219,8 @@ private:
     };
     Programs mesh_, outline_, shadow_;
     uint16_t layout_ = 0, filmLayout_ = 0, shadowLayout_ = 0, shadowFilmLayout_ = 0, darkenLayout_ = 0;
-    size_t missing_ = 0;
+    size_t missing_ = 0, within_ = 0;
+    std::array<std::vector<uint32_t>, 256> around_;  // by Camera::view: the things that its eye was in at the last step
 };
 
 // 0x19dad0: a number that a file gives as it is or as a signal's number, here one of the world's (from the pack none reaches this)

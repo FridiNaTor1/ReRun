@@ -18,4 +18,11 @@ inline void addContent(world::StateHash& hash, const LevelData& level) {
     if (&level.laterPictures() != &level) addContent(hash, level.laterPictures());
 }
 
+// Two levels with the same number play the same match
+inline uint64_t contentOf(const LevelData& level) {
+    world::StateHash hash;
+    addContent(hash, level);
+    return hash.value();
+}
+
 }  // namespace rerun::online

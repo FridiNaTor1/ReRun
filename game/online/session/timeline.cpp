@@ -63,6 +63,8 @@ void Timeline::correct(Timeline& replay) {
     memory_.swap(replay.memory_);
     last_ = std::move(replay.last_);
     recording_ = std::move(replay.recording_);
+    corrections_ = std::move(replay.corrections_);
+    repairs_++;
     result_ = std::move(replay.result_);
     certain_ = std::move(replay.certain_);
     predicted_ = aside_ = false;
@@ -106,10 +108,12 @@ void Timeline::commit(std::span<const Line> lines, bool silent, std::map<uint32_
             // hash and checkpoint. Never fold a prediction into a correction.
             if (auto state = updates->extract(steps())) {
                 memory_->correct([&](world::World& game) { state.mapped().apply(game, memory_->actors()); });
+                corrections_.push_back({steps(), false, std::move(state.mapped().bytes)});
                 *through = steps();
             } else if (world.result.over) {
                 // Wait for the host's reliable final state.
                 memory_->correct([](world::World& game) { game.result.over = false; });
+                corrections_.push_back({steps(), false, {}});
             }
         }
         if (steps() % match::Recording::kStepsPerHash == 0) recording_.hashes.push_back(world.hash());
@@ -124,6 +128,13 @@ void Timeline::commit(std::span<const Line> lines, bool silent, std::map<uint32_
         }
         if (world.result.over) break;
     }
+    keep();
+}
+
+void Timeline::late(const Authority& state) {
+    restore();
+    memory_->correct([&](world::World& game) { state.apply(game, memory_->actors()); });
+    corrections_.push_back({steps(), true, state.bytes});
     keep();
 }
 

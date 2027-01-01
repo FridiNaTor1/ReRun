@@ -699,6 +699,28 @@ action.do_stunts		Stunt erop los!
 action.powerslide		Drift
 achievements		Prestaties
 help_achievements		Bekijk je\nprestaties.
+replays		Herhalingen
+help_replays		Bekijk je laatste\nwedstrijden\nnog eens.
+replays_none		Nog geen wedstrijden.\nSpeel er een, hier of\nonline, dan staat\ndie hier klaar.
+replay_watch		Bekijken
+replay_keep		Bewaren
+replay_let_go		Niet bewaren
+replay_delete_ask		Deze wedstrijd verwijderen?
+replay_online		Online wedstrijd
+replay_here		Op dit apparaat
+replay_length		Duur
+replay_place		Plaats %0 van %1
+replay_left		Niet uitgespeeld
+replay_older		Deze wedstrijd komt uit een oudere versie van ReRun en kan niet meer worden getoond.
+replay_edition		Deze wedstrijd is gespeeld met de versie voor %0. Installeer die om hem te bekijken.
+replay_broken		Deze opname is beschadigd.
+replay_strayed		Vanaf hier verloopt de herhaling niet meer zoals de wedstrijd, daarom stopt ze.
+replay_ends		De opname eindigt hier.
+replay_seconds		%0 s
+view_near		Dichtbij
+view_usual		Normaal
+view_far		Veraf
+view_above		Van boven
 achievement.0.name		Tekenfilmster
 achievement.0.detail		Win in elke arena bij elk speltype
 achievement.1.name		Nieuw talent

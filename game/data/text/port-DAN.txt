@@ -699,6 +699,28 @@ action.do_stunts		Lav stunts!
 action.powerslide		Udskridning
 achievements		Præstationer
 help_achievements		Se dine\npræstationer.
+replays		Repriser
+help_replays		Se dine seneste\nkampe igen.
+replays_none		Ingen kampe endnu.\nSpil en, her eller\nonline, så venter\nden på dig her.
+replay_watch		Se
+replay_keep		Behold
+replay_let_go		Behold ikke
+replay_delete_ask		Slet denne kamp?
+replay_online		Onlinekamp
+replay_here		På denne enhed
+replay_length		Længde
+replay_place		Plads %0 af %1
+replay_left		Ikke spillet færdig
+replay_older		Denne kamp er fra en ældre version af ReRun og kan ikke vises længere.
+replay_edition		Denne kamp blev spillet med versionen til %0. Installer den for at se kampen.
+replay_broken		Denne optagelse er beskadiget.
+replay_strayed		Herfra går reprisen ikke længere, som kampen gjorde, så den stopper.
+replay_ends		Optagelsen slutter her.
+replay_seconds		%0 s
+view_near		Tæt på
+view_usual		Normal
+view_far		Langt fra
+view_above		Oppefra
 achievement.0.name		Tegnefilmsstjerne
 achievement.0.detail		Vind i alle arenaer i alle spilformer
 achievement.1.name		Nyt talent

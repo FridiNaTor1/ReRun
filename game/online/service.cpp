@@ -376,6 +376,7 @@ Service::Service(Link& link, Peer host, lobby::Member local, lobby::Settings ins
 Service::~Service() = default;
 const PageState& Service::state() const { return impl->page; }
 const session::Timeline* Service::timeline() const { return impl->match ? &impl->match->timeline() : nullptr; }
+std::vector<match::Correction> Service::takeCorrections() { return impl->match ? impl->match->takeCorrections() : std::vector<match::Correction>{}; }
 
 std::optional<Service::Health> Service::health() const {
     if (!impl->match) return {};

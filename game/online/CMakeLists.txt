@@ -89,6 +89,9 @@ if(RERUN_BUILD_TESTS AND TARGET rerun_spy)
                ${RERUN_SPY_SERVER} $<TARGET_FILE:rerun> news ${RERUN_DATA})
       add_test(NAME spy_blackout COMMAND Python3::Interpreter -B ${PROJECT_SOURCE_DIR}/tests/private_spy.py
                ${RERUN_SPY_SERVER} $<TARGET_FILE:rerun> pages ${RERUN_DATA} 2 relay --rtt 100 --blackout)
+      add_test(NAME spy_replays COMMAND Python3::Interpreter -B ${PROJECT_SOURCE_DIR}/tests/private_spy.py
+               ${RERUN_SPY_SERVER} $<TARGET_FILE:rerun> pages ${RERUN_DATA} 2 auto --replays)
+      set_tests_properties(spy_replays PROPERTIES TIMEOUT 600)
       foreach(story play restart)
         add_test(NAME spy_party_${story} COMMAND Python3::Interpreter -B ${PROJECT_SOURCE_DIR}/tests/private_spy.py
                  ${RERUN_SPY_SERVER} $<TARGET_FILE:rerun> party ${RERUN_DATA} ${story} 3)
@@ -102,7 +105,8 @@ if(RERUN_BUILD_TESTS AND TARGET rerun_spy)
   endif()
 endif()
 
-add_library(rerun_session STATIC service.cpp session/stream.cpp session/timeline.cpp session/session.cpp session/effects.cpp session/migration.cpp session/glide.cpp session/authority.cpp)
+add_library(rerun_session STATIC service.cpp session/stream.cpp session/timeline.cpp session/session.cpp session/effects.cpp session/migration.cpp session/glide.cpp session/authority.cpp session/retrace.cpp
+  ${PROJECT_SOURCE_DIR}/game/play/replayer.cpp)
 target_link_libraries(rerun_session PUBLIC rerun_memory rerun_lobby)
 
 if(TARGET rerun_udp)

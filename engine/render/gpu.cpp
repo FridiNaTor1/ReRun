@@ -516,7 +516,9 @@ void Device::End(Handle present) {
     recording_->present = present;
     if (!joinsLater_) recording_->Join();
     // (what was shown becomes the older one, and the oldest is written over)
-    std::swap(older_, shown_);
+    if (std::exchange(again_, false)) {
+        if (older_->number + 1 == shown_->number) older_->number = recording_->number - 1;
+    } else std::swap(older_, shown_), ++moment_;
     std::swap(shown_, recording_);
     prepared_ = false;
 }
@@ -558,7 +560,7 @@ void Device::PrepareBlend() {
     if (!following_ || prepared_) return;
     if (!blend_) blend_ = std::make_shared<Blend>();
     // The older frame was the one just before, not one from another time
-    blend_->Prepare(older_->number + 1 == shown_->number ? older_.get() : nullptr, *shown_, layouts_);
+    blend_->Prepare(older_->number + 1 == shown_->number ? older_.get() : nullptr, *shown_, layouts_, std::exchange(blended_, moment_) == moment_);
     prepared_ = true;
 }
 

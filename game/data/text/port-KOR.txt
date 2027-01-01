@@ -699,6 +699,28 @@ action.do_stunts		스턴트를 보여 줘!
 action.powerslide		드리프트
 achievements		도전 과제
 help_achievements		내 도전 과제를\n확인해 봐.
+replays		리플레이
+help_replays		최근 경기를\n다시 보세요.
+replays_none		아직 경기가 없습니다.\n여기서 또는 온라인으로\n플레이하면 여기에\n남습니다.
+replay_watch		보기
+replay_keep		보관
+replay_let_go		보관 안 함
+replay_delete_ask		이 경기를 삭제할까요?
+replay_online		온라인 경기
+replay_here		이 기기에서
+replay_length		길이
+replay_place		%1대 중 %0위
+replay_left		끝까지 하지 않음
+replay_older		이 경기는 ReRun의 이전 버전에서 한 것이라 더 이상 보여 줄 수 없습니다.
+replay_edition		이 경기는 %0 버전으로 했습니다. 보려면 그 버전을 설치하세요.
+replay_broken		이 기록은 손상되었습니다.
+replay_strayed		여기부터는 리플레이가 실제 경기와 달라져서 멈춥니다.
+replay_ends		기록은 여기까지입니다.
+replay_seconds		%0초
+view_near		가까이
+view_usual		보통
+view_far		멀리
+view_above		위에서
 achievement.0.name		만화 스타
 achievement.0.detail		모든 종목의 모든 경기장에서 승리하기
 achievement.1.name		떠오르는 신예

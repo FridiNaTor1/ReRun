@@ -19,7 +19,9 @@ struct RunOptions {
     std::filesystem::path saves;  // the profiles
     Machine machine;                    // as it is at the start
     std::filesystem::path machineFile;  // where changes of it go; empty: nowhere
-    std::filesystem::path matches;      // the last five matches' recordings; empty: none are kept
+    std::filesystem::path matches;      // the last matches' recordings; empty: none are kept
+    std::string version;                // of the program, for these
+    std::filesystem::path data, later;  // where `disc` is from: the other installed versions are beside it, for a replay
     int page = 0;                 // the menus begin with this one (PageId)
     std::string film;             // played at once, over that page
     bool unlockAll = false;       // all weapons, arenas, characters, looks and films are open in the menus of this run; nothing of it is saved

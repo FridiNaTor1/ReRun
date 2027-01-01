@@ -369,6 +369,7 @@ wire::Packet Authority::send(uint64_t revision, uint32_t step, const world::Worl
 
 Authority Authority::read(ByteReader& in) {
     Authority out{};
+    const size_t from = in.at();
     out.step = in.u32();
     out.random = in.u32();
     out.wonAt = in.u32();
@@ -451,6 +452,10 @@ Authority Authority::read(ByteReader& in) {
             }
         }
     }
+    const size_t end = in.at();
+    in.seek(from);
+    const Bytes all = in.bytes(end - from);
+    out.bytes.assign(all.begin(), all.end());
     return out;
 }
 

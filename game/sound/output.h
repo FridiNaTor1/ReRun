@@ -48,9 +48,14 @@ public:
     void film(const LevelData& film, std::string_view name, float loudness) override;
 
     // A match from its first moment to its last: the arena must stay as long. The menus may be heard at any time in between
-    void enter(const LevelData& arena);
+    // `from`: the disc that it is from, when that is not the menus'
+    void enter(const LevelData& arena, const Disc* from = nullptr);
     // After every step. `ears`: the players who look at this machine's screen; everything is heard from the nearest of their cameras
     void step(const world::Picture& picture, std::span<const world::Heard> heard, std::span<const world::Spoken> spoken, std::span<const size_t> ears, bool over);
+    // For a replay. Another moment of the match follows: what was said counts for nothing. And whether its steps come at the match's own pace, or the
+    // music goes on by itself
+    void jumped();
+    void paced(bool on) { paced_ = on; }
     void leave();
     // Also while no match runs: a piece of the menus gives way to the next one
     void menuStep();
@@ -84,7 +89,11 @@ private:
     void playMusic(const world::SeenMusic& music, uint32_t step);
     float musicGain() const;
 
+    const Disc& now() const { return from_ ? *from_ : disc_; }
+
     const Disc& disc_;
+    const Disc *from_ = nullptr, *spoke_ = nullptr;  // the arena's and the speech's, if that is not disc_
+    bool paced_ = true;
     const bool waits_;
     audio::Mixer mixer_;
     Volumes volumes_;

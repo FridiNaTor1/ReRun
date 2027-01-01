@@ -701,6 +701,28 @@ action.do_stunts		Esegui acrobazie!
 action.powerslide		Sbandata
 achievements		Obiettivi
 help_achievements		Vedi i tuoi obiettivi.
+replays		Replay
+help_replays		Rivedi le tue\nultime partite.
+replays_none		Ancora nessuna\npartita. Giocane una,\nqui oppure online,\ne la troverai qui.
+replay_watch		Guarda
+replay_keep		Conserva
+replay_let_go		Non conservare
+replay_delete_ask		Eliminare questa partita?
+replay_online		Partita online
+replay_here		Su questo dispositivo
+replay_length		Durata
+replay_place		Posto %0 di %1
+replay_left		Non giocata fino alla fine
+replay_older		Questa partita è di una versione precedente di ReRun e non si può più mostrare.
+replay_edition		Questa partita è stata giocata con la versione per %0. Installala per guardarla.
+replay_broken		Questa registrazione è danneggiata.
+replay_strayed		Da qui in poi il replay non segue più la partita com'è stata giocata, quindi si ferma.
+replay_ends		La registrazione finisce qui.
+replay_seconds		%0 s
+view_near		Vicina
+view_usual		Normale
+view_far		Lontana
+view_above		Dall'alto
 achievement.0.name		Cartone animato star
 achievement.0.detail		Vinci tutti i livelli in tutte le modalità
 achievement.1.name		Nuovo talento

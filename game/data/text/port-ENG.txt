@@ -700,6 +700,28 @@ action.do_stunts		Do Stunts!
 action.powerslide		Powerslide
 achievements		Achievements
 help_achievements		View your\nachievements.
+replays		Replays
+help_replays		Watch your last\nmatches again.
+replays_none		No matches yet.\nPlay one, here or\nonline, and it waits\nfor you here.
+replay_watch		Watch
+replay_keep		Keep
+replay_let_go		Don't keep
+replay_delete_ask		Delete this match?
+replay_online		Online match
+replay_here		On this device
+replay_length		Length
+replay_place		Place %0 of %1
+replay_left		Not played to the end
+replay_older		This match is from an older version of ReRun and can no longer be shown.
+replay_edition		This match was played with the version for %0. Install it to watch this.
+replay_broken		This recording is damaged.
+replay_strayed		From here on the replay no longer goes the way the match did, so it stops.
+replay_ends		The recording ends here.
+replay_seconds		%0 s
+view_near		Near
+view_usual		Normal
+view_far		Far
+view_above		Above
 achievement.0.name		Toon Star
 achievement.0.detail		Win all levels in all modes
 achievement.1.name		New Talent

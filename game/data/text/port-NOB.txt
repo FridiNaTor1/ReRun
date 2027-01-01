@@ -699,6 +699,28 @@ action.do_stunts		Gjør stunt!
 action.powerslide		Sladd
 achievements		Prestasjoner
 help_achievements		Vis dine\nprestasjoner.
+replays		Repriser
+help_replays		Se de siste\nkampene dine\nom igjen.
+replays_none		Ingen kamper ennå.\nSpill en, her eller\npå nett, så venter\nden på deg her.
+replay_watch		Se
+replay_keep		Behold
+replay_let_go		Ikke behold
+replay_delete_ask		Slette denne kampen?
+replay_online		Kamp på nett
+replay_here		På denne enheten
+replay_length		Lengde
+replay_place		Plass %0 av %1
+replay_left		Ikke spilt ferdig
+replay_older		Denne kampen er fra en eldre versjon av ReRun og kan ikke vises lenger.
+replay_edition		Denne kampen ble spilt med versjonen for %0. Installer den for å se kampen.
+replay_broken		Dette opptaket er skadet.
+replay_strayed		Herfra går reprisen ikke lenger slik kampen gjorde, så den stopper.
+replay_ends		Opptaket slutter her.
+replay_seconds		%0 s
+view_near		Nær
+view_usual		Normal
+view_far		Langt unna
+view_above		Ovenfra
 achievement.0.name		Tegnefilmstjerne
 achievement.0.detail		Vinn på alle baner i alle øvelser
 achievement.1.name		Nytt talent

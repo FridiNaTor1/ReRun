@@ -378,6 +378,7 @@ void Scene::forget() {
     made_.clear();
     textures_.clear();
     missing_ = 0;
+    for (auto& things : around_) things.clear();
 }
 
 void Scene::use(const LevelData& data) {
@@ -634,6 +635,7 @@ const Scene::Model& Scene::model(const pita::Pack& pack, size_t index) {
     // HD Europe 0x1ba730: kind 6 and the panels marked at
     // 0x13d1bc and 0x13d670 share the car pass.
     out.hdCar = (pack.root != pita::kNothing && pita::kindOf(pack) == pita::kCarKind) || pita::function(pack, "jh_DamageNode");
+    out.mesh = &mesh;
     out.opacity = mesh.opacity;
     out.vertexCount = static_cast<uint32_t>(mesh.vertices.size());
     if (pack.hidesNear) {
@@ -1109,6 +1111,28 @@ void Scene::draw(std::span<const Posed> things, std::span<const Posed> more, con
         device.Add(draw);
     };
 
+    // Ours: the original shows the black inside of a thing that the eye is in, a cloud of smoke, a part of a car that flies by, a rock. This frame's pictures lie
+    // between the step before and this one, so a thing also counts when the eye was in it then
+    std::vector<uint32_t>& around = around_[camera.view];
+    std::vector<uint32_t> nowAround;
+    const float aspect = static_cast<float>(width) / static_cast<float>(height);
+    const float nearly = camera.nearest * (1 + (aspect + 1) / camera.upwards());  // at least as far as the corners of the picture's near side
+    within_ = 0;
+    const auto within = [&](const Seen& s) {
+        const Posed& thing = *s.thing;
+        const uint32_t name = thing.number ? thing.number : thing.identity;  // the ground has no identity, a puff no number
+        const bool before = name && std::ranges::find(around, name) != around.end();
+        if (!thing.ball) {
+            const Vec3 way = eye - thing.middle;
+            for (size_t k = 0; k < 3; k++)
+                if (std::abs(way[k]) > thing.half[k] + nearly) return before;
+        }
+        if (!s.model->inside) s.model->inside = std::make_unique<const Inside>(*s.model->mesh);
+        if (!s.model->inside->holds(thing, camera, aspect)) return before;
+        nowAround.push_back(name);
+        return true;
+    };
+
     // 0x132560: after all that is mixed; but what a function draws itself (0x4edb0, 0x5a570) has its outline with it, and light then lies over that
     const auto outlines = [&](const std::vector<Seen>& list, bool ofBalls) {
         for (const Seen& s : list) {
@@ -1121,6 +1145,10 @@ void Scene::draw(std::span<const Posed> things, std::span<const Posed> more, con
             // can stay visible as long as its car, far past the end of the width ramp.
             if (!s.model->outlineCount || s.distance >= end) continue;
             if (s.direct && s.thing->ball->outlinedWithin > 0 && s.distance >= s.thing->ball->outlinedWithin) continue;
+            if (within(s)) {
+                within_++;
+                continue;
+            }
             float wide = kWidestOutline;
             if (s.distance > kOutlineFrom) wide -= (s.distance - kOutlineFrom) / (end - kOutlineFrom) * kOutlineLoss;
             gpu::Draw draw = outlineOf(*s.thing, *s.model, look, wide, s.fading, 0);
@@ -1245,6 +1273,8 @@ void Scene::draw(std::span<const Posed> things, std::span<const Posed> more, con
 
     outlines(looseSolid, false);  // 0x1ae818
     outlines(seen, false);
+
+    around = std::move(nowAround);
 
     if (!look.hdLighting && look.shadows) shadows();
     if (others.last) others.last(viewAt);

@@ -55,7 +55,7 @@ struct Options {
     shell::RunOptions game;
     bool hidden = false, vsync = true;
     bool ownDisplay = false;  // the command line says how it is shown: nobody's settings are read or changed
-    std::filesystem::path settings;
+    std::filesystem::path settings, matches;
     std::string language;
     int width = 1280, height = 720, samples = 4;
     int rate = 0;  // pictures a second: 0 as many as the display shows; hidden: 30
@@ -83,8 +83,8 @@ constexpr char kHelp[] =
     "      --settings FILE takes the window, picture and sound settings from there. Without it they are settings.txt beside the profiles, and with --hidden, --size,\n"
     "      --samples, --rate or --no-vsync the usual ones: then no file is read or written, and no recordings of the last matches are kept.\n"
     "      --later DIR has the PS2 or PS3 version: its five weapons join those of the Xbox version under the Overdrive rules.\n"
-    "      --keep writes the recording of the last match, for --replay.\n"
-    "      Hidden, --press gives keys: up down left right a b x start help radar taunt, with a 2 to 4 before it for the other\n"
+    "      --keep writes the recording of the last match, for --replay. --matches DIR has the list of the last matches, also in such a run.\n"
+    "      Hidden, --press gives keys: up down left right a b x start help radar view older newer taunt, with a 2 to 4 before it for the other\n"
     "      players and a + (down) or - (up again) before that; +drive: the first player's car goes after the others by itself; load keeps a picture of the arena's loading;\n"
     "      bind:NAME answers a page that asks for a key;\n"
     "      shot keeps this picture too, as FILE-1, FILE-2, ...\n"
@@ -154,6 +154,7 @@ bool parse(int argc, char** argv, Options& out) {
         }
         else if (name == "--sound") out.game.sound = paths::fromUtf8(next());
         else if (name == "--keep") out.game.keep = paths::fromUtf8(next());
+        else if (name == "--matches") out.matches = paths::fromUtf8(next());
         else if (name == "--settings") out.settings = paths::fromUtf8(next());
         else if (name == "--language") out.language = next();
         else if (name == "--page") out.game.page = static_cast<int>(std::strtol(next(), nullptr, 0));
@@ -418,6 +419,9 @@ void settle(Options& options) {
     }
     if (!options.settings.empty()) game.machineFile = options.settings;
     else if (!options.ownDisplay) game.machineFile = game.saves / "settings.txt", game.matches = game.saves / "matches";
+    if (!options.matches.empty()) game.matches = options.matches;
+    game.version = RERUN_VERSION;
+    game.data = options.data, game.later = options.later;
     if (!game.machineFile.empty()) game.machine = shell::MachineFile(game.machineFile).load();
     else {
         shell::DisplaySettings& d = game.machine.display;

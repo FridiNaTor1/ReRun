@@ -701,6 +701,28 @@ action.do_stunts		Crasher!
 action.powerslide		Dérapage
 achievements		Succès
 help_achievements		Consultez vos succès.
+replays		Rediffusions
+help_replays		Revoyez vos\nderniers matchs.
+replays_none		Pas encore de match.\nJouez-en un, ici ou\nen ligne : il vous\nattendra ici.
+replay_watch		Regarder
+replay_keep		Conserver
+replay_let_go		Ne plus conserver
+replay_delete_ask		Supprimer ce match ?
+replay_online		Match en ligne
+replay_here		Sur cet appareil
+replay_length		Durée
+replay_place		Place %0 sur %1
+replay_left		Pas joué jusqu'au bout
+replay_older		Ce match vient d'une version plus ancienne de ReRun et ne peut plus être montré.
+replay_edition		Ce match a été joué avec la version %0. Installez-la pour le regarder.
+replay_broken		Cet enregistrement est endommagé.
+replay_strayed		À partir d'ici, la rediffusion ne suit plus le match tel qu'il a été joué : elle s'arrête.
+replay_ends		L'enregistrement s'arrête ici.
+replay_seconds		%0 s
+view_near		Proche
+view_usual		Normale
+view_far		Éloignée
+view_above		D'en haut
 achievement.0.name		Star du cartoon
 achievement.0.detail		Gagnez tous les niveaux en jouant dans tous les modes
 achievement.1.name		Nouveau joueur

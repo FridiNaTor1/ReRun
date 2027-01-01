@@ -189,7 +189,7 @@ about_saves		セーブデータ
 about_report		レポートを保存
 broke_off_before		前回、ReRunはエラーで終了しました。
 report_ask		エラーのレポートを保存しますか？誰に渡すかは自分で決められます。
-report_done		レポートを保存しました：\n%0\nログ、設定、プレイヤー名入りの最近の対戦記録が入っています。ゲームのファイルやパスワードは含まれません。
+report_done		レポートを保存しました：\n%0\nログ、設定、プレイヤー名を除いた最近の対戦記録が入っています。ゲームのファイルやパスワードは含まれません。
 report_share		今すぐ共有しますか？
 thanks_game		『Cel Damage』の車、武器、世界、そしてあの大騒ぎを作りました。
 thanks_hd		実績の画像の元になった『Cel Damage HD』を作りました。

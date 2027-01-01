@@ -53,7 +53,7 @@ add_library(rerun_launcher_core STATIC
   core/zip.cpp
 )
 target_include_directories(rerun_launcher_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR}/version)
-target_link_libraries(rerun_launcher_core PUBLIC rerun_install rerun_platform Threads::Threads ${CMAKE_DL_LIBS})
+target_link_libraries(rerun_launcher_core PUBLIC rerun_install rerun_platform Threads::Threads ${CMAKE_DL_LIBS} PRIVATE rerun_game)
 if(WIN32)
   target_link_libraries(rerun_launcher_core PUBLIC winhttp ole32 shell32 advapi32 uuid)
 endif()

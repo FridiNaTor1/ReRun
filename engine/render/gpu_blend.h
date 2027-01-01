@@ -18,8 +18,9 @@ namespace rerun::gpu {
 
 class Blend {
 public:
-    // Finds the partners. `older` may be null. Both have to stay as they are until the next call.
-    void Prepare(const Frame* older, const Frame& newer, const std::vector<VertexLayout>& layouts);
+    // Finds the partners. `older` may be null. Both have to stay as they are until the next call. `again`: the newer one shows the same step as at
+    // the last call
+    void Prepare(const Frame* older, const Frame& newer, const std::vector<VertexLayout>& layouts, bool again = false);
     // Writes what is different at `fraction` (0: older, 1: newer) over copies of the newer frame's streams
     void Apply(float fraction, uint8_t* uniforms, uint8_t* vertices) const;
     size_t Count() const { return jobs_.size() + growths_.size(); }

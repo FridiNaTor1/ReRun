@@ -363,10 +363,12 @@ int updateNow(bool replaces) {
         std::printf("this is %s, the newest is %s\n", update::currentVersion().c_str(), release.version.c_str());
         if (!newer || !replaces) return 0;
         const update::Plan plan = update::stage(release, update::detectInstall(), {}, nullptr, [](const std::string& line) { log::print("%s", line.c_str()); });
-        update::finish(plan, false);
-#ifndef _WIN32  // where the helper still needs it
+        update::takeResult();  // of an update before this one
+        if (update::finish(plan, false)) {  // and the helper still needs the staged files
+            std::printf("%s is ready and takes the place of this version as soon as this program has ended. The launcher says at its next start what came of it\n", release.version.c_str());
+            return 0;
+        }
         update::cleanup(update::detectInstall());
-#endif
         const auto result = update::takeResult();
         std::printf("%s\n", result && result->ok ? "replaced" : "not replaced");
         return result && result->ok ? 0 : 1;

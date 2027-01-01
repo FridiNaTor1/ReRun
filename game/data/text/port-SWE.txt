@@ -699,6 +699,28 @@ action.do_stunts		Gör stunts!
 action.powerslide		Sladd
 achievements		Prestationer
 help_achievements		Visa dina\nprestationer.
+replays		Repriser
+help_replays		Se dina senaste\nmatcher igen.
+replays_none		Inga matcher än.\nSpela en, här eller\nonline, så väntar\nden på dig här.
+replay_watch		Titta
+replay_keep		Behåll
+replay_let_go		Behåll inte
+replay_delete_ask		Radera den här matchen?
+replay_online		Onlinematch
+replay_here		På den här enheten
+replay_length		Längd
+replay_place		Plats %0 av %1
+replay_left		Inte spelad till slut
+replay_older		Den här matchen är från en äldre version av ReRun och kan inte längre visas.
+replay_edition		Den här matchen spelades med versionen för %0. Installera den för att titta.
+replay_broken		Den här inspelningen är skadad.
+replay_strayed		Härifrån går reprisen inte längre som matchen gick, så den stannar.
+replay_ends		Inspelningen slutar här.
+replay_seconds		%0 s
+view_near		Nära
+view_usual		Normal
+view_far		Långt bort
+view_above		Uppifrån
 achievement.0.name		Seriestjärna
 achievement.0.detail		Vinn i alla arenor i alla spellägen
 achievement.1.name		Ny talang

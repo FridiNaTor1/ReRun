@@ -701,6 +701,28 @@ action.do_stunts		Mach Tricks!
 action.powerslide		Powerslide
 achievements		Erfolge
 help_achievements		Zeige deine\nErfolge an.
+replays		Wiederholungen
+help_replays		Sieh dir deine\nletzten Matches\nnoch einmal an.
+replays_none		Noch keine Matches.\nSpiel eins, hier\noder online, dann\nwartet es hier auf dich.
+replay_watch		Ansehen
+replay_keep		Behalten
+replay_let_go		Nicht behalten
+replay_delete_ask		Dieses Match löschen?
+replay_online		Online-Match
+replay_here		Auf diesem Gerät
+replay_length		Dauer
+replay_place		Platz %0 von %1
+replay_left		Nicht zu Ende gespielt
+replay_older		Dieses Match stammt aus einer älteren Version von ReRun und lässt sich nicht mehr zeigen.
+replay_edition		Dieses Match wurde mit der Version für %0 gespielt. Installiere sie, um es anzusehen.
+replay_broken		Diese Aufnahme ist beschädigt.
+replay_strayed		Ab hier verläuft die Wiederholung nicht mehr wie das Match, deshalb hält sie an.
+replay_ends		Hier endet die Aufnahme.
+replay_seconds		%0 s
+view_near		Nah
+view_usual		Normal
+view_far		Fern
+view_above		Von oben
 achievement.0.name		Zeichentrick-Star
 achievement.0.detail		Gewinne jeden Level in allen Modi
 achievement.1.name		Neue Gabe
