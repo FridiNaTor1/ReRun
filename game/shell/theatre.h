@@ -36,7 +36,7 @@ public:
     const std::string& edition() const { return edition_; }
 
     // Before the first picture
-    bool opens() const { return !replayer_ || replayer_->stand() == play::Replayer::Stand::Checks; }
+    bool opens() const { return !ready_; }              // ends in a step() and nowhere else, however early the other thread is ready
     float opened() const;                               // 0 to 1
     const match::ReplayAbout* about() const { return replay_ ? &replay_->about : nullptr; }
 
@@ -112,7 +112,7 @@ private:
     std::unique_ptr<play::Replayer> replayer_;
     std::unique_ptr<WinnersScene> scene_;
     Refusal refused_ = Refusal::None;
-    bool over_ = false;
+    bool ready_ = false, over_ = false;
 
     std::array<Hands, kSeats> held_{};
     play::Moment* moment_ = nullptr;

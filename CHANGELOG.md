@@ -1,5 +1,12 @@
 # What is new
 
+## 1.0.3
+
+Everybody in a room needs the same version, so please update before you play online.
+
+- Replays no longer crash the game when you start one.
+- An old match that no longer goes as it did is not started by accident any more. ReRun says so instead.
+
 ## 1.0.2
 
 Everybody in a room needs the same version, so please update before you play online.
