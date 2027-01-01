@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <span>
 #include <sstream>
 #include <utility>
 
@@ -154,10 +155,11 @@ WinnersScene::Line WinnersScene::entrant(size_t index, size_t place) const {
     return out;
 }
 
+// The seven best, as many as the original has, however many drove
 std::vector<WinnersScene::Line> WinnersScene::lines() const {
     std::vector<Line> out;
     if (!together_ || !together_->tournament) {
-        for (const auto& row : seen_->table) out.push_back(lineOf(row));
+        for (const auto& row : std::span(seen_->table).first(std::min(seen_->table.size(), kPlaces))) out.push_back(lineOf(row));
         return out;
     }
     // Seven, and below them who plays here and is not among them
@@ -371,12 +373,6 @@ void WinnersScene::drawTable(const Sign& s) const {
     if (event_.variant == match::Variant::Teams) return drawTeams(s);
     if (together_ && together_->tournament) return drawTournament(s);
     const std::vector<Line> table = lines();
-    // Ours for more than the original's seven: the others in rows, as large as they fit between the first and the buttons
-    const size_t others = table.empty() ? 0 : table.size() - 1;
-    constexpr float kLeft = 130, kTop = 232, kWide = 480, kHigh = 228, kFace = 52.5f;
-    size_t columns = 0;
-    float cell = 0;
-    for (float rows = 1; others > 6 && columns * static_cast<size_t>(rows - 1) < others; rows++) cell = kHigh / rows, columns = static_cast<size_t>(kWide / (cell * 2));
     const float first = s.page * tableRate() - static_cast<float>(table.size());
     for (size_t i = 0; i < table.size(); i++) {
         const Line& row = table[i];
@@ -386,21 +382,17 @@ void WinnersScene::drawTable(const Sign& s) const {
         const Drop drop = dropped(t, 0.5f);
         const auto key = [&](size_t what) { return keyOf(kTableRow, i << 3 | what); };
         float size = 2, letters = 2.5f, right = 144, bottom = 204;
-        if (i && !columns) {
+        if (i) {
             size = 1.25f, letters = 1;
             right = 132.5f + 66 * static_cast<float>(i - 1), bottom = 267.25f + 37 * static_cast<float>(i - 1);
-        } else if (i) {
-            letters = std::min(1.0f, cell * 0.85f / kFace), size = 1.25f * letters;
-            right = kLeft + cell * 2 * static_cast<float>((i - 1) % columns) + 42 * size, bottom = kTop + cell * static_cast<float>((i - 1) / columns + 1);
         }
         bottom *= drop.way;
         const float left = right - 42 * size, top = bottom - 42 * size * drop.high;
         std::string score = std::to_string(row.score);
         const Argb ink = row.mine ? kOwn : kOrange;
         if (i) {
-            // Names over the network, where there is room for them
             if (!row.sign.empty()) score += row.sign;
-            else if (!row.name.empty() && (!columns || cell > 40)) score += "  " + row.name;
+            else if (!row.name.empty()) score += "  " + row.name;
         } else {
             if (const std::string* plate = sprite("spritePlayerPlate")) canvas_.picture(*plate, left - 12, top - 16, right + 20, bottom + 16, {.colour = colour::kWhite, .key = key(0)});
             const bool wins = seen_->later && event_.mode == pita::GameMode::Race;  // HD 0x382fd8: with laps it is always the same number
@@ -411,7 +403,7 @@ void WinnersScene::drawTable(const Sign& s) const {
         }
         canvas_.picture(pita::pictureOf(*head), left, top, right, bottom, {.colour = colour::kWhite, .key = key(2)});
         const float x = right + (i ? 8 : 16) * size;
-        const float room = !i || !together_ ? 0 : columns ? cell * 2 - 42 * size - 10 : 626 - x;
+        const float room = !i || !together_ ? 0 : 626 - x;
         canvas_.text(score, ink, x, top - (i ? 8 * letters : 20), {.scale = letters, .shadow = true, .small = true, .key = key(3), .maxWidth = room});
     }
     drawNext(s);
