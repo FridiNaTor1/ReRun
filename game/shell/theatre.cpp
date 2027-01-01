@@ -113,7 +113,11 @@ void Theatre::opening() {
         using Stand = play::Replayer::Stand;
         const Stand stand = replayer_->stand();
         if (stand == Stand::Checks) return;
-        if (stand == Stand::Plays) return void(c.state.replays.sure.insert(file_.filename().string()));
+        if (stand == Stand::Plays) {
+            ready_ = true;
+            c.state.replays.sure.insert(file_.filename().string());
+            return;
+        }
         if (stand == Stand::Strays) log::print("replay %s with %s: another way in second %u", file_.filename().string().c_str(), edition_.c_str(), *replayer_->strayed());
         else log::print("replay %s with %s: %s", file_.filename().string().c_str(), edition_.c_str(), replayer_->error().c_str());
     }
